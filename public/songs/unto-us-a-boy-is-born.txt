@@ -1,0 +1,39 @@
+title: Unto Us a Boy Is Born
+key: G
+bpm: 112
+time: 4/4
+category: sacred
+license: pd
+rank: 92
+credit: Words: Latin, 15th century (Piae Cantiones, 1582), trans. Percy Dearmer (1928). Music: "Puer nobis", Piae Cantiones (1582).
+aka: Puer nobis nascitur
+---
+{Verse 1}
+[G:4]Unto us a [D:2]boy is [G:2]born!
+[C:2]King of [G:2]all cre-[D:4]ation,
+[G:4]Came he to a [D:2]world for-[G:2]lorn,
+[C:2]The Lord of [G:2]every [D7:2]na-[G:2]tion.
+
+{Verse 2}
+[G:4]Cradled in a [D:2]stall was [G:2]he
+[C:2]With sleepy [G:2]cows and [D:4]asses;
+[G:4]But the very [D:2]beasts could [G:2]see
+[C:2]That he all [G:2]men sur-[D7:2]pass-[G:2]es.
+
+{Verse 3}
+[G:4]Herod then with [D:2]fear was [G:2]filled:
+[C:2]"A prince," he [G:2]said, "in [D:4]Jewry!"
+[G:4]All the little [D:2]boys he [G:2]killed
+[C:2]At Bethl'em [G:2]in his [D7:2]fu-[G:2]ry.
+
+{Verse 4}
+[G:4]Now may Mary's [D:2]son, who [G:2]came
+[C:2]So long a-[G:2]go to [D:4]love us,
+[G:4]Lead us all with [D:2]hearts a-[G:2]flame
+[C:2]Unto the [G:2]joys a-[D7:2]bove [G:2]us.
+
+{Verse 5}
+[G:4]Omega and [D:2]Alpha [G:2]he!
+[C:2]Let the [G:2]organ [D:4]thunder,
+[G:4]While the choir with [D:2]peals of [G:2]glee
+[C:2]Doth rend the [G:2]air a-[D7:2]sun-[G:2]der.

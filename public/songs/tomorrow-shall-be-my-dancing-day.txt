@@ -1,0 +1,44 @@
+title: Tomorrow Shall Be My Dancing Day
+key: G
+bpm: 168
+time: 6/8
+category: sacred
+license: pd
+rank: 89
+credit: Traditional English carol, words and tune as printed by William Sandys (1833). Verses 1-4 of 11, as commonly sung at Christmas.
+---
+{Verse 1}
+[N.C.:1]To-
+[G:6]morrow shall be [D:6]my dancing day; I
+[G:6]would my true love [D:6]did so chance To
+[G:6]see the legend [C:6]of my play, To
+[G:6]call my true love [D7:6]to my [G:5]dance;
+
+{Refrain}
+[G:6]Sing, oh! my love, [C:6]oh! my love,
+[G:6]my love, my [D:6]love,
+[G:6]This have I done [D7:6]for my true [G:6]love.
+
+{Verse 2}
+[N.C.:1]Then
+[G:6]was I born of a [D:6]virgin pure, Of
+[G:6]her I took [D:6]fleshly substance; Thus
+[G:6]was I knit to [C:6]man's nature, To
+[G:6]call my true love [D7:6]to my [G:5]dance.
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:1]In
+[G:6]a manger laid, and [D:6]wrapped I was, So
+[G:6]very poor, this [D:6]was my chance, Be-
+[G:6]twixt an ox and a [C:6]silly poor ass, To
+[G:6]call my true love [D7:6]to my [G:5]dance.
+{repeat Refrain}
+
+{Verse 4}
+[N.C.:1]Then
+[G:6]afterwards bap-[D:6]tized I was; The
+[G:6]Holy Ghost on [D:6]me did glance, My
+[G:6]Father's voice heard [C:6]I from above, To
+[G:6]call my true love [D7:6]to my [G:5]dance.
+{repeat Refrain}

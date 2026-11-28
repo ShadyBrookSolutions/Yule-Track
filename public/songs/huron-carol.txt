@@ -1,0 +1,41 @@
+title: The Huron Carol
+key: Em
+bpm: 76
+time: 4/4
+category: sacred
+license: pd
+rank: 79
+credit: Words: Jesse Edgar Middleton (1926), after the Wendat carol attributed to Jean de Brébeuf (c. 1642). Music: French folk melody "Une jeune pucelle".
+aka: 'Twas in the Moon of Wintertime; Jesous Ahatonhia
+---
+{Verse 1}
+[N.C.:1]'Twas
+[Em:4]in the moon of [D:4]wintertime, when [Em:4]all the birds had [Em:4]fled, That
+[Em:4]mighty Gitchi [D:4]Manitou sent [Em:4]angel choirs in-[Em:4]stead; Be-
+[G:4]fore their light the [D:4]stars grew dim, and [Em:4]wondering hunters [B7:3]heard the hymn:
+
+{Refrain}
+[Em:4]Jesus your [D:4]King is born,
+[G:4]Jesus is [D:4]born,
+[Em:4]In excelsis [Am:2]glo-[B7:2]ri-[Em:4]a.
+
+{Verse 2}
+[N.C.:1]With-
+[Em:4]in a lodge of [D:4]broken bark the [Em:4]tender Babe was [Em:4]found; A
+[Em:4]ragged robe of [D:4]rabbit skin en-[Em:4]wrapp'd His beauty [Em:4]round; But
+[G:4]as the hunter [D:4]braves drew nigh, the [Em:4]angel song rang [B7:3]loud and high:
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:1]The
+[Em:4]earliest moon of [D:4]wintertime is [Em:4]not so round and [Em:4]fair As
+[Em:4]was the ring of [D:4]glory on the [Em:4]helpless infant [Em:4]there. The
+[G:4]chiefs from far be-[D:4]fore Him knelt with [Em:4]gifts of fox and [B7:3]beaver pelt.
+{repeat Refrain}
+
+{Verse 4}
+[N.C.:1]O
+[Em:4]children of the [D:4]forest free, O [Em:4]sons of Mani-[Em:4]tou, The
+[Em:4]Holy Child of [D:4]earth and heaven is [Em:4]born today for [Em:4]you. Come
+[G:4]kneel before the [D:4]radiant Boy who [Em:4]brings you beauty, [B7:3]peace and joy.
+{repeat Refrain}

@@ -1,0 +1,27 @@
+title: Fum, Fum, Fum
+key: Dm
+bpm: 120
+time: 4/4
+category: sacred
+license: pd
+rank: 78
+credit: Traditional Catalan carol (words in the original Catalan).
+aka: Vint-i-cinc de desembre; On December Five and Twenty
+---
+{Verse 1}
+[Dm:4]Vint-i-cinc de de-[A7:2]sembre, [Dm:2]fum, fum, fum.
+[Dm:4]Vint-i-cinc de de-[A7:2]sembre, [Dm:2]fum, fum, fum.
+[F:4]Ha nascut un [C:4]minyonet
+[F:4]ros i blanquet, [C:2]ros i blan-[F:2]quet;
+[Dm:4]fill de la Verge [A7:4]Maria,
+[Dm:4]n'és nat en una es-[A7:4]tablia,
+[Dm:2]fum, [A7:2]fum, [Dm:4]fum.
+
+{Verse 2}
+[Dm:4]Allí dalt de la [A7:2]muntanya, [Dm:2]fum, fum, fum.
+[Dm:4]Allí dalt de la [A7:2]muntanya, [Dm:2]fum, fum, fum.
+[F:4]Si n'hi ha dos pas-[C:4]torets
+[F:4]abrigadets, [C:2]abriga-[F:2]dets,
+[Dm:4]amb la pell i la [A7:4]samarra,
+[Dm:4]menjant ous i boti-[A7:4]farra,
+[Dm:2]fum, [A7:2]fum, [Dm:4]fum.

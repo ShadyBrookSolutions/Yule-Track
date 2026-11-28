@@ -1,0 +1,32 @@
+title: Sing We Now of Christmas
+key: Dm
+bpm: 108
+time: 4/4
+category: sacred
+license: pd
+rank: 94
+credit: Traditional French carol (15th century), words in the original French. Music: "Noël Nouvelet".
+aka: Noël Nouvelet
+---
+{Verse 1}
+[Dm:4]Noël nouvelet, [C:2]Noël chan-[Dm:2]tons ici,
+[Dm:4]Dévotes gens, [C:2]crions à [Dm:2]Dieu merci!
+
+{Refrain}
+[F:4]Chantons Noël [C:4]pour le Roi nouvelet!
+[Dm:4]Noël nouvelet, [C:2]Noël chan-[Dm:2]tons ici!
+
+{Verse 2}
+[Dm:4]L'ange disait: [C:2]« Pasteurs, par-[Dm:2]tez d'ici!
+[Dm:4]En Bethléem [C:2]trouverez [Dm:2]l'angelet. »
+{repeat Refrain}
+
+{Verse 3}
+[Dm:4]En Bethléem, [C:2]étant tous [Dm:2]réunis,
+[Dm:4]Trouvèrent l'enfant, [C:2]Joseph, Ma-[Dm:2]rie aussi.
+{repeat Refrain}
+
+{Verse 4}
+[Dm:4]L'un portait l'or, [C:2]et l'autre l'en-[Dm:2]cens béni;
+[Dm:4]L'étable alors [C:2]au Paradis [Dm:2]semblait.
+{repeat Refrain}

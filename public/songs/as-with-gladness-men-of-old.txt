@@ -1,0 +1,48 @@
+title: As with Gladness Men of Old
+key: G
+bpm: 96
+time: 4/4
+category: sacred
+license: pd
+rank: 85
+credit: Words: William Chatterton Dix (1859). Music: "Dix", Conrad Kocher (1838), arr. William H. Monk (1861).
+---
+{Verse 1}
+[G:4]As with gladness [D:2]men of [G:2]old
+[G:4]Did the guiding [D:2]star be-[G:2]hold;
+[C:2]As with [G:2]joy they [D:2]hailed its [G:2]light,
+[Em:2]Leading [A7:2]onward, [D:4]beaming bright;
+[G:4]So, most gracious [D:2]Lord, may [G:2]we
+[C:2]Ever-[G:2]more be [D7:2]led to [G:2]Thee.
+
+{Verse 2}
+[G:4]As with joyful [D:2]steps they [G:2]sped
+[G:4]To that lowly [D:2]manger-[G:2]bed,
+[C:2]There to [G:2]bend the [D:2]knee be-[G:2]fore
+[Em:2]Him whom [A7:2]heaven and [D:4]earth adore;
+[G:4]So may we with [D:2]willing [G:2]feet
+[C:2]Ever [G:2]seek Thy [D7:2]mercy-[G:2]seat.
+
+{Verse 3}
+[G:4]As they offered [D:2]gifts most [G:2]rare
+[G:4]At that manger [D:2]rude and [G:2]bare,
+[C:2]So may [G:2]we with [D:2]holy [G:2]joy,
+[Em:2]Pure, and [A7:2]free from [D:4]sin's alloy,
+[G:4]All our costliest [D:2]treasures [G:2]bring,
+[C:2]Christ, to [G:2]Thee our [D7:2]heavenly [G:2]King.
+
+{Verse 4}
+[G:4]Holy Jesus, [D:2]every [G:2]day
+[G:4]Keep us in the [D:2]narrow [G:2]way;
+[C:2]And, when [G:2]earthly [D:2]things are [G:2]past,
+[Em:2]Bring our [A7:2]ransomed [D:4]souls at last
+[G:4]Where they need no [D:2]star to [G:2]guide,
+[C:2]Where no [G:2]clouds Thy [D7:2]glory [G:2]hide.
+
+{Verse 5}
+[G:4]In the heavenly [D:2]country [G:2]bright
+[G:4]Need they no cre-[D:2]ated [G:2]light;
+[C:2]Thou its [G:2]Light, its [D:2]Joy, its [G:2]Crown,
+[Em:2]Thou its [A7:2]Sun which [D:4]goes not down;
+[G:4]There for ever [D:2]may we [G:2]sing
+[C:2]Alle-[G:2]luias [D7:2]to our [G:2]King.

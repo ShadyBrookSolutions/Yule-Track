@@ -1,0 +1,74 @@
+title: Of the Father's Love Begotten
+key: D
+bpm: 92
+time: 4/4
+category: sacred
+license: pd
+rank: 87
+credit: Words: Aurelius Prudentius (4th century), trans. John Mason Neale (1854) and Henry W. Baker (1859). Music: "Divinum Mysterium", plainsong (Piae Cantiones, 1582); free chant rhythm shown in 4/4.
+aka: Corde natus ex parentis; Divinum Mysterium
+---
+{Verse 1}
+[D:4]Of the Father's [G:2]love be-[D:2]gotten,
+[Bm:4]Ere the worlds be-[A:2]gan to [D:2]be,
+[D:4]He is Alpha [G:2]and O-[D:2]mega,
+[Em:4]He the source, the [A:4]ending He,
+[G:4]Of the things that [D:2]are, that [A:2]have been,
+[Bm:4]And that future [Em:2]years shall [A:2]see,
+
+{Refrain}
+[G:2]Ever-[D:2]more and [A:2]ever-[D:2]more!
+
+{Verse 2}
+[D:4]At His word the [G:2]worlds were [D:2]framed;
+[Bm:4]He commanded; [A:2]it was [D:2]done:
+[D:4]Heaven and earth and [G:2]depths of [D:2]ocean
+[Em:4]In their threefold [A:4]order one;
+[G:4]All that grows be-[D:2]neath the [A:2]shining
+[Bm:4]Of the moon and [Em:2]burning [A:2]sun,
+{repeat Refrain}
+
+{Verse 3}
+[D:4]He is found in [G:2]human [D:2]fashion,
+[Bm:4]Death and sorrow [A:2]here to [D:2]know,
+[D:4]That the race of [G:2]Adam's [D:2]children,
+[Em:4]Doomed by law to [A:4]endless woe,
+[G:4]May not henceforth [D:2]die and [A:2]perish
+[Bm:4]In the dreadful [Em:2]gulf be-[A:2]low,
+{repeat Refrain}
+
+{Verse 4}
+[D:4]O that birth for [G:2]ever [D:2]blessed,
+[Bm:4]When the Virgin, [A:2]full of [D:2]grace,
+[D:4]By the Holy [G:2]Ghost con-[D:2]ceiving,
+[Em:4]Bare the Saviour [A:4]of our race;
+[G:4]And the Babe, the [D:2]world's Re-[A:2]deemer,
+[Bm:4]First revealed His [Em:2]sacred [A:2]face,
+{repeat Refrain}
+
+{Verse 5}
+[D:4]This is He whom [G:2]seers in [D:2]old time
+[Bm:4]Chanted of with [A:2]one ac-[D:2]cord;
+[D:4]Whom the voices [G:2]of the [D:2]prophets
+[Em:4]Promised in their [A:4]faithful word;
+[G:4]Now He shines, the [D:2]long-ex-[A:2]pected;
+[Bm:4]Let creation [Em:2]praise its [A:2]Lord,
+{repeat Refrain}
+
+{Verse 6}
+[D:4]O ye heights of [G:2]heaven a-[D:2]dore Him;
+[Bm:4]Angel hosts, His [A:2]praises [D:2]sing;
+[D:4]Powers, dominions, [G:2]bow be-[D:2]fore Him,
+[Em:4]And extol our [A:4]God and King;
+[G:4]Let no tongue on [D:2]earth be [A:2]silent,
+[Bm:4]Every voice in [Em:2]concert [A:2]ring,
+{repeat Refrain}
+
+{Verse 7}
+[D:4]Christ, to Thee with [G:2]God the [D:2]Father,
+[Bm:4]And, O Holy [A:2]Ghost, to [D:2]Thee,
+[D:4]Hymn and chant and [G:2]high thanks-[D:2]giving,
+[Em:4]And unwearied [A:4]praises be:
+[G:4]Honour, glory, [D:2]and do-[A:2]minion,
+[Bm:4]And eternal [Em:2]victo-[A:2]ry,
+{repeat Refrain}

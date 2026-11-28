@@ -1,0 +1,28 @@
+title: Joseph Dearest, Joseph Mine
+key: G
+bpm: 100
+time: 3/4
+category: sacred
+license: pd
+rank: 88
+credit: Traditional German carol (14th–16th century), words in the original German and Latin. Melody: "Resonet in laudibus".
+aka: Joseph, lieber Joseph mein; Song of the Crib
+---
+{Verse 1}
+[G:6]Joseph, lieber [D:3]Joseph [G:3]mein,
+[G:6]hilf mir wiegen [D:3]mein Kinde-[G:3]lein!
+[C:3]Gott, der [G:3]wird dein [D:6]Lohner sein
+[G:3]im Himmel-[C:3]reich, der [D7:3]Jungfrau Kind Ma-[G:3]ria.
+
+{Refrain}
+[G:3]Eia, [D:3]eia,
+[G:3]Virgo Deum [C:3]genuit,
+[G:3]quem divina [D:3]voluit
+[C:3]clemen-[D7:3]ti-[G:6]a.
+
+{Verse 2}
+[G:6]Gerne, liebe [D:3]Maria [G:3]mein,
+[G:6]helf ich wiegen [D:3]dein Kinde-[G:3]lein!
+[C:3]Gott, der [G:3]wird mein [D:6]Lohner sein
+[G:3]im Himmel-[C:3]reich, der [D7:3]Jungfrau Kind Ma-[G:3]ria.
+{repeat Refrain}

@@ -1,0 +1,48 @@
+title: People, Look East
+key: G
+bpm: 120
+time: 3/4
+category: sacred
+license: pd
+rank: 91
+credit: Words: Eleanor Farjeon (1928). Music: "Besançon", traditional French carol melody.
+---
+{Verse 1}
+[G:6]People, look east. The [D:6]time is near
+[G:3]Of the [C:3]crowning [D:3]of the [G:3]year.
+[G:6]Make your house fair as [D:6]you are able,
+[G:3]Trim the [C:3]hearth and [D:3]set the [G:3]table.
+[C:3]People, look [D:3]east and [G:3]sing to-[Em:3]day:
+[Am:3]Love, the [D7:3]guest, is [G:6]on the way.
+
+{Verse 2}
+[G:6]Furrows, be glad. Though [D:6]earth is bare,
+[G:3]One more [C:3]seed is [D:3]planted [G:3]there:
+[G:6]Give up your strength the [D:6]seed to nourish,
+[G:3]That in [C:3]course the [D:3]flower may [G:3]flourish.
+[C:3]People, look [D:3]east and [G:3]sing to-[Em:3]day:
+[Am:3]Love, the [D7:3]rose, is [G:6]on the way.
+
+{Verse 3}
+[G:6]Birds, though you long have [D:6]ceased to build,
+[G:3]Guard the [C:3]nest that [D:3]must be [G:3]filled.
+[G:6]Even the hour when [D:6]wings are frozen
+[G:3]He for [C:3]fledging-[D:3]time has [G:3]chosen.
+[C:3]People, look [D:3]east and [G:3]sing to-[Em:3]day:
+[Am:3]Love, the [D7:3]bird, is [G:6]on the way.
+
+{Verse 4}
+[G:6]Stars, keep the watch. When [D:6]night is dim
+[G:3]One more [C:3]light the [D:3]bowl shall [G:3]brim,
+[G:6]Shining beyond the [D:6]frosty weather,
+[G:3]Bright as [C:3]sun and [D:3]moon to-[G:3]gether.
+[C:3]People, look [D:3]east and [G:3]sing to-[Em:3]day:
+[Am:3]Love, the [D7:3]star, is [G:6]on the way.
+
+{Verse 5}
+[G:6]Angels, announce with [D:6]shouts of mirth
+[G:3]Him who [C:3]brings new [D:3]life to [G:3]earth.
+[G:6]Set every peak and [D:6]valley humming
+[G:3]With the [C:3]word, the [D:3]Lord is [G:3]coming.
+[C:3]People, look [D:3]east and [G:3]sing to-[Em:3]day:
+[Am:3]Love, the [D7:3]Lord, is [G:6]on the way.

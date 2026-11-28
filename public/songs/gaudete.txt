@@ -1,0 +1,43 @@
+title: Gaudete
+key: Dm
+bpm: 100
+time: 4/4
+category: sacred
+license: pd
+rank: 81
+credit: Words and music: Piae Cantiones (1582), Latin text.
+aka: Rejoice; Christus est natus
+---
+{Refrain}
+[Dm:4]Gaudete, [C:4]gaudete!
+[F:4]Christus est [C:4]natus
+[Dm:4]ex Maria [C:4]virgine,
+[C:4]gaude-[Dm:4]te!
+
+{Verse 1}
+[Dm:4]Tempus adest [C:4]gratiae,
+[F:4]hoc quod opta-[C:4]bamus;
+[Dm:4]carmina [C:4]laetitiae
+[F:2]devote [C:2]red-[Dm:4]damus.
+{repeat Refrain}
+
+{Verse 2}
+[Dm:4]Deus homo [C:4]factus est,
+[F:4]natura mi-[C:4]rante;
+[Dm:4]mundus reno-[C:4]vatus est
+[F:2]a Christo [C:2]reg-[Dm:4]nante.
+{repeat Refrain}
+
+{Verse 3}
+[Dm:4]Ezechielis [C:4]porta
+[F:4]clausa pertran-[C:4]situr;
+[Dm:4]unde lux est [C:4]orta,
+[F:2]salus in-[C:2]veni-[Dm:4]tur.
+{repeat Refrain}
+
+{Verse 4}
+[Dm:4]Ergo nostra [C:4]contio
+[F:4]psallat iam in [C:4]lustro;
+[Dm:4]benedicat [C:4]Domino:
+[F:2]salus [C:2]Regi [Dm:4]nostro.
+{repeat Refrain}

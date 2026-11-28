@@ -1,0 +1,64 @@
+title: The Wexford Carol
+key: G
+bpm: 96
+time: 3/4
+category: sacred
+license: pd
+rank: 80
+credit: Traditional Irish carol; words and tune as collected by William Grattan Flood (published 1928).
+aka: Enniscorthy Carol; Good People All, This Christmas Time
+---
+{Verse 1}
+[N.C.:1]Good
+[G:6]people all, this [F:3]Christmas [G:3]time, Con-
+[Em:3]sider [C:3]well and [D:3]bear in [G:3]mind What
+[G:6]our good God for [F:3]us has [G:3]done In
+[Em:3]sending [C:3]His be-[D:3]loved [G:3]Son. With
+[C:3]Mary [G:3]holy [C:3]we should [D:3]pray To
+[G:3]God with [Em:3]love this [D:6]Christmas Day; In
+[G:6]Bethlehem up-[F:3]on that [G:3]morn There
+[Em:3]was a [C:3]blessed [D:3]Messiah [G:2]born.
+
+{Verse 2}
+[N.C.:1]The
+[G:6]night before that [F:3]happy [G:3]tide The
+[Em:3]noble [C:3]Virgin [D:3]and her [G:3]guide Were
+[G:6]long time seeking [F:3]up and [G:3]down To
+[Em:3]find a [C:3]lodging [D:3]in the [G:3]town. But
+[C:3]mark how [G:3]all things [C:3]came to [D:3]pass: From
+[G:3]every [Em:3]door re-[D:6]pelled, alas! As
+[G:6]long foretold, their [F:3]refuge [G:3]all Was
+[Em:3]but an [C:3]humble [D:3]ox's [G:2]stall.
+
+{Verse 3}
+[N.C.:1]Near
+[G:6]Bethlehem did [F:3]shepherds [G:3]keep Their
+[Em:3]flocks of [C:3]lambs and [D:3]feeding [G:3]sheep; To
+[G:6]whom God's angels [F:3]did ap-[G:3]pear, Which
+[Em:3]put the [C:3]shepherds [D:3]in great [G:3]fear. "Pre-
+[C:3]pare and [G:3]go," the [C:3]angels [D:3]said, "To
+[G:3]Bethlehem, [Em:3]be not a-[D:6]fraid; For
+[G:6]there you'll find, this [F:3]happy [G:3]morn, A
+[Em:3]princely [C:3]Babe, sweet [D:3]Jesus [G:2]born."
+
+{Verse 4}
+[N.C.:1]With
+[G:6]thankful heart and [F:3]joyful [G:3]mind, The
+[Em:3]shepherds [C:3]went the [D:3]Babe to [G:3]find, And
+[G:6]as God's angel [F:3]had fore-[G:3]told, They
+[Em:3]did our [C:3]Saviour [D:3]Christ be-[G:3]hold. With-
+[C:3]in a [G:3]manger [C:3]He was [D:3]laid, And
+[G:3]by His [Em:3]side the [D:6]Virgin Maid, At-
+[G:6]tending on the [F:3]Lord of [G:3]Life, Who
+[Em:3]came on [C:3]earth to [D:3]end all [G:2]strife.
+
+{Verse 5}
+[N.C.:1]There
+[G:6]were three wise men [F:3]from a-[G:3]far Di-
+[Em:3]rected [C:3]by a [D:3]glorious [G:3]star, And
+[G:6]on they wandered [F:3]night and [G:3]day Un-
+[Em:3]til they [C:3]came where [D:3]Jesus [G:3]lay. And
+[C:3]when they [G:3]came un-[C:3]to that [D:3]place Where
+[G:3]our be-[Em:3]loved [D:6]Messiah was, They
+[G:6]humbly cast them [F:3]at His [G:3]feet, With
+[Em:3]gifts of [C:3]gold and [D:3]incense [G:2]sweet.

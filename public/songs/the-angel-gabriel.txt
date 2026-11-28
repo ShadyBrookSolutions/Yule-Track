@@ -1,0 +1,39 @@
+title: The Angel Gabriel from Heaven Came
+key: Dm
+bpm: 108
+time: 3/4
+category: sacred
+license: pd
+rank: 90
+credit: Words: Sabine Baring-Gould (1922), from the Basque carol "Birjina gaztetto bat zegoen". Music: "Gabriel's Message", Basque melody.
+aka: Gabriel's Message; The Angel Gabriel
+---
+{Verse 1}
+[N.C.:1]The
+[Dm:3]angel [Gm:3]Gabriel [A7:3]from heaven [Dm:2]came, His
+[Dm:3]wings as [Gm:3]drifted snow, [A7:3]his eyes as [Dm:3]flame; "All
+[F:6]hail," said he, "thou [C:6]lowly maiden [Dm:3]Ma-[A7:3]ry,
+
+{Refrain}
+[Dm:3]Most highly [Gm:3]favoured [A7:3]lady," [Dm:3]Glo-[A7:3]ri-[Dm:3]a!
+
+{Verse 2}
+[N.C.:1]"For
+[Dm:3]known a [Gm:3]blessed Mother [A7:3]thou shalt [Dm:2]be, All
+[Dm:3]gener-[Gm:3]ations laud [A7:3]and honour [Dm:3]thee, Thy
+[F:6]Son shall be Em-[C:6]manuel, by seers [Dm:3]fore-[A7:3]told,
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:1]Then
+[Dm:3]gentle [Gm:3]Mary meekly [A7:3]bowed her [Dm:2]head, "To
+[Dm:3]me be [Gm:3]as it pleaseth [A7:3]God," she [Dm:3]said, "My
+[F:6]soul shall laud and [C:6]magnify His [Dm:3]holy [A7:3]Name."
+{repeat Refrain}
+
+{Verse 4}
+[N.C.:1]Of
+[Dm:3]her, Em-[Gm:3]manuel, the [A7:3]Christ, was [Dm:2]born In
+[Dm:3]Bethle-[Gm:3]hem, all on a [A7:3]Christmas [Dm:3]morn, And
+[F:6]Christian folk through-[C:6]out the world will [Dm:3]ever [A7:3]say—
+{repeat Refrain}

@@ -1,0 +1,124 @@
+title: Children, Go Where I Send Thee
+key: G
+bpm: 120
+time: 4/4
+category: sacred
+license: pd
+rank: 76
+credit: Traditional African-American spiritual.
+aka: Little Bitty Baby, Born in Bethlehem
+---
+{Verse 1}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]one by one:
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 2}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]two by two:
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 3}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]three by three:
+[C:4]Three for the Hebrew [G:4]children,
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 4}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]four by four:
+[C:4]Four for the four that stood [G:4]at the door,
+[C:4]Three for the Hebrew [G:4]children,
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 5}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]five by five:
+[C:4]Five for the gospel [G:4]preachers,
+[C:4]Four for the four that stood [G:4]at the door,
+[C:4]Three for the Hebrew [G:4]children,
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 6}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]six by six:
+[C:4]Six for the six that [G:4]never got fixed,
+[C:4]Five for the gospel [G:4]preachers,
+[C:4]Four for the four that stood [G:4]at the door,
+[C:4]Three for the Hebrew [G:4]children,
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 7}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]seven by seven:
+[C:4]Seven for the seven that [G:4]never got to heaven,
+[C:4]Six for the six that [G:4]never got fixed,
+[C:4]Five for the gospel [G:4]preachers,
+[C:4]Four for the four that stood [G:4]at the door,
+[C:4]Three for the Hebrew [G:4]children,
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 8}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]eight by eight:
+[C:4]Eight for the eight that [G:4]stood at the gate,
+[C:4]Seven for the seven that [G:4]never got to heaven,
+[C:4]Six for the six that [G:4]never got fixed,
+[C:4]Five for the gospel [G:4]preachers,
+[C:4]Four for the four that stood [G:4]at the door,
+[C:4]Three for the Hebrew [G:4]children,
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 9}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]nine by nine:
+[C:4]Nine for the nine all [G:4]dressed so fine,
+[C:4]Eight for the eight that [G:4]stood at the gate,
+[C:4]Seven for the seven that [G:4]never got to heaven,
+[C:4]Six for the six that [G:4]never got fixed,
+[C:4]Five for the gospel [G:4]preachers,
+[C:4]Four for the four that stood [G:4]at the door,
+[C:4]Three for the Hebrew [G:4]children,
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.
+
+{Verse 10}
+[G:4]Children, go [G:4]where I send thee;
+[D7:4]How shall I [G:4]send thee?
+[C:4]Well, I'm gonna send thee [G:4]ten by ten:
+[C:4]Ten for the Ten Com-[G:4]mandments,
+[C:4]Nine for the nine all [G:4]dressed so fine,
+[C:4]Eight for the eight that [G:4]stood at the gate,
+[C:4]Seven for the seven that [G:4]never got to heaven,
+[C:4]Six for the six that [G:4]never got fixed,
+[C:4]Five for the gospel [G:4]preachers,
+[C:4]Four for the four that stood [G:4]at the door,
+[C:4]Three for the Hebrew [G:4]children,
+[C:4]Two for Paul and [G:4]Silas,
+[C:4]One for the little bitty [G:4]baby,
+[D7:4]Who was born, born, born in [G:4]Bethlehem.

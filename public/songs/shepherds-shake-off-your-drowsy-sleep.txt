@@ -1,0 +1,46 @@
+title: Shepherds, Shake Off Your Drowsy Sleep
+key: G
+bpm: 120
+time: 3/4
+category: sacred
+license: pd
+rank: 96
+credit: Traditional Besançon carol; traditional English words (19th century). Music: "Besançon", traditional French melody.
+---
+{Verse 1}
+[G:6]Shepherds, shake off your [D:6]drowsy sleep,
+[G:3]Rise and [C:3]leave your [D:3]silly [G:3]sheep;
+[G:6]Angels from heaven a-[D:6]round loud singing,
+[G:3]Tidings [C:3]of great [D:3]joy are [G:3]bringing.
+
+{Refrain}
+[C:3]Shepherds, the [D:3]chorus [G:3]come and [Em:3]swell!
+[Am:3]Sing No-[D7:3]el, O [G:6]sing Noel!
+
+{Verse 2}
+[G:6]Hark! even now the [D:6]bells ring round,
+[G:3]Listen [C:3]to their [D:3]merry [G:3]sound;
+[G:6]Hark! how the birds new [D:6]songs are making,
+[G:3]As if [C:3]winter's [D:3]chains were [G:3]breaking.
+{repeat Refrain}
+
+{Verse 3}
+[G:6]See how the flowers all [D:6]burst anew,
+[G:3]Thinking [C:3]snow is [D:3]summer [G:3]dew;
+[G:6]See how the stars a-[D:6]fresh are glowing,
+[G:3]All their [C:3]brightest [D:3]beams be-[G:3]stowing.
+{repeat Refrain}
+
+{Verse 4}
+[G:6]Cometh at length the [D:6]age of peace,
+[G:3]Strife and [C:3]sorrow [D:3]now shall [G:3]cease;
+[G:6]Prophets foretold the [D:6]wondrous story
+[G:3]Of this [C:3]Heaven-born [D:3]Prince of [G:3]Glory.
+{repeat Refrain}
+
+{Verse 5}
+[G:6]Shepherds! then up and [D:6]quick away,
+[G:3]Seek the [C:3]Babe ere [D:3]break of [G:3]day;
+[G:6]He is the hope of [D:6]every nation,
+[G:3]All in [C:3]Him shall [D:3]find sal-[G:3]vation.
+{repeat Refrain}

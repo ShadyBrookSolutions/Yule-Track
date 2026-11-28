@@ -1,0 +1,39 @@
+title: Brightest and Best
+key: G
+bpm: 108
+time: 3/4
+category: sacred
+license: pd
+rank: 86
+credit: Words: Reginald Heber (1811). Music: "Morning Star", James P. Harding (1892).
+aka: Brightest and Best of the Sons of the Morning
+---
+{Verse 1}
+[G:3]Brightest and [C:3]best of the [G:3]sons of the [D:3]morning,
+[G:3]Dawn on our [Em:3]darkness, and [A7:3]lend us thine [D:3]aid;
+[G:3]Star of the [C:3]East, the ho-[G:3]rizon a-[Em:3]dorning,
+[C:3]Guide where our [G:3]infant Re-[D7:3]deemer is [G:3]laid.
+
+{Verse 2}
+[G:3]Cold on His [C:3]cradle the [G:3]dew-drops are [D:3]shining,
+[G:3]Low lies His [Em:3]head with the [A7:3]beasts of the [D:3]stall;
+[G:3]Angels a-[C:3]dore Him in [G:3]slumber re-[Em:3]clining,
+[C:3]Maker, and [G:3]Monarch, and [D7:3]Saviour of [G:3]all.
+
+{Verse 3}
+[G:3]Say, shall we [C:3]yield Him, in [G:3]costly de-[D:3]votion,
+[G:3]Odours of [Em:3]Edom, and [A7:3]offerings di-[D:3]vine?
+[G:3]Gems of the [C:3]mountain, and [G:3]pearls of the [Em:3]ocean,
+[C:3]Myrrh from the [G:3]forest, or [D7:3]gold from the [G:3]mine?
+
+{Verse 4}
+[G:3]Vainly we [C:3]offer each [G:3]ample ob-[D:3]lation,
+[G:3]Vainly with [Em:3]gifts would His [A7:3]favour se-[D:3]cure;
+[G:3]Richer by [C:3]far is the [G:3]heart's ado-[Em:3]ration,
+[C:3]Dearer to [G:3]God are the [D7:3]prayers of the [G:3]poor.
+
+{Verse 5}
+[G:3]Brightest and [C:3]best of the [G:3]sons of the [D:3]morning,
+[G:3]Dawn on our [Em:3]darkness, and [A7:3]lend us thine [D:3]aid;
+[G:3]Star of the [C:3]East, the ho-[G:3]rizon a-[Em:3]dorning,
+[C:3]Guide where our [G:3]infant Re-[D7:3]deemer is [G:3]laid.

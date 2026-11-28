@@ -1,0 +1,101 @@
+title: Masters in This Hall
+key: Dm
+bpm: 132
+time: 4/4
+category: sacred
+license: pd
+rank: 83
+credit: Words: William Morris (1860). Music: traditional French melody.
+---
+{Verse 1}
+[Dm:4]Masters in this [A7:4]hall,
+[Dm:4]Hear ye news to-[C:4]day
+[F:4]Brought from [C:4]over sea,
+[Dm:4]And ever [A7:2]I you [Dm:2]pray:
+
+{Refrain}
+[Dm:4]Nowell! No-[C:4]well! No-
+[F:4]well! Nowell [C:4]sing we clear!
+[F:4]Holpen are all [C:4]folk on earth,
+[Dm:4]Born is God's [A7:2]Son so [Dm:2]dear:
+[Dm:4]Nowell! No-[C:4]well! No-
+[F:4]well! Nowell [C:4]sing we loud!
+[F:4]God today hath [C:4]poor folk raised
+[Dm:4]And cast a-[A7:2]down the [Dm:2]proud.
+
+{Verse 2}
+[Dm:4]Going o'er the [A7:4]hills,
+[Dm:4]Through the milk-white [C:4]snow,
+[F:4]Heard I [C:4]ewes bleat
+[Dm:4]While the wind [A7:2]did [Dm:2]blow:
+{repeat Refrain}
+
+{Verse 3}
+[Dm:4]Shepherds many an [A7:4]one
+[Dm:4]Sat among the [C:4]sheep,
+[F:4]No man spake [C:4]more word
+[Dm:4]Than they had [A7:2]been a-[Dm:2]sleep:
+{repeat Refrain}
+
+{Verse 4}
+[Dm:4]Quoth I, "Fellows [A7:4]mine,
+[Dm:4]Why this guise sit [C:4]ye?
+[F:4]Making but [C:4]dull cheer,
+[Dm:4]Shepherds though [A7:2]ye [Dm:2]be?"
+{repeat Refrain}
+
+{Verse 5}
+[Dm:4]"Shepherds should of [A7:4]right
+[Dm:4]Leap and dance and [C:4]sing,
+[F:4]Thus to see [C:4]ye sit,
+[Dm:4]Is a right [A7:2]strange [Dm:2]thing."
+{repeat Refrain}
+
+{Verse 6}
+[Dm:4]Quoth these fellows [A7:4]then,
+[Dm:4]"To Bethlem town we [C:4]go,
+[F:4]To see a [C:4]mighty Lord
+[Dm:4]Lie in [A7:2]manger [Dm:2]low."
+{repeat Refrain}
+
+{Verse 7}
+[Dm:4]"How name ye this [A7:4]Lord,
+[Dm:4]Shepherds?" then said [C:4]I,
+[F:4]"Very God," [C:4]they said,
+[Dm:4]"Come from [A7:2]Heaven [Dm:2]high."
+{repeat Refrain}
+
+{Verse 8}
+[Dm:4]Then to Bethlem [A7:4]town
+[Dm:4]We went two and [C:4]two,
+[F:4]And in a [C:4]sorry place
+[Dm:4]Heard the [A7:2]oxen [Dm:2]low.
+{repeat Refrain}
+
+{Verse 9}
+[Dm:4]Therein did we [A7:4]see
+[Dm:4]A sweet and goodly [C:4]may
+[F:4]And a fair [C:4]old man,
+[Dm:4]Upon the straw [A7:2]she [Dm:2]lay.
+{repeat Refrain}
+
+{Verse 10}
+[Dm:4]And a little [A7:4]Child
+[Dm:4]On her arm had [C:4]she,
+[F:4]"Wot ye who [C:4]this is?"
+[Dm:4]Said the [A7:2]hinds to [Dm:2]me.
+{repeat Refrain}
+
+{Verse 11}
+[Dm:4]Ox and ass Him [A7:4]know,
+[Dm:4]Kneeling on their [C:4]knee,
+[F:4]Wondrous [C:4]joy had I
+[Dm:4]This little [A7:2]Babe to [Dm:2]see.
+{repeat Refrain}
+
+{Verse 12}
+[Dm:4]This is Christ the [A7:4]Lord,
+[Dm:4]Masters, be ye [C:4]glad!
+[F:4]Christmas [C:4]is come in,
+[Dm:4]And no folk [A7:2]should be [Dm:2]sad.
+{repeat Refrain}

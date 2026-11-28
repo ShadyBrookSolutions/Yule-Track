@@ -1,0 +1,65 @@
+title: Gloucestershire Wassail
+key: G
+bpm: 132
+time: 3/4
+category: secular
+license: pd
+rank: 93
+credit: Traditional English wassail song from Gloucestershire.
+aka: Wassail, Wassail All Over the Town
+---
+{Verse 1}
+[N.C.:1]Was-
+[G:3]sail! was-[D:3]sail! all [G:6]over the town, Our
+[G:3]toast it is [C:3]white and our [D:6]ale it is brown; Our
+[G:3]bowl it is [C:3]made of the [G:3]white maple [D:3]tree; With the
+[G:3]wassailing [D7:3]bowl, we'll [G:5]drink to thee.
+
+{Verse 2}
+[N.C.:1]So
+[G:3]here is to [D:3]Cherry and [G:6]to his right cheek, Pray
+[G:3]God send our [C:3]master a [D:6]good piece of beef, And a
+[G:3]good piece of [C:3]beef that [G:3]may we all [D:3]see; With the
+[G:3]wassailing [D7:3]bowl, we'll [G:5]drink to thee.
+
+{Verse 3}
+[N.C.:1]And
+[G:3]here is to [D:3]Dobbin and [G:6]to his right eye, Pray
+[G:3]God send our [C:3]master a [D:6]good Christmas pie, And a
+[G:3]good Christmas [C:3]pie that [G:3]may we all [D:3]see; With our
+[G:3]wassailing [D7:3]bowl we'll [G:5]drink to thee.
+
+{Verse 4}
+[N.C.:1]So
+[G:3]here is to [D:3]Broad May and [G:6]to her broad horn, May
+[G:3]God send our [C:3]master a [D:6]good crop of corn, And a
+[G:3]good crop of [C:3]corn that [G:3]may we all [D:3]see; With the
+[G:3]wassailing [D7:3]bowl, we'll [G:5]drink to thee.
+
+{Verse 5}
+[N.C.:1]And
+[G:3]here is to [D:3]Fillpail and [G:6]to her left ear, Pray
+[G:3]God send our [C:3]master a [D:6]happy New Year, And a
+[G:3]happy New [C:3]Year as [G:3]e'er he did [D:3]see; With our
+[G:3]wassailing [D7:3]bowl we'll [G:5]drink to thee.
+
+{Verse 6}
+[N.C.:1]And
+[G:3]here is to [D:3]Colly and [G:6]to her long tail, Pray
+[G:3]God send our [C:3]master he [D:6]never may fail A
+[G:3]bowl of strong [C:3]beer; I [G:3]pray you draw [D:3]near, And our
+[G:3]jolly was-[D7:3]sail it's then [G:5]you shall hear.
+
+{Verse 7}
+[N.C.:1]Come,
+[G:3]butler, come [D:3]fill us a [G:6]bowl of the best, Then we
+[G:3]hope that your [C:3]soul in [D:6]heaven may rest; But
+[G:3]if you do [C:3]draw us a [G:3]bowl of the [D:3]small, Then
+[G:3]down shall go [D7:3]butler, [G:5]bowl and all.
+
+{Verse 8}
+[N.C.:1]Then
+[G:3]here's to the [D:3]maid in the [G:6]lily white smock, Who
+[G:3]tripped to the [C:3]door and [D:6]slipped back the lock! Who
+[G:3]tripped to the [C:3]door and [G:3]pulled back the [D:3]pin, For to
+[G:3]let these jolly [D7:3]wassailers [G:5]in.

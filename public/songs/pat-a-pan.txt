@@ -1,0 +1,33 @@
+title: Pat-a-Pan
+key: Dm
+bpm: 132
+time: 4/4
+category: sacred
+license: pd
+rank: 77
+credit: Words and music: Bernard de La Monnoye (1720), Burgundian carol; traditional English version.
+aka: Willie, Take Your Little Drum; Patapan
+---
+{Verse 1}
+[Dm:4]Willie, take your [A7:2]little [Dm:2]drum,
+[Dm:4]With your whistle, [A7:2]Robin, [Dm:2]come!
+[F:2]When we [C:2]hear the [F:4]fife and drum,
+[Dm:2]Tu-re-lu-re-[A7:2]lu, [Dm:4]pat-a-pat-a-pan,
+[Gm:2]When we [Dm:2]hear the [A7:4]fife and drum,
+[Dm:4]Christmas should be [A7:2]frolic-[Dm:2]some.
+
+{Verse 2}
+[Dm:4]Thus the men of [A7:2]olden [Dm:2]days
+[Dm:4]Loved the King of [A7:2]kings to [Dm:2]praise:
+[F:2]When they [C:2]hear the [F:4]fife and drum,
+[Dm:2]Tu-re-lu-re-[A7:2]lu, [Dm:4]pat-a-pat-a-pan,
+[Gm:2]When they [Dm:2]hear the [A7:4]fife and drum,
+[Dm:4]Sure our children [A7:2]won't be [Dm:2]dumb!
+
+{Verse 3}
+[Dm:4]God and man are [A7:2]now be-[Dm:2]come
+[Dm:4]More at one than [A7:2]fife and [Dm:2]drum.
+[F:2]When you [C:2]hear the [F:4]fife and drum,
+[Dm:2]Tu-re-lu-re-[A7:2]lu, [Dm:4]pat-a-pat-a-pan,
+[Gm:2]When you [Dm:2]hear the [A7:4]fife and drum,
+[Dm:4]Dance, and make the [A7:2]village [Dm:2]hum!

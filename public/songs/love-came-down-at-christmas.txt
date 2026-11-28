@@ -1,0 +1,26 @@
+title: Love Came Down at Christmas
+key: G
+bpm: 92
+time: 3/4
+category: sacred
+license: pd
+rank: 84
+credit: Words: Christina Rossetti (1885). Music: "Gartan", traditional Irish melody.
+---
+{Verse 1}
+[G:6]Love came down at [D:6]Christmas,
+[G:3]Love all [C:3]lovely, [D:6]Love Divine;
+[G:6]Love was born at [Em:6]Christmas,
+[C:3]Star and [D:3]Angels [G:6]gave the sign.
+
+{Verse 2}
+[G:6]Worship we the [D:6]Godhead,
+[G:3]Love In-[C:3]carnate, [D:6]Love Divine;
+[G:6]Worship we our [Em:6]Jesus:
+[C:3]But where-[D:3]with for [G:6]sacred sign?
+
+{Verse 3}
+[G:6]Love shall be our [D:6]token,
+[G:3]Love be [C:3]yours and [D:6]love be mine,
+[G:6]Love to God and [Em:6]to all men,
+[C:3]Love for [D:3]plea and [G:6]gift and sign.

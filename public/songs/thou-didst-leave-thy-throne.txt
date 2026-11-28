@@ -1,0 +1,54 @@
+title: Thou Didst Leave Thy Throne
+key: G
+bpm: 144
+time: 6/8
+category: sacred
+license: pd
+rank: 95
+credit: Words: Emily E. S. Elliott (1864). Music: "Margaret", Timothy R. Matthews (1876).
+---
+{Verse 1}
+[N.C.:2]Thou didst
+[G:6]leave Thy throne and Thy [C:6]kingly crown, When Thou
+[G:6]camest to earth for [D:6]me; But in
+[G:6]Bethlehem's home was there [C:6]found no room For Thy
+[G:6]holy [D7:6]nativi-[G:4]ty.
+
+{Refrain}
+[C:6]O come to my [G:6]heart, Lord [D:6]Jesus, There is
+[G:6]room in my [D7:6]heart for [G:6]Thee.
+
+{Verse 2}
+[N.C.:2]Heaven's
+[G:6]arches rang when the [C:6]angels sang, Pro-
+[G:6]claiming Thy royal de-[D:6]gree; But of
+[G:6]lowly birth didst Thou [C:6]come to earth, And in
+[G:6]great hu-[D7:6]mili-[G:4]ty.
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:2]The
+[G:6]foxes found rest, and the [C:6]birds their nest In the
+[G:6]shade of the forest [D:6]tree; But Thy
+[G:6]couch was the sod, O Thou [C:6]Son of God, In the
+[G:6]deserts of [D7:6]Gali-[G:4]lee.
+{repeat Refrain}
+
+{Verse 4}
+[N.C.:2]Thou
+[G:6]camest, O Lord, with the [C:6]living word That should
+[G:6]set Thy people [D:6]free; But with
+[G:6]mocking scorn, and with [C:6]crown of thorn, They
+[G:6]bore Thee to [D7:6]Calva-[G:4]ry.
+{repeat Refrain}
+
+{Verse 5}
+[N.C.:2]When the
+[G:6]heavens shall ring, and the [C:6]angels sing, At Thy
+[G:6]coming to victo-[D:6]ry, Let Thy
+[G:6]voice call me home, saying [C:6]"Yet there is room, There is
+[G:6]room at My [D7:6]side for [G:4]thee."
+
+{Final Refrain}
+[C:6]My heart shall re-[G:6]joice, Lord [D:6]Jesus, When Thou
+[G:6]comest and [D7:6]callest for [G:6]me.

@@ -1,0 +1,36 @@
+title: The Boar's Head Carol
+key: G
+bpm: 100
+time: 4/4
+category: secular
+license: pd
+rank: 82
+credit: Traditional English carol (15th century), as sung at The Queen's College, Oxford.
+aka: Caput apri defero
+---
+{Verse 1}
+[N.C.:1]The
+[G:4]boar's head in [D:4]hand bear [G:4]I, Be-
+[C:4]deck'd with bays and [D:4]rose-ma-[G:4]ry; And
+[Em:4]I pray you, my [Am:4]masters, be [D:4]merry, Quot
+[G:4]estis [C:2]in con-[D7:2]vivi-[G:3]o.
+
+{Refrain}
+[G:4]Caput a-[D:4]pri de-[G:4]fero,
+[C:2]Reddens [G:2]laudes [D7:4]Domi-[G:4]no.
+
+{Verse 2}
+[N.C.:1]The
+[G:4]boar's head, as [D:4]I under-[G:4]stand, Is the
+[C:4]rarest dish in [D:4]all this [G:4]land, Which
+[Em:4]thus bedeck'd with a [Am:4]gay gar-[D:4]land Let us
+[G:4]servi-[C:2]re can-[D7:2]ti-[G:3]co.
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:1]Our
+[G:4]steward hath pro-[D:4]vided [G:4]this In
+[C:4]honour of the [D:4]King of [G:4]bliss; Which
+[Em:4]on this day to [Am:4]be served [D:4]is In
+[G:4]Regi-[C:2]nensi [D7:2]atri-[G:3]o.
+{repeat Refrain}
