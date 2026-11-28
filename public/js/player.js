@@ -3,7 +3,10 @@ import { parseSong } from './songformat.js';
 import { transposeChord, transposeKey, voiceHands, keyPrefersFlats, isNoChord, LEVELS } from './theory.js';
 import { arrange, STYLES, styleById } from './styles.js';
 import { keyboardSVG } from './keyboard.js';
-import { playChord, click, unlockAudio } from './audio.js';
+import * as engine from './engine.js';
+import { playChord, click, unlockAudio } from './engine.js';
+import { Band, BEATS, beatById, autoBeat, autoProduction } from './band.js';
+import { startTutorial } from './tutorial.js';
 import { store } from './store.js';
 import { esc, toast, sheet, songById, addToSetSheet } from './app.js';
 
@@ -15,6 +18,8 @@ const ICON = {
   loop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></svg>',
   plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
   gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
+  band: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>',
+  sound: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>',
   next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l7 6-7 6M17 6v12"/></svg>',
 };
 
@@ -54,6 +59,10 @@ export async function openPlayer(app, id, ctx) {
     tempo: saved.tempo || 100,
     beat: 0, playing: false, raf: 0, lastT: 0, current: -1,
     loop: null, wake: null, countTimers: [], lastSetTop: -1,
+    beatSel: saved.beat || 'auto',
+    prodSel: saved.production || 'auto',
+    anchor: { time: 0, beat: 0 },
+    bandPlayer: new Band(),
   };
   P.onResize = () => { measure(); applyBeat(); };
   P.onVis = () => { if (document.hidden && P.playing) pause(); };
@@ -68,6 +77,112 @@ export async function openPlayer(app, id, ctx) {
   P.app = app;
   P.rows = arrange(song, P.style);
   render(app);
+  if (!store.prefs.tutorialDone) setTimeout(() => P && P.id === id && runTutorial(), 700);
+}
+
+// ---------------------------------------------------------------------------
+// Sound: engine prefs, band, transport clock
+
+function bandPrefs() {
+  return { on: false, chords: 'piano', bass: 'upright', vol: { chords: 0.8, bass: 0.8, drums: 0.7, master: 0.9 }, mute: {}, ...store.prefs.band };
+}
+function saveBandPrefs(patch) {
+  const b = { ...bandPrefs(), ...patch };
+  store.setPref('band', b);
+  return b;
+}
+function applyEnginePrefs() {
+  const b = bandPrefs();
+  engine.setInstrument('chords', b.chords);
+  engine.setInstrument('bass', b.bass);
+  engine.setMix({ vol: b.vol, mute: b.mute });
+}
+applyEnginePrefs();
+
+const effBeat = () => (P.beatSel === 'auto' ? autoBeat(P.style, P.song.meta) : P.beatSel);
+const effProduction = () => (P.prodSel === 'auto' ? autoProduction(P.style, P.song.meta, effBeat()) : P.prodSel);
+
+const clock = {
+  bpm: () => bpm(),
+  beatToTime: (b) => P.anchor.time + ((b - P.anchor.beat) * 60) / bpm(),
+  timeToBeat: (t) => P.anchor.beat + ((t - P.anchor.time) * bpm()) / 60,
+};
+
+/** Re-anchor the transport at the current beat (after seek, loop wrap or tempo change). */
+function retime() {
+  if (!P) return;
+  P.anchor = { time: engine.audioTime(), beat: P.beat };
+  if (P.playing && bandPrefs().on) P.bandPlayer.resync();
+}
+
+function bandSong() {
+  const rows = P.rows.map((r, i) => ({ start: r.start, beats: r.beats, chord: P.names[i] }));
+  let lead = 0;
+  for (const r of P.rows) { if (r.chord === 'N.C.') lead += r.beats; else break; }
+  const bpb = P.song.meta.beatsPerBar || 4;
+  return {
+    rows, bpb, barOffset: lead % bpb, totalBeats: P.song.totalBeats,
+    chordNotes: (i) => P.voicings[i] && P.voicings[i].rh.notes,
+    loop: () => P.loop,
+  };
+}
+
+function startBand() {
+  const b = bandPrefs();
+  if (!b.on || !P.playing) return;
+  P.bandPlayer.beat = effBeat();
+  P.bandPlayer.start(bandSong(), clock);
+}
+
+/** Download the recordings this song needs for the chosen instruments. */
+async function preloadSound() {
+  if (!P || !engine.ensure()) return;
+  const chordNotes = new Set();
+  for (const v of P.voicings) if (v) { v.rh.notes.forEach((n) => { chordNotes.add(n); chordNotes.add(n + 12); }); v.lh?.notes.forEach((n) => chordNotes.add(n)); }
+  const bassNotes = [];
+  for (let n = 28; n <= 52; n++) bassNotes.push(n);
+  const name = engine.instrumentById(bandPrefs().chords).name;
+  let shown = false;
+  const progress = (d, total) => {
+    if (total > 4 && d < total) { shown = true; setLoading(`Loading ${name} ${Math.round((d / total) * 100)}%`); }
+  };
+  const [a, b] = await Promise.all([
+    engine.preload('chords', [...chordNotes], progress),
+    bandPrefs().on ? engine.preload('bass', bassNotes) : Promise.resolve({ failed: 0 }),
+  ]);
+  if (shown || a.failed || b.failed) setLoading(a.failed || b.failed ? 'Some sounds could not load, using synth instead' : '', a.failed || b.failed ? 3000 : 0);
+}
+function setLoading(msg, hideAfter = 0) {
+  const el = P?.root?.querySelector('.loading');
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.toggle('hidden', !msg);
+  clearTimeout(setLoading.t);
+  if (msg && hideAfter) setLoading.t = setTimeout(() => el.classList.add('hidden'), hideAfter);
+}
+
+function toggleBand() {
+  const on = !bandPrefs().on;
+  saveBandPrefs({ on });
+  P.root.querySelector('[data-band]').setAttribute('aria-pressed', on);
+  updateSoundChip();
+  engine.ensure();
+  engine.applyProduction(effProduction());
+  if (on) { preloadSound(); startBand(); toast(`Band on · ${beatById(effBeat()).name}`); }
+  else { P.bandPlayer.stop(); toast('Band off'); }
+}
+
+function updateSoundChip() {
+  const chip = P.root.querySelector('[data-sound]');
+  if (!chip) return;
+  const b = bandPrefs();
+  chip.innerHTML = `${ICON.sound}<span>${b.on ? esc(beatById(effBeat()).name) : 'Band off'} · ${esc(engine.instrumentById(b.chords).name)}</span> ▾`;
+}
+
+function runTutorial() {
+  if (!P) return;
+  pause();
+  startTutorial(P.root, () => store.setPref('tutorialDone', true));
 }
 
 // ---------------------------------------------------------------------------
@@ -86,7 +201,7 @@ function rowHTML(r, i) {
   else if (r.cont) lyric = `<div class="lyric cont"></div>`;
   else if (!r.lyric) lyric = `<div class="lyric instrumental">♪</div>`;
   else lyric = `<div class="lyric">${esc(r.lyric)}</div>`;
-  return `<div class="row" data-i="${i}">${lyric}<div class="chord"></div><button class="kbd" type="button" aria-label="Play chord"></button></div>`;
+  return `<div class="row${r.cont ? ' cont-row' : ''}" data-i="${i}">${lyric}<div class="chord"></div><button class="kbd" type="button" aria-label="Play chord"></button></div>`;
 }
 
 function render(app) {
@@ -115,13 +230,18 @@ function render(app) {
       <a class="hbtn" href="${set ? `#/set/${set.id}` : '#/'}" aria-label="Back">${ICON.back}</a>
       <div class="p-title"><h1>${esc(song.meta.title)}</h1><p>${set ? `${esc(set.name)} · ${ctx.index + 1} of ${set.songs.length} · ` : ''}${song.meta.time} · <span data-bpm></span> bpm${song.meta.license === 'placeholder' ? ' · lyrics pending' : ''}</p></div>
       <button class="hbtn" data-fav aria-pressed="${fav}" aria-label="Favorite" style="font-size:22px">${fav ? '★' : '☆'}</button>
-      <button class="hbtn" data-addset aria-label="Add to setlist">${ICON.plus}</button>
+      ${nextSong ? `<a class="hbtn" href="#/song/${nextId}?set=${set.id}&i=${ctx.index + 1}" aria-label="Next song in setlist">${ICON.next}</a>` : `<button class="hbtn" data-addset aria-label="Add to setlist">${ICON.plus}</button>`}
       <button class="hbtn" data-settings aria-label="Settings">${ICON.gear}</button>
     </header>
-    <div class="colheads"><span>Lyrics</span><button data-arr class="arr-btn">${esc(styleById(P.style).name)} · ${esc(LEVELS.find((l) => l.id === P.level).name)} ▾</button></div>
+    <div class="toolbar">
+      <button class="tchip" data-arr aria-label="Arrangement: style and hands">${ICON.band}<span>${esc(styleById(P.style).name)} · ${esc(LEVELS.find((l) => l.id === P.level).name)}</span> ▾</button>
+      <button class="tchip" data-sound aria-label="Sound and band"></button>
+    </div>
+    <div class="colheads" aria-hidden="true"><span>Lyrics</span><span>Chord</span><span>${P.level >= 2 ? 'Hands' : 'Right hand'}</span></div>
     <div class="stage">
       <div class="scroller"><div class="rows"><div class="spacer-top"></div>${html}<div class="spacer-bottom"></div></div></div>
       <div class="now-band"></div>
+      <div class="loading hidden" role="status"></div>
     </div>
     <footer class="p-foot">
       <div class="tempo-row"><span>Tempo</span><input type="range" min="50" max="150" step="5" value="${P.tempo}" aria-label="Tempo percent"><output></output></div>
@@ -130,7 +250,7 @@ function render(app) {
         <button class="round" data-prev aria-label="Back one line">${ICON.prev}</button>
         <button class="play" data-play aria-label="Play">${ICON.play}</button>
         <button class="round" data-loopcur aria-pressed="false" aria-label="Loop current section">${ICON.loop}</button>
-        ${nextSong ? `<a class="round" href="#/song/${nextId}?set=${set.id}&i=${ctx.index + 1}" aria-label="Next song">${ICON.next}</a>` : ''}
+        <button class="round" data-band aria-pressed="${bandPrefs().on}" aria-label="Backing band">${ICON.sound}</button>
       </div>
     </footer></div>`;
 
@@ -143,7 +263,10 @@ function render(app) {
 
   updateChords();
   updateTempoLabel();
+  updateSoundChip();
   bindEvents(root);
+  engine.applyProduction(effProduction());
+  if (engine.hasAudio()) preloadSound();
   measure();
   applyBeat(true);
   if (document.fonts?.ready) document.fonts.ready.then(() => { if (P) { measure(); applyBeat(true); } });
@@ -156,6 +279,7 @@ function updateChords() {
   const names = P.rows.map((r) => transposeChord(r.chord, P.semis, key));
   const voicings = voiceHands(names, { level: P.level, register: styleById(P.style).register });
   P.voicings = voicings;
+  P.names = names;
   names.forEach((name, i) => {
     const row = P.rowEls[i];
     const same = i > 0 && names[i - 1] === name && P.rows[i - 1].sectionIndex === P.rows[i].sectionIndex;
@@ -247,10 +371,11 @@ function applyBeat(force) {
 
 function frame(t) {
   if (!P || !P.playing) return;
-  const dt = Math.min(0.1, (t - P.lastT) / 1000);
-  P.lastT = t;
-  P.beat += dt * bpm() / 60;
-  if (P.loop && P.beat >= P.loop.end) P.beat = P.loop.start + (P.beat - P.loop.end);
+  P.beat = clock.timeToBeat(engine.audioTime());
+  if (P.loop && P.beat >= P.loop.end) {
+    P.beat = P.loop.start + (P.beat - P.loop.end);
+    retime();
+  }
   if (P.beat >= P.song.totalBeats) {
     P.beat = P.song.totalBeats - 0.001;
     applyBeat();
@@ -276,10 +401,13 @@ function play() {
   unlockAudio();
   if (P.atEnd) { P.beat = P.loop ? P.loop.start : 0; P.atEnd = false; applyBeat(true); }
   setPlayIcon(true);
+  engine.applyProduction(effProduction());
+  preloadSound();
   const begin = () => {
     clearCountIn();
     P.playing = true;
-    P.lastT = performance.now();
+    P.anchor = { time: engine.audioTime(), beat: P.beat };
+    startBand();
     P.raf = requestAnimationFrame(frame);
     requestWake();
   };
@@ -304,6 +432,7 @@ function pause() {
   clearCountIn();
   P.playing = false;
   cancelAnimationFrame(P.raf);
+  P.bandPlayer.stop();
   setPlayIcon(false);
   releaseWake();
 }
@@ -323,6 +452,7 @@ function seek(beat) {
   P.atEnd = false;
   if (P.loop && (P.beat < P.loop.start || P.beat >= P.loop.end)) setLoop(null);
   applyBeat();
+  retime();
 }
 
 function backLine() {
@@ -333,6 +463,7 @@ function backLine() {
   P.beat = target;
   P.atEnd = false;
   applyBeat();
+  retime();
 }
 
 function setLoop(si) {
@@ -343,7 +474,7 @@ function setLoop(si) {
   } else {
     const rows = P.rows.filter((r) => r.sectionIndex === si);
     P.loop = { si, start: rows[0].start, end: rows[rows.length - 1].start + rows[rows.length - 1].beats };
-    if (P.beat < P.loop.start || P.beat >= P.loop.end) { P.beat = P.loop.start; P.atEnd = false; applyBeat(); }
+    if (P.beat < P.loop.start || P.beat >= P.loop.end) { P.beat = P.loop.start; P.atEnd = false; applyBeat(); retime(); }
     toast(`Looping ${P.song.sections[si].name}`);
   }
   P.root.querySelector('[data-loopcur]').setAttribute('aria-pressed', P.loop ? 'true' : 'false');
@@ -371,6 +502,8 @@ function transpose(d) {
   updateChords();
   measure();
   applyBeat(true);
+  retime();
+  if (engine.hasAudio()) preloadSound();
 }
 
 function arrangementSheet() {
@@ -400,18 +533,99 @@ function setArrangement(style, level) {
   if (wasPlaying) play();
 }
 
+function options(list, selected, groupKey) {
+  let html = '';
+  let group = null;
+  for (const it of list) {
+    if (groupKey && it[groupKey] !== group) {
+      if (group !== null) html += '</optgroup>';
+      group = it[groupKey];
+      html += `<optgroup label="${esc(group)}">`;
+    }
+    html += `<option value="${it.id}"${it.id === selected ? ' selected' : ''}>${esc(it.name)}</option>`;
+  }
+  return html + (group !== null ? '</optgroup>' : '');
+}
+
+function soundSheet() {
+  const b = bandPrefs();
+  const autoB = beatById(autoBeat(P.style, P.song.meta)).name;
+  const autoP = engine.productionById(autoProduction(P.style, P.song.meta, effBeat())).name;
+  const slider = (part, label) => `<div class="mix-row"><button class="mute" data-mute="${part}" aria-pressed="${!!b.mute[part]}" aria-label="Mute ${label}">${b.mute[part] ? '🔇' : '🔊'}</button>
+    <label for="vol-${part}">${label}</label><input id="vol-${part}" type="range" min="0" max="1" step="0.05" value="${b.vol[part]}" data-vol="${part}"></div>`;
+  sheet(`<h2>Sound &amp; band</h2>
+    <label class="opt"><span>Play along with the band<br><small>Drums, bass and chords follow the scroll</small></span><input type="checkbox" class="switch" data-bandon ${b.on ? 'checked' : ''}></label>
+    <div class="field"><label for="sel-chords">Chord instrument</label><select id="sel-chords" data-inst="chords">${options(engine.INSTRUMENTS, b.chords, 'group')}</select></div>
+    <div class="field"><label for="sel-bass">Bass instrument</label><select id="sel-bass" data-inst="bass">${options(engine.BASS_INSTRUMENTS, b.bass)}</select></div>
+    <div class="field"><label for="sel-beat">Beat</label><select id="sel-beat" data-beat><option value="auto">Auto: ${esc(autoB)}</option>${options(BEATS, P.beatSel, 'group')}</select></div>
+    <div class="field"><label for="sel-prod">Production sound</label><select id="sel-prod" data-prod><option value="auto">Auto: ${esc(autoP)}</option>${options(engine.PRODUCTIONS, P.prodSel)}</select>
+      <small class="field-note" data-prodnote>${esc(engine.productionById(effProduction()).blurb)}</small></div>
+    <p class="sheet-label">Mixer</p>
+    ${slider('chords', 'Chords')}${slider('bass', 'Bass')}${slider('drums', 'Drums')}${slider('master', 'Master')}
+    <button class="btn ghost-dark" data-preview>▶ Preview a chord</button>
+    <p class="sheet-note">Beat and production are saved for this song; instruments and mixer apply to every song. Mute “Chords” to play the chords yourself over bass and drums.</p>`, (el) => {
+    engine.ensure();
+    const refresh = () => { updateSoundChip(); if (P.playing && bandPrefs().on) { P.bandPlayer.beat = effBeat(); } };
+    el.querySelector('[data-bandon]').addEventListener('change', (e) => { if (e.target.checked !== bandPrefs().on) toggleBand(); });
+    el.querySelectorAll('[data-inst]').forEach((s) => s.addEventListener('change', () => {
+      saveBandPrefs({ [s.dataset.inst]: s.value });
+      engine.setInstrument(s.dataset.inst, s.value);
+      preloadSound().then(() => s.dataset.inst === 'chords' && previewChord());
+      refresh();
+    }));
+    el.querySelector('[data-beat]').addEventListener('change', (e) => {
+      P.beatSel = e.target.value;
+      store.setSong(P.id, { beat: P.beatSel });
+      refresh();
+      if (P.prodSel === 'auto') engine.applyProduction(effProduction());
+    });
+    el.querySelector('[data-prod]').addEventListener('change', (e) => {
+      P.prodSel = e.target.value;
+      store.setSong(P.id, { production: P.prodSel });
+      engine.applyProduction(effProduction());
+      el.querySelector('[data-prodnote]').textContent = engine.productionById(effProduction()).blurb;
+      previewChord();
+    });
+    el.querySelectorAll('[data-vol]').forEach((r) => r.addEventListener('input', () => {
+      const vol = { ...bandPrefs().vol, [r.dataset.vol]: +r.value };
+      saveBandPrefs({ vol });
+      engine.setMix({ vol });
+    }));
+    el.querySelectorAll('[data-mute]').forEach((m) => m.addEventListener('click', () => {
+      const mute = { ...bandPrefs().mute, [m.dataset.mute]: !bandPrefs().mute[m.dataset.mute] };
+      saveBandPrefs({ mute });
+      engine.setMix({ mute });
+      m.setAttribute('aria-pressed', !!mute[m.dataset.mute]);
+      m.textContent = mute[m.dataset.mute] ? '🔇' : '🔊';
+    }));
+    el.querySelector('[data-preview]').addEventListener('click', previewChord);
+  });
+}
+
+function previewChord() {
+  const v = P.voicings[Math.max(0, P.current)] || P.voicings.find(Boolean);
+  if (v) playChord(v.rh.notes, v.lh ? v.lh.notes : []);
+}
+
 function settingsSheet() {
   const p = store.prefs;
   const m = P.song.meta;
   sheet(`<h2>Settings</h2>
     <label class="opt"><span>Count-in before playing<br><small>One bar of numbers</small></span><input type="checkbox" class="switch" data-pref="countIn" ${p.countIn ? 'checked' : ''}></label>
     <label class="opt"><span>Count-in click sound</span><input type="checkbox" class="switch" data-pref="click" ${p.click ? 'checked' : ''}></label>
+    <button class="opt" data-act="sound"><span>Sound, instruments &amp; band</span><small>›</small></button>
+    <button class="opt" data-act="tutorial"><span>Show the walkthrough again</span><small>?</small></button>
+    <button class="opt" data-act="addset"><span>Add to a setlist</span><small>＋</small></button>
     <button class="opt" data-act="restart"><span>Restart from the top</span><small>↺</small></button>
     <button class="opt" data-act="reset"><span>Reset key &amp; tempo</span><small>${esc(m.key)} · ${m.bpm} bpm</small></button>
     <p class="sheet-note"><strong>About this arrangement.</strong> ${esc(m.credit || '')}<br>
     ${m.license === 'placeholder' ? 'Lyrics for this song are still under copyright, so only the chords and song structure are shown. Each dashed box marks where a lyric line goes once licensed.' : 'Lyrics are in the public domain. Chord arrangement written for Yule-Track.'}
-    Tap any keyboard to hear the chord. Numbers are right-hand fingers (1 = thumb).</p>`, (el, close) => {
+    Tap any keyboard to hear the chord. Finger numbers: 1 = thumb … 5 = little finger, on either hand.</p>
+    <p class="sheet-note">Instrument recordings: tonejs-instruments (MIT licence), loaded from jsDelivr. Drums and some instruments are synthesized.</p>`, (el, close) => {
     el.querySelectorAll('[data-pref]').forEach((c) => c.addEventListener('change', () => store.setPref(c.dataset.pref, c.checked)));
+    el.querySelector('[data-act=sound]').addEventListener('click', () => { close(); soundSheet(); });
+    el.querySelector('[data-act=tutorial]').addEventListener('click', () => { close(); runTutorial(); });
+    el.querySelector('[data-act=addset]').addEventListener('click', () => { close(); addToSetSheet(P.id); });
     el.querySelector('[data-act=restart]').addEventListener('click', () => { close(); pause(); setLoop(null); seek(0); });
     el.querySelector('[data-act=reset]').addEventListener('click', () => {
       close();
@@ -431,7 +645,9 @@ function bindEvents(root) {
   root.querySelectorAll('[data-semi]').forEach((b) => b.addEventListener('click', () => transpose(+b.dataset.semi)));
   root.querySelector('[data-settings]').addEventListener('click', settingsSheet);
   root.querySelectorAll('[data-arr]').forEach((b) => b.addEventListener('click', arrangementSheet));
-  root.querySelector('[data-addset]').addEventListener('click', () => addToSetSheet(P.id));
+  root.querySelector('[data-addset]')?.addEventListener('click', () => addToSetSheet(P.id));
+  root.querySelector('[data-sound]').addEventListener('click', soundSheet);
+  root.querySelector('[data-band]').addEventListener('click', toggleBand);
   root.querySelector('[data-fav]').addEventListener('click', (e) => {
     const on = store.toggleFavorite(P.id);
     e.currentTarget.setAttribute('aria-pressed', on);
@@ -440,9 +656,11 @@ function bindEvents(root) {
   });
   const range = root.querySelector('.tempo-row input');
   range.addEventListener('input', () => {
+    if (P.playing) P.beat = clock.timeToBeat(engine.audioTime());
     P.tempo = +range.value;
     store.setSong(P.id, { tempo: P.tempo });
     updateTempoLabel();
+    retime();
   });
 
   P.scroller.addEventListener('click', (e) => {

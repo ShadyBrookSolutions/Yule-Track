@@ -26,7 +26,24 @@ A phone-first Christmas piano play-along. Each song scrolls at tempo in three co
   (see SONG_FORMAT.md). Style and level are remembered per song.
 - **Transpose to any key**. Chord spellings follow the new key, and the phone remembers
   the key and tempo you chose for each song.
-- **Tap any keyboard** to hear the chord (a built-in Web Audio piano, no samples to load).
+- **Tap any keyboard** to hear the chord on the chosen instrument.
+- **Backing band** (speaker button): drums, a bass line and chord comping follow the scroll,
+  on the audio clock so they stay in time through loops, seeks and tempo changes.
+  - 28 chord instruments (grand piano, organ, harp, strings, brass, guitars, choir, bells,
+    celesta and more) and 6 bass instruments. Real recordings come from the
+    [tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments) packs (MIT),
+    loaded per note from jsDelivr. The rest are synthesized.
+  - 15 beats: ballad, pop, sleigh ride, march/polka, Wall of Sound, jazz swing (walking
+    bass), boogie shuffle, gospel (walk-ups), lo-fi, bossa nova (clave), waltz, 6/8,
+    stride, classical arpeggios and music box. Each chord style picks a sensible one,
+    and you can change it per song.
+  - 16 production sounds (EQ, saturation, compression, reverb, delay, chorus, tape wow,
+    vinyl noise): Clean studio, Living room, Cathedral, Gospel church, Concert hall,
+    Blue Note '50s, Big band hall, Wall of Sound '63, '50s slapback, Motown '65,
+    '80s gated, Modern pop, Lo-fi tape, Bossa café, Gramophone 78, Music box attic.
+  - A mixer with volume and mute for chords, bass, drums and master. Mute the chords to
+    play them yourself over the band.
+- **Walkthrough**: a 10-step guided tour on first visit, which you can replay from Settings.
 - The **screen stays awake** while a song plays (Wake Lock API).
 - **Library**: search, Easy/Medium/Hard (computed from chord vocabulary and how often
   the chords change), Sacred/Secular, favorites, and setlists with reordering and
