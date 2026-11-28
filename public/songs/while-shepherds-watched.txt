@@ -1,0 +1,45 @@
+title: While Shepherds Watched Their Flocks
+key: F
+bpm: 100
+time: 4/4
+category: sacred
+license: pd
+rank: 67
+credit: Words: Nahum Tate (1700). Music: "Winchester Old", from Thomas Est's Whole Book of Psalms (1592).
+aka: While Shepherds Watched Their Flocks by Night
+---
+{Verse 1}
+[F:4]While shepherds [C:1]watched [F:1]their [Bb:2]flocks by [F:2]night,
+[F:2]All [Bb:2]seated [F:1]on [C:1]the [C:2]ground,
+[F:2]The [Dm:2]angel [Bb:2]of the [C:2]Lord came [F:2]down,
+[Bb:2]And [F:2]glory [C:2]shone a-[F:2]round.
+
+{Verse 2}
+[F:4]"Fear not," said [C:1]he, [F:1](for [Bb:2]mighty [F:2]dread
+[F:2]Had [Bb:2]seized their [F:1]troub-[C:1]led [C:2]mind);
+[F:2]"Glad [Dm:2]tidings [Bb:2]of great [C:2]joy I [F:2]bring
+[Bb:2]To [F:2]you and [C:2]all man-[F:2]kind.
+
+{Verse 3}
+[F:4]"To you, in [C:1]Da-[F:1]vid's [Bb:2]town, this [F:2]day
+[F:2]Is [Bb:2]born of [F:1]Da-[C:1]vid's [C:2]line
+[F:2]A [Dm:2]Saviour, [Bb:2]who is [C:2]Christ the [F:2]Lord;
+[Bb:2]And [F:2]this shall [C:2]be the [F:2]sign:
+
+{Verse 4}
+[F:4]"The heavenly [C:1]Babe [F:1]you [Bb:2]there shall [F:2]find
+[F:2]To [Bb:2]human [F:1]view [C:1]dis-[C:2]played,
+[F:2]All [Dm:2]meanly [Bb:2]wrapped in [C:2]swathing [F:2]bands,
+[Bb:2]And [F:2]in a [C:2]manger [F:2]laid."
+
+{Verse 5}
+[F:4]Thus spake the [C:1]ser-[F:1]aph; [Bb:2]and forth-[F:2]with
+[F:2]Ap-[Bb:2]peared a [F:1]shin-[C:1]ing [C:2]throng
+[F:2]Of [Dm:2]angels [Bb:2]praising [C:2]God, who [F:2]thus
+[Bb:2]Ad-[F:2]dressed their [C:2]joyful [F:2]song:
+
+{Verse 6}
+[F:4]"All glory [C:1]be [F:1]to [Bb:2]God on [F:2]high,
+[F:2]And [Bb:2]on the [F:1]earth [C:1]be [C:2]peace;
+[F:2]Good [Dm:2]will hence-[Bb:2]forth from [C:2]heaven to [F:2]men
+[Bb:2]Be-[F:2]gin and [C:2]never [F:2]cease."

@@ -1,0 +1,51 @@
+title: Good Christian Men, Rejoice
+key: F
+bpm: 104
+time: 3/4
+category: sacred
+license: pd
+rank: 54
+credit: Words: John Mason Neale (1853), after the medieval "In dulci jubilo". Music: 14th-century German melody.
+aka: In Dulci Jubilo, Good Christian Friends Rejoice
+---
+{Verse 1}
+[N.C.:1]Good
+[F:3]Christian [Bb:3]men, re-
+[F:6]joice, with
+[F:3]heart, and [Bb:3]soul, and
+[F:5]voice; [C:1]Give
+[C:3]ye heed to [F:3]what we [C:6]say:
+[F:3]News! [C:3]News!
+[F:3]Jesus Christ is [Bb:3]born to-[F:6]day:
+[F:3]Ox and ass be-[Bb:3]fore Him [F:6]bow, and
+[F:3]He is in [Bb:3]the manger [C:6]now.
+[Dm:3]Christ is [C:3]born to-[F:6]day!
+[Bb:3]Christ is [C:3]born to-[F:5]day!
+
+{Verse 2}
+[C7:1]Good
+[F:3]Christian [Bb:3]men, re-
+[F:6]joice, with
+[F:3]heart, and [Bb:3]soul, and
+[F:5]voice; [C:1]Now
+[C:3]ye hear of [F:3]endless [C:6]bliss:
+[F:3]Joy! [C:3]Joy!
+[F:3]Jesus Christ was [Bb:3]born for [F:6]this!
+[F:3]He hath oped the [Bb:3]heav'nly [F:6]door, and
+[F:3]man is blessed [Bb:3]ever-[C:6]more.
+[Dm:3]Christ was [C:3]born for [F:6]this!
+[Bb:3]Christ was [C:3]born for [F:5]this!
+
+{Verse 3}
+[C7:1]Good
+[F:3]Christian [Bb:3]men, re-
+[F:6]joice, with
+[F:3]heart, and [Bb:3]soul, and
+[F:5]voice; [C:1]Now
+[C:3]ye need not [F:3]fear the [C:6]grave:
+[F:3]Peace! [C:3]Peace!
+[F:3]Jesus Christ was [Bb:3]born to [F:6]save!
+[F:3]Calls you one and [Bb:3]calls you [F:6]all, to
+[F:3]gain His ever-[Bb:3]lasting [C:6]hall:
+[Dm:3]Christ was [C:3]born to [F:6]save!
+[Bb:3]Christ was [C:3]born to [F:5]save!

@@ -1,0 +1,49 @@
+title: Coventry Carol
+key: Am
+bpm: 80
+time: 3/4
+category: sacred
+license: pd
+rank: 58
+credit: Words: from the Coventry Shearmen and Tailors' Pageant (15th/16th century). Music: traditional English (1591).
+aka: Lully Lulla, Lullay Thou Little Tiny Child
+---
+{Refrain}
+[Am:3]Lully, [G:3]lulla,
+[Am:3]thou little [E:3]tiny
+[Am:3]child,
+[C:3]By by, [Dm:3]lully
+[E:3]lul-[A:3]lay.
+[Am:3]Lully, [G:3]lulla,
+[Am:3]thou little [E:3]tiny
+[Am:3]child,
+[C:3]By by, [Dm:3]lully
+[E:3]lul-[A:3]lay.
+
+{Verse 1}
+[Am:3]O sisters [G:3]too,
+[Am:3]how may we [E:3]do
+[Am:3]For to pre-[F:3]serve this [E:3]day
+[C:3]This poor [G:3]youngling for
+[Am:3]whom we do [E:3]sing,
+[Am:3]By by, [Dm:3]lully
+[E:3]lul-[A:3]lay?
+
+{Verse 2}
+[Am:3]Herod the [G:3]king,
+[Am:3]in his [E:3]raging,
+[Am:3]Chargèd he [F:3]hath this [E:3]day
+[C:3]His men of [G:3]might, in
+[Am:3]his own [E:3]sight,
+[Am:3]All young [Dm:3]children
+[E:3]to [A:3]slay.
+
+{Verse 3}
+[Am:3]That woe is [G:3]me,
+[Am:3]poor child, for [E:3]thee!
+[Am:3]And ever [F:3]mourn and [E:3]may
+[C:3]For thy [G:3]parting neither
+[Am:3]say nor [E:3]sing,
+[Am:3]By by, [Dm:3]lully
+[E:3]lul-[A:3]lay.
+{repeat Refrain}

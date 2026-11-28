@@ -1,0 +1,56 @@
+title: Once in Royal David's City
+key: G
+bpm: 84
+time: 3/4
+category: sacred
+license: pd
+rank: 60
+credit: Words: Cecil Frances Alexander (1848). Music: "Irby", Henry J. Gauntlett (1849).
+---
+{Verse 1}
+[G:3]Once in [C:3]royal [G:3]David's [D:3]city
+[G:3]Stood a [C:3]lowly [D7:3]cattle [G:3]shed,
+[G:3]Where a [C:3]mother [G:3]laid her [D:3]Baby
+[G:3]In a [C:3]manger [D7:3]for His [G:3]bed:
+[C:3]Mary [G:3]was that [Am:3]mother [D:3]mild,
+[G:3]Jesus [C:3]Christ her [D7:3]little [G:3]Child.
+
+{Verse 2}
+[G:3]He came [C:3]down to [G:3]earth from [D:3]heaven,
+[G:3]Who is [C:3]God and [D7:3]Lord of [G:3]all,
+[G:3]And His [C:3]shelter [G:3]was a [D:3]stable,
+[G:3]And His [C:3]cradle [D7:3]was a [G:3]stall;
+[C:3]With the [G:3]poor, and [Am:3]mean, and [D:3]lowly,
+[G:3]Lived on [C:3]earth our [D7:3]Saviour [G:3]holy.
+
+{Verse 3}
+[G:3]And through [C:3]all His [G:3]wondrous [D:3]childhood
+[G:3]He would [C:3]honour [D7:3]and o-[G:3]bey,
+[G:3]Love and [C:3]watch the [G:3]lowly [D:3]maiden,
+[G:3]In whose [C:3]gentle [D7:3]arms He [G:3]lay:
+[C:3]Christian [G:3]children [Am:3]all must [D:3]be
+[G:3]Mild, o-[C:3]bedient, [D7:3]good as [G:3]He.
+
+{Verse 4}
+[G:3]For He [C:3]is our [G:3]childhood's [D:3]pattern;
+[G:3]Day by [C:3]day like [D7:3]us He [G:3]grew;
+[G:3]He was [C:3]little, [G:3]weak and [D:3]helpless,
+[G:3]Tears and [C:3]smiles like [D7:3]us He [G:3]knew;
+[C:3]And He [G:3]feeleth [Am:3]for our [D:3]sadness,
+[G:3]And He [C:3]shareth [D7:3]in our [G:3]gladness.
+
+{Verse 5}
+[G:3]And our [C:3]eyes at [G:3]last shall [D:3]see Him,
+[G:3]Through His [C:3]own re-[D7:3]deeming [G:3]love;
+[G:3]For that [C:3]Child so [G:3]dear and [D:3]gentle
+[G:3]Is our [C:3]Lord in [D7:3]heaven a-[G:3]bove;
+[C:3]And He [G:3]leads His [Am:3]children [D:3]on
+[G:3]To the [C:3]place where [D7:3]He is [G:3]gone.
+
+{Verse 6}
+[G:3]Not in [C:3]that poor [G:3]lowly [D:3]stable,
+[G:3]With the [C:3]oxen [D7:3]standing [G:3]by,
+[G:3]We shall [C:3]see Him; [G:3]but in [D:3]heaven,
+[G:3]Set at [C:3]God's right [D7:3]hand on [G:3]high;
+[C:3]When like [G:3]stars His [Am:3]children [D:3]crowned
+[G:3]All in [C:3]white shall [D7:3]wait a-[G:3]round.

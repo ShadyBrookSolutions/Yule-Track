@@ -1,0 +1,72 @@
+title: Here We Come A-Caroling
+key: G
+bpm: 180
+time: 6/8
+category: secular
+license: pd
+rank: 49
+credit: Words and music: traditional English (Yorkshire) wassail song, 19th century.
+aka: The Wassail Song, Here We Come A-Wassailing, Love and Joy Come to You
+---
+{Verse 1}
+[G:6]Here we come a-[C:6]wassailing a-
+[G:6]mong the leaves so [D:6]green;
+[G:6]Here we come a-[C:6]wand'ring
+[G:3]so fair [D:3]to be [G:6]seen.
+
+{Refrain}
+[G:6]Love and joy [D:6]come to you,
+[G:6]And to you your [D:6]wassail too; And
+[G:6]God bless you and [C:6]send you a
+[G:6]happy new [D:6]year, And
+[C:6]God send you a [G:6]happy
+[D:6]new [G:6]year.
+
+{Verse 2}
+[G:6]Our wassail [C:6]cup is made
+[G:6]Of the rose-[D:6]mary tree,
+[G:6]And so is [C:6]your beer
+[G:3]Of the [D:3]best bar-[G:6]ley.
+{repeat Refrain}
+
+{Verse 3}
+[G:6]We are not daily [C:6]beggars that
+[G:6]beg from door to [D:6]door,
+[G:6]But we are neighbours' [C:6]children whom
+[G:3]you have [D:3]seen be-[G:6]fore.
+{repeat Refrain}
+
+{Verse 4}
+[G:6]Call up the butler [C:6]of this house, put
+[G:6]on his golden [D:6]ring;
+[G:6]Let him bring us up a [C:6]glass of beer, and
+[G:3]better [D:3]we shall [G:6]sing.
+{repeat Refrain}
+
+{Verse 5}
+[G:6]We have got a [C:6]little purse
+[G:6]Of stretching leather [D:6]skin;
+[G:6]We want a little of [C:6]your money
+[G:3]To line [D:3]it well with-[G:6]in.
+{repeat Refrain}
+
+{Verse 6}
+[G:6]Bring us out a [C:6]table, and
+[G:6]spread it with a [D:6]cloth;
+[G:6]Bring us out a [C:6]mouldy cheese, and
+[G:3]some of your [D:3]Christmas [G:6]loaf.
+{repeat Refrain}
+
+{Verse 7}
+[G:6]God bless the master [C:6]of this house,
+[G:6]Likewise the mistress [D:6]too,
+[G:6]And all the little [C:6]children that
+[G:3]round the [D:3]table [G:6]go.
+{repeat Refrain}
+
+{Verse 8}
+[G:6]Good master and good [C:6]mistress, while
+[G:6]you're sitting by the [D:6]fire,
+[G:6]Pray think of us poor [C:6]children who are
+[G:3]wand'ring [D:3]in the [G:6]mire.
+{repeat Refrain}

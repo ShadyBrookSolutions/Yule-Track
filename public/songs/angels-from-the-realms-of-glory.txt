@@ -1,0 +1,48 @@
+title: Angels from the Realms of Glory
+key: Bb
+bpm: 100
+time: 4/4
+category: sacred
+license: pd
+rank: 53
+credit: Words: James Montgomery (1816). Music: "Regent Square", Henry T. Smart (1867).
+---
+{Verse 1}
+[Bb:4]Angels from the [Eb:2]realms of [Bb:2]glory,
+[Gm:2]Wing your [C7:2]flight o'er [F:4]all the earth;
+[Bb:4]Ye who sang cre-[Eb:2]ation's [Bb:2]story,
+[Eb:2]Now pro-[Bb:2]claim Mes-[F7:2]siah's [Bb:2]birth:
+
+{Refrain}
+[Bb:4]Come and worship,
+[Eb:2]come and [F:2]worship,
+[Bb:2]Worship [Eb:2]Christ, the
+[F7:2]newborn [Bb:2]King.
+
+{Verse 2}
+[Bb:4]Shepherds in the [Eb:2]field a-[Bb:2]biding,
+[Gm:2]Watching [C7:2]o'er your [F:4]flocks by night,
+[Bb:4]God with man is [Eb:2]now re-[Bb:2]siding;
+[Eb:2]Yonder [Bb:2]shines the [F7:2]infant [Bb:2]Light:
+{repeat Refrain}
+
+{Verse 3}
+[Bb:4]Sages, leave your [Eb:2]contem-[Bb:2]plations;
+[Gm:2]Brighter [C7:2]visions [F:4]beam afar:
+[Bb:4]Seek the great De-[Eb:2]sire of [Bb:2]nations;
+[Eb:2]Ye have [Bb:2]seen His [F7:2]natal [Bb:2]star:
+{repeat Refrain}
+
+{Verse 4}
+[Bb:4]Saints before the [Eb:2]altar [Bb:2]bending,
+[Gm:2]Watching [C7:2]long in [F:4]hope and fear,
+[Bb:4]Suddenly the [Eb:2]Lord, de-[Bb:2]scending,
+[Eb:2]In His [Bb:2]temple [F7:2]shall ap-[Bb:2]pear:
+{repeat Refrain}
+
+{Verse 5}
+[Bb:4]Sinners, wrung with [Eb:2]true re-[Bb:2]pentance,
+[Gm:2]Doomed for [C7:2]guilt to [F:4]endless pains,
+[Bb:4]Justice now re-[Eb:2]vokes the [Bb:2]sentence,
+[Eb:2]Mercy [Bb:2]calls you; [F7:2]break your [Bb:2]chains:
+{repeat Refrain}

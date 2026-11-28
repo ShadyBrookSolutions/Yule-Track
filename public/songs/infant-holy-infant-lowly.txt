@@ -1,0 +1,45 @@
+title: Infant Holy, Infant Lowly
+key: F
+bpm: 92
+time: 3/4
+category: sacred
+license: pd
+rank: 73
+credit: Words: Polish carol "W żłobie leży"; English paraphrase Edith M. G. Reed (1921). Music: traditional Polish melody.
+aka: W Zlobie Lezy
+---
+{Verse 1}
+[F:3]Infant [C:3]holy,
+[F:3]Infant [C:3]lowly,
+[F:3]For His [Bb:3]bed a
+[C:3]cattle [F:3]stall;
+[F:3]Oxen [C:3]lowing,
+[F:3]little [C:3]knowing
+[F:3]Christ the [Bb:3]Babe is
+[C:3]Lord of [F:3]all.
+[C:3]Swift are [F:3]winging
+[C:3]angels [F:3]singing,
+[C:3]Noels [F:3]ringing,
+[C:3]tidings [F:3]bringing:
+[F:3]Christ the [Bb:3]Babe is
+[C:3]Lord of [F:3]all,
+[F:3]Christ the [Bb:3]Babe is
+[C7:3]Lord of [F:3]all!
+
+{Verse 2}
+[F:3]Flocks were [C:3]sleeping,
+[F:3]shepherds [C:3]keeping
+[F:3]Vigil [Bb:3]till the
+[C:3]morning [F:3]new
+[F:3]Saw the [C:3]glory,
+[F:3]heard the [C:3]story,
+[F:3]Tidings [Bb:3]of a
+[C:3]Gospel [F:3]true.
+[C:3]Thus re-[F:3]joicing,
+[C:3]free from [F:3]sorrow,
+[C:3]Praises [F:3]voicing,
+[C:3]greet the [F:3]morrow:
+[F:3]Christ the [Bb:3]Babe was
+[C:3]born for [F:3]you,
+[F:3]Christ the [Bb:3]Babe was
+[C7:3]born for [F:3]you!

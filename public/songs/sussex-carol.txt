@@ -1,0 +1,45 @@
+title: Sussex Carol
+key: G
+bpm: 180
+time: 6/8
+category: sacred
+license: pd
+rank: 74
+credit: Words: traditional English, first printed by Luke Wadding (1684). Music: traditional Sussex melody, collected by Ralph Vaughan Williams (1904).
+aka: On Christmas Night All Christians Sing
+---
+{Verse 1}
+[N.C.:1]On
+[G:6]Christmas night all [D:6]Christians sing, to
+[G:3]hear the [C:3]news the [D:3]angels [G:3]bring. On
+[G:6]Christmas night all [D:6]Christians sing, to
+[G:3]hear the [C:3]news the [D:3]angels [G:3]bring:
+[Em:6]News of great joy, [Am:3]news of great [D:3]mirth,
+[G:3]News of our [C:3]merciful [D:3]King's [G:2]birth.
+
+{Verse 2}
+[G:1]Then
+[G:6]why should men on [D:6]earth be so sad, since
+[G:3]our Re-[C:3]deemer [D:3]made us [G:3]glad? Then
+[G:6]why should men on [D:6]earth be so sad, since
+[G:3]our Re-[C:3]deemer [D:3]made us [G:3]glad,
+[Em:6]When from our sin [Am:3]He set us [D:3]free,
+[G:3]All for to [C:3]gain our [D:3]liber-[G:2]ty?
+
+{Verse 3}
+[G:1]When
+[G:6]sin departs be-[D:6]fore His grace, then
+[G:3]life and [C:3]health come [D:3]in its [G:3]place. When
+[G:6]sin departs be-[D:6]fore His grace, then
+[G:3]life and [C:3]health come [D:3]in its [G:3]place;
+[Em:6]Angels and men [Am:3]with joy may [D:3]sing,
+[G:3]All for to [C:3]see the [D:3]new-born [G:2]King.
+
+{Verse 4}
+[G:1]All
+[G:6]out of darkness [D:6]we have light, which
+[G:3]made the [C:3]angels [D:3]sing this [G:3]night. All
+[G:6]out of darkness [D:6]we have light, which
+[G:3]made the [C:3]angels [D:3]sing this [G:3]night:
+[Em:6]"Glory to God, [Am:3]and peace to [D:3]men,
+[G:3]Now and for [C:3]ever-[D:3]more. A-[G:2]men."

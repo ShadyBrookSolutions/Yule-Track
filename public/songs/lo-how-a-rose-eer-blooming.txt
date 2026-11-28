@@ -1,0 +1,27 @@
+title: Lo, How a Rose E'er Blooming
+key: F
+bpm: 72
+time: 4/4
+category: sacred
+license: pd
+rank: 68
+credit: Words: German, 15th century ("Es ist ein Ros entsprungen"); English trans. Theodore Baker (1894). Music: German melody, harmonized by Michael Praetorius (1609).
+aka: Es ist ein Ros entsprungen, Lo How a Rose Ere Blooming
+---
+{Verse 1}
+[F:4]Lo, how a Rose [C:2]e'er bloom-[F:2]ing
+[Dm:2]From ten-[Gm:2]der stem [C:2]hath [F:2]sprung!
+[F:4]Of Jesse's line-[C:2]age com-[F:2]ing
+[Dm:2]As men [Gm:2]of old [C:2]have [F:2]sung.
+[F:2]It came, a [Bb:2]flow'ret [C:4]bright,
+[F:2]A-mid the [Dm:2]cold of [Gm:2]win-[C:2]ter,
+[Bb:2]When half [F:2]spent was [C:2]the [F:2]night.
+
+{Verse 2}
+[F:4]Isaiah 'twas [C:2]fore-told [F:2]it,
+[Dm:2]The Rose [Gm:2]I have [C:2]in [F:2]mind:
+[F:4]With Mary we [C:2]be-hold [F:2]it,
+[Dm:2]The Vir-[Gm:2]gin Moth-[C:2]er [F:2]kind.
+[F:2]To show God's [Bb:2]love a-[C:4]right
+[F:2]She bore to [Dm:2]men a [Gm:2]Sav-[C:2]iour,
+[Bb:2]When half [F:2]spent was [C:2]the [F:2]night.

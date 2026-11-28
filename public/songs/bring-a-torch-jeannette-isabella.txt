@@ -1,0 +1,51 @@
+title: Bring a Torch, Jeannette, Isabella
+key: F
+bpm: 112
+time: 3/4
+category: sacred
+license: pd
+rank: 69
+credit: Words: Provençal carol (17th century), "Un flambeau, Jeannette, Isabelle"; English trans. Edward Cuthbert Nunn (before 1914). Music: traditional French melody.
+aka: Un flambeau Jeannette Isabelle
+---
+{Verse 1}
+[F:3]Bring a torch, [C7:3]Jeannette,
+[F:3]Isa-[C7:3]bella!
+[F:3]Bring a torch, [C7:3]to the
+[F:3]cradle [F:3]run!
+[C:3]It is Jesus, [F:3]good folk of the
+[C:3]village; [F:3]
+[C:3]Christ is born and [F:3]Mary's
+[C7:3]call-[F:3]ing:
+[F:3]Ah! [Bb:3]ah!
+[F:3]beautiful is the [C:3]Mother!
+[F:3]Ah! [Bb:3]ah!
+[C7:3]beautiful is her [F:3]Son!
+
+{Verse 2}
+[F:3]It is wrong when [C7:3]the Child is
+[F:3]sleeping, [C7:3]
+[F:3]It is wrong [C7:3]to talk so
+[F:3]loud; [F:3]
+[C:3]Silence, all, as [F:3]you gather a-
+[C:3]round, [F:3]
+[C:3]Lest your noise should [F:3]waken
+[C7:3]Je-[F:3]sus:
+[F:3]Hush! [Bb:3]hush!
+[F:3]see how fast He [C:3]slumbers;
+[F:3]Hush! [Bb:3]hush!
+[C7:3]see how fast He [F:3]sleeps!
+
+{Verse 3}
+[F:3]Softly to [C7:3]the little
+[F:3]stable, [C7:3]
+[F:3]Softly for [C7:3]a moment
+[F:3]come; [F:3]
+[C:3]Look and see how [F:3]charming is
+[C:3]Jesus, [F:3]
+[C:3]How He is white, His [F:3]cheeks are
+[C7:3]ro-[F:3]sy!
+[F:3]Hush! [Bb:3]hush!
+[F:3]see how the Child is [C:3]sleeping;
+[F:3]Hush! [Bb:3]hush!
+[C7:3]see how He smiles in [F:3]dreams.

@@ -1,0 +1,71 @@
+title: I Saw Three Ships
+key: G
+bpm: 192
+time: 6/8
+category: sacred
+license: pd
+rank: 59
+credit: Words and music: traditional English carol.
+---
+{Verse 1}
+[N.C.:1]I
+[G:6]saw three ships come [G:6]sailing in, on
+[C:6]Christmas Day, on [D:6]Christmas Day; I
+[G:6]saw three ships come [C:6]sailing in on
+[G:3]Christmas [D:3]Day in the [G:5]morning.
+
+{Verse 2}
+[G:1]And
+[G:6]what was in those [G:6]ships all three, on
+[C:6]Christmas Day, on [D:6]Christmas Day? And
+[G:6]what was in those [C:6]ships all three on
+[G:3]Christmas [D:3]Day in the [G:5]morning?
+
+{Verse 3}
+[G:1]Our
+[G:6]Saviour Christ and [G:6]His lady, on
+[C:6]Christmas Day, on [D:6]Christmas Day; Our
+[G:6]Saviour Christ and [C:6]His lady on
+[G:3]Christmas [D:3]Day in the [G:5]morning.
+
+{Verse 4}
+[G:1]Pray,
+[G:6]whither sailed those [G:6]ships all three, on
+[C:6]Christmas Day, on [D:6]Christmas Day? Pray,
+[G:6]whither sailed those [C:6]ships all three on
+[G:3]Christmas [D:3]Day in the [G:5]morning?
+
+{Verse 5}
+[G:1]O,
+[G:6]they sailed into [G:6]Bethlehem, on
+[C:6]Christmas Day, on [D:6]Christmas Day; O,
+[G:6]they sailed into [C:6]Bethlehem on
+[G:3]Christmas [D:3]Day in the [G:5]morning.
+
+{Verse 6}
+[G:1]And
+[G:6]all the bells on [G:6]earth shall ring, on
+[C:6]Christmas Day, on [D:6]Christmas Day; And
+[G:6]all the bells on [C:6]earth shall ring on
+[G:3]Christmas [D:3]Day in the [G:5]morning.
+
+{Verse 7}
+[G:1]And
+[G:6]all the angels in [G:6]Heaven shall sing, on
+[C:6]Christmas Day, on [D:6]Christmas Day; And
+[G:6]all the angels in [C:6]Heaven shall sing on
+[G:3]Christmas [D:3]Day in the [G:5]morning.
+
+{Verse 8}
+[G:1]And
+[G:6]all the souls on [G:6]earth shall sing, on
+[C:6]Christmas Day, on [D:6]Christmas Day; And
+[G:6]all the souls on [C:6]earth shall sing on
+[G:3]Christmas [D:3]Day in the [G:5]morning.
+
+{Verse 9}
+[G:1]Then
+[G:6]let us all re-[G:6]joice again, on
+[C:6]Christmas Day, on [D:6]Christmas Day; Then
+[G:6]let us all re-[C:6]joice again on
+[G:3]Christmas [D:3]Day in the [G:5]morning.

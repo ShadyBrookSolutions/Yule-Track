@@ -1,0 +1,58 @@
+title: In the Bleak Midwinter
+key: F
+bpm: 72
+time: 4/4
+category: sacred
+license: pd
+rank: 56
+credit: Words: Christina Rossetti (1872), "A Christmas Carol". Music: "Cranham", Gustav Holst (1906).
+---
+{Verse 1}
+[F:4]In the bleak mid-[Dm:4]winter,
+[Bb:4]Frosty wind made [C:4]moan,
+[F:4]Earth stood hard as [Dm:4]iron,
+[Gm:2]Water [C7:2]like a [F:4]stone;
+[Dm:4]Snow had fallen, [Am:4]snow on snow,
+[Bb:4]Snow on [C:4]snow,
+[F:4]In the bleak mid-[Dm:4]winter,
+[Gm:2]Long [C7:2]a-[F:4]go.
+
+{Verse 2}
+[F:4]Our God, Heaven cannot [Dm:4]hold Him,
+[Bb:4]Nor earth sus-[C:4]tain;
+[F:4]Heaven and earth shall [Dm:4]flee away
+[Gm:2]When He [C7:2]comes to [F:4]reign:
+[Dm:4]In the bleak mid-[Am:4]winter
+[Bb:4]A stable-place [C:4]sufficed
+[F:4]The Lord God Al-[Dm:4]mighty,
+[Gm:2]Je-[C7:2]sus [F:4]Christ.
+
+{Verse 3}
+[F:4]Enough for Him, whom [Dm:4]cherubim
+[Bb:4]Worship night and [C:4]day,
+[F:4]A breastful of [Dm:4]milk,
+[Gm:2]And a [C7:2]mangerful of [F:4]hay;
+[Dm:4]Enough for Him, whom [Am:4]angels
+[Bb:4]Fall down be-[C:4]fore,
+[F:4]The ox and ass and [Dm:4]camel
+[Gm:2]Which [C7:2]a-[F:4]dore.
+
+{Verse 4}
+[F:4]Angels and arch-[Dm:4]angels
+[Bb:4]May have gathered [C:4]there,
+[F:4]Cherubim and [Dm:4]seraphim
+[Gm:2]Thronged [C7:2]the [F:4]air;
+[Dm:4]But only His [Am:4]mother
+[Bb:4]In her maiden [C:4]bliss
+[F:4]Worshipped the Be-[Dm:4]loved
+[Gm:2]With [C7:2]a [F:4]kiss.
+
+{Verse 5}
+[F:4]What can I [Dm:4]give Him,
+[Bb:4]Poor as I [C:4]am?
+[F:4]If I were a [Dm:4]shepherd
+[Gm:2]I would [C7:2]bring a [F:4]lamb;
+[Dm:4]If I were a [Am:4]Wise Man
+[Bb:4]I would do my [C:4]part;
+[F:4]Yet what I can I [Dm:4]give Him:
+[Gm:2]Give [C7:2]my [F:4]heart.

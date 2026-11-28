@@ -1,0 +1,58 @@
+title: I Heard the Bells on Christmas Day
+key: F
+bpm: 92
+time: 4/4
+category: sacred
+license: pd
+rank: 55
+credit: Words: Henry Wadsworth Longfellow (1863), "Christmas Bells". Music: "Waltham", John Baptiste Calkin (1872).
+aka: Christmas Bells, Peace on Earth Good Will to Men
+---
+{Verse 1}
+[N.C.:1]I
+[F:4]heard the bells on [Bb:2]Christmas [F:2]Day their
+[F:2]old, fa-[Dm:2]miliar [G7:2]carols [C:2]play, and
+[F:4]wild and sweet the [Gm:2]words re-[C7:2]peat of
+[F:2]peace on [Bb:2]earth, good-[C7:2]will to [F:1]men!
+
+{Verse 2}
+[C7:1]And
+[F:4]thought how, as the [Bb:2]day had [F:2]come, the
+[F:2]belfries [Dm:2]of all [G7:2]Christen-[C:2]dom had
+[F:4]rolled along the [Gm:2]unbroken [C7:2]song of
+[F:2]peace on [Bb:2]earth, good-[C7:2]will to [F:1]men!
+
+{Verse 3}
+[C7:1]Till
+[F:4]ringing, singing [Bb:2]on its [F:2]way, the
+[F:2]world re-[Dm:2]volved from [G7:2]night to [C:2]day, a
+[F:4]voice, a chime, a [Gm:2]chant sub-[C7:2]lime of
+[F:2]peace on [Bb:2]earth, good-[C7:2]will to [F:1]men!
+
+{Verse 4}
+[C7:1]Then
+[F:4]from each black, ac-[Bb:2]cursed [F:2]mouth the
+[F:2]cannon [Dm:2]thundered [G7:2]in the [C:2]South, and
+[F:4]with the sound the [Gm:2]carols [C7:2]drowned of
+[F:2]peace on [Bb:2]earth, good-[C7:2]will to [F:1]men!
+
+{Verse 5}
+[C7:1]It
+[F:4]was as if an [Bb:2]earthquake [F:2]rent the
+[F:2]hearth-stones [Dm:2]of a [G7:2]conti-[C:2]nent, and
+[F:4]made forlorn the [Gm:2]households [C7:2]born of
+[F:2]peace on [Bb:2]earth, good-[C7:2]will to [F:1]men!
+
+{Verse 6}
+[C7:1]And
+[F:4]in despair I [Bb:2]bowed my [F:2]head; "There
+[F:2]is no [Dm:2]peace on [G7:2]earth," I [C:2]said; "For
+[F:4]hate is strong, and [Gm:2]mocks the [C7:2]song of
+[F:2]peace on [Bb:2]earth, good-[C7:2]will to [F:1]men!"
+
+{Verse 7}
+[C7:1]Then
+[F:4]pealed the bells more [Bb:2]loud and [F:2]deep: "God
+[F:2]is not [Dm:2]dead, nor [G7:2]doth He [C:2]sleep! The
+[F:4]Wrong shall fail, the [Gm:2]Right pre-[C7:2]vail, with
+[F:2]peace on [Bb:2]earth, good-[C7:2]will to [F:1]men!"

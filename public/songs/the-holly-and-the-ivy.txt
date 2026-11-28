@@ -1,0 +1,62 @@
+title: The Holly and the Ivy
+key: G
+bpm: 100
+time: 3/4
+category: sacred
+license: pd
+rank: 50
+credit: Words and music: traditional English carol, collected by Cecil Sharp (1909).
+---
+{Verse 1}
+[N.C.:1]The
+[G:3]holly and the [C:3]ivy, when
+[G:3]they are both full [D:3]grown, of
+[G:3]all the trees that are [C:3]in the wood, the
+[G:2]holly [D:1]bears the [G:2]crown.
+
+{Refrain}
+[G:1]O the
+[G:3]rising of the [C:3]sun, and the
+[G:3]running of the [D:3]deer, the
+[G:3]playing of the [C:3]merry organ,
+[G:2]sweet [D:1]singing in the [G:2]choir.
+
+{Verse 2}
+[G:1]The
+[G:3]holly bears a [C:3]blossom as
+[G:3]white as the lily [D:3]flower, and
+[G:3]Mary bore sweet [C:3]Jesus Christ, to
+[G:2]be our [D:1]sweet [G:2]Saviour.
+{repeat Refrain}
+
+{Verse 3}
+[G:1]The
+[G:3]holly bears a [C:3]berry as
+[G:3]red as any [D:3]blood, and
+[G:3]Mary bore sweet [C:3]Jesus Christ, to
+[G:2]do poor [D:1]sinners [G:2]good.
+{repeat Refrain}
+
+{Verse 4}
+[G:1]The
+[G:3]holly bears a [C:3]prickle as
+[G:3]sharp as any [D:3]thorn, and
+[G:3]Mary bore sweet [C:3]Jesus Christ on
+[G:2]Christmas [D:1]Day in the [G:2]morn.
+{repeat Refrain}
+
+{Verse 5}
+[G:1]The
+[G:3]holly bears a [C:3]bark as
+[G:3]bitter as any [D:3]gall, and
+[G:3]Mary bore sweet [C:3]Jesus Christ for
+[G:2]to re-[D:1]deem us [G:2]all.
+{repeat Refrain}
+
+{Verse 6}
+[G:1]The
+[G:3]holly and the [C:3]ivy, when
+[G:3]they are both full [D:3]grown, of
+[G:3]all the trees that are [C:3]in the wood, the
+[G:2]holly [D:1]bears the [G:2]crown.
+{repeat Refrain}

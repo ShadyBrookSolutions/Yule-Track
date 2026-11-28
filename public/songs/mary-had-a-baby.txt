@@ -1,0 +1,50 @@
+title: Mary Had a Baby
+key: G
+bpm: 96
+time: 4/4
+category: sacred
+license: pd
+rank: 71
+credit: Words and music: African American spiritual (collected on St. Helena Island, South Carolina, early 20th century).
+---
+{Verse 1}
+[G:4]Mary had a baby, [G:4]yes, Lord;
+[G:4]Mary had a baby, [D7:4]yes, my Lord;
+[G:4]Mary had a baby, [C:4]yes, Lord;
+[G:2]The people keep a-[C:2]coming and the [D7:2]train done [G:2]gone.
+
+{Verse 2}
+[G:4]What did she name Him?, [G:4]yes, Lord;
+[G:4]What did she name Him?, [D7:4]yes, my Lord;
+[G:4]What did she name Him?, [C:4]yes, Lord;
+[G:2]The people keep a-[C:2]coming and the [D7:2]train done [G:2]gone.
+
+{Verse 3}
+[G:4]She named Him King Jesus, [G:4]yes, Lord;
+[G:4]She named Him King Jesus, [D7:4]yes, my Lord;
+[G:4]She named Him King Jesus, [C:4]yes, Lord;
+[G:2]The people keep a-[C:2]coming and the [D7:2]train done [G:2]gone.
+
+{Verse 4}
+[G:4]Where was He born?, [G:4]yes, Lord;
+[G:4]Where was He born?, [D7:4]yes, my Lord;
+[G:4]Where was He born?, [C:4]yes, Lord;
+[G:2]The people keep a-[C:2]coming and the [D7:2]train done [G:2]gone.
+
+{Verse 5}
+[G:4]Born in a stable, [G:4]yes, Lord;
+[G:4]Born in a stable, [D7:4]yes, my Lord;
+[G:4]Born in a stable, [C:4]yes, Lord;
+[G:2]The people keep a-[C:2]coming and the [D7:2]train done [G:2]gone.
+
+{Verse 6}
+[G:4]Where did she lay Him?, [G:4]yes, Lord;
+[G:4]Where did she lay Him?, [D7:4]yes, my Lord;
+[G:4]Where did she lay Him?, [C:4]yes, Lord;
+[G:2]The people keep a-[C:2]coming and the [D7:2]train done [G:2]gone.
+
+{Verse 7}
+[G:4]Laid Him in a manger, [G:4]yes, Lord;
+[G:4]Laid Him in a manger, [D7:4]yes, my Lord;
+[G:4]Laid Him in a manger, [C:4]yes, Lord;
+[G:2]The people keep a-[C:2]coming and the [D7:2]train done [G:2]gone.

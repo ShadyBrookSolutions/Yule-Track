@@ -1,0 +1,39 @@
+title: Over the River and Through the Wood
+key: C
+bpm: 192
+time: 6/8
+category: secular
+license: pd
+rank: 52
+credit: Words: Lydia Maria Child (1844), "The New-England Boy's Song about Thanksgiving Day". Music: traditional American.
+aka: Over the River, Grandfather's House, Thanksgiving
+---
+{Verse 1}
+[C:6]Over the river and [C:6]through the wood, to
+[F:6]grandfather's [C:6]house we go; the
+[C:6]horse knows the way to [F:6]carry the sleigh through the
+[G7:6]white and drifted [C:6]snow, oh!
+[C:6]Over the river and [C:6]through the wood, oh,
+[D7:6]how the wind [G7:6]does blow! It
+[C:6]stings the toes and [F:6]bites the nose, as
+[G7:6]over the ground we [C:6]go.
+
+{Verse 2}
+[C:6]Over the river and [C:6]through the wood, to
+[F:6]have a first-rate [C:6]play. Hear the
+[C:6]bells ring, [F:6]"Ting-a-ling-ding!"
+[G7:6]Hurrah for Thanks-[C:6]giving Day!
+[C:6]Over the river and [C:6]through the wood,
+[D7:6]trot fast, my [G7:6]dapple-gray! Spring
+[C:6]over the ground like a [F:6]hunting-hound, for
+[G7:6]this is Thanks-[C:6]giving Day.
+
+{Verse 3}
+[C:6]Over the river and [C:6]through the wood, and
+[F:6]straight through the [C:6]barnyard gate. We
+[C:6]seem to go ex-[F:6]tremely slow; it
+[G7:6]is so hard to [C:6]wait!
+[C:6]Over the river and [C:6]through the wood,
+[D7:6]now grandmother's [G7:6]cap I spy! Hur-
+[C:6]rah for the fun! Is the [F:6]pudding done? Hur-
+[G7:6]rah for the pumpkin [C:6]pie!

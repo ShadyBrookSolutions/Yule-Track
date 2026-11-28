@@ -1,0 +1,17 @@
+title: Christmas Is Coming
+key: Dm
+bpm: 120
+time: 4/4
+category: secular
+license: pd
+rank: 75
+credit: Words: traditional English nursery rhyme (19th century). Music: traditional round.
+aka: The Goose Is Getting Fat, Please Put a Penny in the Old Man's Hat
+---
+# Often sung as a round: a second group starts from the top when the first reaches line 2.
+{Verse}
+[Dm:4]Christmas is coming, the [C:4]goose is getting fat,
+[Dm:4]Please to put a penny in the [A7:4]old man's hat;
+[Dm:4]If you haven't got a penny, a [C:4]ha'penny will do;
+[Dm:2]If you haven't got a [A7:2]ha'penny, then [Dm:4]God bless you!
+{repeat Verse}

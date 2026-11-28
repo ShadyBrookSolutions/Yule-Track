@@ -1,0 +1,38 @@
+title: Ding Dong Merrily on High
+key: G
+bpm: 132
+time: 4/4
+category: sacred
+license: pd
+rank: 57
+credit: Words: George Ratcliffe Woodward (1924). Music: "Branle de l'Official", from Thoinot Arbeau's Orchésographie (1589).
+---
+{Verse 1}
+[G:2]Ding dong [C:2]merri-[D:2]ly on [G:2]high, in
+[G:2]heav'n the [C:2]bells are [D:2]ring-[G:2]ing:
+[G:2]Ding dong! [C:2]veri-[D:2]ly the [G:2]sky is
+[G:2]riv'n with [C:2]angel [D:2]sing-[G:2]ing.
+
+{Refrain}
+[G:2]Glo- [Em:2]o-
+[Am:2]o- [D:2]o-
+[G:2]ri-a, Ho-[C:2]san-na in
+[D:2]ex-cel-[G:2]sis!
+[G:2]Glo- [Em:2]o-
+[Am:2]o- [D:2]o-
+[G:2]ri-a, Ho-[C:2]san-na in
+[D:2]ex-cel-[G:2]sis!
+
+{Verse 2}
+[G:2]E'en so [C:2]here be-[D:2]low, be-[G:2]low, let
+[G:2]steeple [C:2]bells be [D:2]swung-[G:2]en,
+[G:2]And "I-[C:2]o, i-[D:2]o, i-[G:2]o!" by
+[G:2]priest and [C:2]people [D:2]sung-[G:2]en.
+{repeat Refrain}
+
+{Verse 3}
+[G:2]Pray you, [C:2]duti-[D:2]fully [G:2]prime your
+[G:2]matin [C:2]chime, ye [D:2]ring-[G:2]ers;
+[G:2]May you [C:2]beauti-[D:2]fully [G:2]rime your
+[G:2]evetime [C:2]song, ye [D:2]sing-[G:2]ers.
+{repeat Refrain}

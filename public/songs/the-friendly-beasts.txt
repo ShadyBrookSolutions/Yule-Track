@@ -1,0 +1,69 @@
+title: The Friendly Beasts
+key: F
+bpm: 100
+time: 3/4
+category: sacred
+license: pd
+rank: 72
+credit: Words: Robert Davis (c. 1920), after a 12th-century French carol. Music: "Orientis Partibus", medieval French melody.
+aka: Jesus Our Brother Kind and Good
+---
+{Verse 1}
+[F:3]Jesus our [Bb:3]brother,
+[C:3]kind and [F:3]good,
+[F:3]Was humbly born [Bb:3]in a
+[C:3]stable [F:3]rude,
+[Dm:3]And the friendly [Gm:3]beasts a-
+[C:3]round Him [F:3]stood,
+[F:3]Jesus our [Bb:3]brother,
+[C7:3]kind and [F:3]good.
+
+{Verse 2}
+[F:3]"I," said the [Bb:3]donkey,
+[C:3]shaggy and [F:3]brown,
+[F:3]"I carried His mother [Bb:3]up hill and
+[C:3]down; [F:3]
+[Dm:3]I carried His mother to [Gm:3]Bethlehem
+[C:3]town." [F:3]
+[F:3]"I," said the [Bb:3]donkey,
+[C7:3]shaggy and [F:3]brown.
+
+{Verse 3}
+[F:3]"I," said the [Bb:3]cow,
+[C:3]all white and [F:3]red,
+[F:3]"I gave Him my [Bb:3]manger
+[C:3]for His [F:3]bed;
+[Dm:3]I gave Him my hay to [Gm:3]pillow His
+[C:3]head." [F:3]
+[F:3]"I," said the [Bb:3]cow,
+[C7:3]all white and [F:3]red.
+
+{Verse 4}
+[F:3]"I," said the [Bb:3]sheep
+[C:3]with curly [F:3]horn,
+[F:3]"I gave Him my [Bb:3]wool for His
+[C:3]blanket [F:3]warm;
+[Dm:3]He wore my [Gm:3]coat on
+[C:3]Christmas [F:3]morn."
+[F:3]"I," said the [Bb:3]sheep
+[C7:3]with curly [F:3]horn.
+
+{Verse 5}
+[F:3]"I," said the [Bb:3]dove
+[C:3]from the rafters [F:3]high,
+[F:3]"I cooed Him to sleep so [Bb:3]He would not
+[C:3]cry; [F:3]
+[Dm:3]We cooed Him to sleep, [Gm:3]my mate and
+[C:3]I." [F:3]
+[F:3]"I," said the [Bb:3]dove
+[C7:3]from the rafters [F:3]high.
+
+{Verse 6}
+[F:3]Thus every [Bb:3]beast
+[C:3]by some good [F:3]spell,
+[F:3]In the stable [Bb:3]dark was
+[C:3]glad to [F:3]tell
+[Dm:3]Of the gift he [Gm:3]gave Em-
+[C:3]manu-[F:3]el,
+[F:3]The gift he [Bb:3]gave Em-
+[C7:3]manu-[F:3]el.

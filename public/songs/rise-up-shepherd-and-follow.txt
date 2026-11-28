@@ -1,0 +1,32 @@
+title: Rise Up, Shepherd, and Follow
+key: G
+bpm: 100
+time: 4/4
+category: sacred
+license: pd
+rank: 70
+credit: Words and music: African American spiritual (19th century).
+aka: Rise Up Shepherd
+---
+{Verse 1}
+[G:4]There's a star in the East [C:2]on Christmas [G:2]morn,
+[G:2]Rise up, [D7:2]shepherd, and [G:4]follow;
+[G:4]It will lead to the place [C:2]where the Saviour's [G:2]born,
+[G:2]Rise up, [D7:2]shepherd, and [G:4]follow.
+
+{Refrain}
+[C:4]Leave your sheep and [G:4]leave your lambs,
+[G:2]Rise up, [D7:2]shepherd, and [G:4]follow;
+[C:4]Leave your ewes and [G:4]leave your rams,
+[G:2]Rise up, [D7:2]shepherd, and [G:4]follow.
+[C:4]Follow, [G:4]follow,
+[G:2]Rise up, [D7:2]shepherd, and [G:4]follow;
+[C:4]Follow the Star of [G:4]Bethlehem,
+[G:2]Rise up, [D7:2]shepherd, and [G:4]follow.
+
+{Verse 2}
+[G:4]If you take good heed [C:2]to the angel's [G:2]words,
+[G:2]Rise up, [D7:2]shepherd, and [G:4]follow;
+[G:4]You'll forget your flocks, you'll for-[C:2]get your [G:2]herds,
+[G:2]Rise up, [D7:2]shepherd, and [G:4]follow.
+{repeat Refrain}

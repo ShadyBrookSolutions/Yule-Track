@@ -1,0 +1,55 @@
+title: Auld Lang Syne
+key: F
+bpm: 76
+time: 4/4
+category: secular
+license: pd
+rank: 44
+credit: Words: Robert Burns (1788), traditional English-spelling verses. Music: traditional Scottish melody.
+aka: Should Auld Acquaintance Be Forgot, New Year
+---
+{Verse 1}
+[N.C.:1]Should
+[F:4]auld acquaintance [C7:4]be forgot, and
+[F:4]never brought to [Bb:4]mind? Should
+[F:4]auld acquaintance [C7:4]be forgot, and
+[Dm:2]days of [C7:2]auld lang [F:3]syne?
+
+{Chorus}
+[F:1]For
+[F:4]auld lang syne, my [C7:4]dear, for
+[F:4]auld lang [Bb:4]syne, we'll
+[F:4]take a cup o' [C7:4]kindness yet, for
+[Dm:2]auld [C7:2]lang [F:3]syne.
+
+{Verse 2}
+[C7:1]And
+[F:4]surely you'll be [C7:4]your pint-stoup, and
+[F:4]surely I'll be [Bb:4]mine! And
+[F:4]we'll take a cup o' [C7:4]kindness yet, for
+[Dm:2]auld [C7:2]lang [F:3]syne.
+{repeat Chorus}
+
+{Verse 3}
+[C7:1]We
+[F:4]two have run a-[C7:4]bout the braes, and
+[F:4]pulled the gowans [Bb:4]fine; But
+[F:4]we've wandered many a [C7:4]weary foot, since
+[Dm:2]auld [C7:2]lang [F:3]syne.
+{repeat Chorus}
+
+{Verse 4}
+[C7:1]We
+[F:4]two have paddled [C7:4]in the burn, from
+[F:4]morning sun till [Bb:4]dine; But
+[F:4]seas between us [C7:4]broad have roared since
+[Dm:2]auld [C7:2]lang [F:3]syne.
+{repeat Chorus}
+
+{Verse 5}
+[C7:1]And
+[F:4]there's a hand, my [C7:4]trusty friend, and
+[F:4]give me a hand o' [Bb:4]thine! And
+[F:4]we'll take a right good-[C7:4]will draught, for
+[Dm:2]auld [C7:2]lang [F:3]syne.
+{repeat Chorus}

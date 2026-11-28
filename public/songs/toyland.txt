@@ -1,0 +1,39 @@
+title: Toyland
+key: C
+bpm: 108
+time: 3/4
+category: secular
+license: pd
+rank: 66
+credit: Words: Glen MacDonough. Music: Victor Herbert. From the operetta "Babes in Toyland" (1903).
+aka: Babes in Toyland
+---
+{Verse 1}
+[C:6]When you've grown [G7:6]up, my dears,
+[G7:6]And are as [C:6]old as I,
+[C:6]You'll often ponder [F:6]on the years
+[D7:6]That roll so swiftly [G7:6]by, my dears,
+[D7:6]That roll so [G7:6]swiftly by;
+[C:6]And of the [G7:6]many lands
+[G7:6]You will have [C:6]journeyed through,
+[F:6]You'll oft re-call [C:6]the best of all,
+[D7:6]The land your [G7:6]childhood knew!
+[D7:6]Your childhood [G7:6]knew!
+
+{Refrain}
+[C:6]Toyland!
+[G7:6]Toyland!
+[G7:6]Little girl and
+[C:6]boy land,
+[C:6]While you dwell with-
+[C7:6]in it,
+[F:6]You are ever
+[G7:6]happy then.
+[C:6]Childhood's
+[G7:6]joy land,
+[G7:6]Mystic merry
+[C:6]Toyland!
+[F:6]Once you pass its
+[C:6]borders,
+[G7:6]You can ne'er re-
+[C:6]turn again.
