@@ -1,5 +1,5 @@
 // Parser for Yule-Track song files (public/songs/*.txt). See SONG_FORMAT.md.
-import { isValidChord, isNoChord, parseKey, parseChord, QUALITIES } from './theory.js';
+import { isValidChord, isNoChord, parseKey, parseChord } from './theory.js';
 
 const REQUIRED = ['title', 'key', 'bpm', 'time', 'category', 'license', 'rank'];
 
@@ -44,7 +44,7 @@ export function parseSong(text, id = '') {
 
   // Strip comments, then tokenise {Section} directives and [Chord:beats]lyric runs.
   const src = body.split('\n').filter((l) => !l.trim().startsWith('#')).join('\n');
-  const re = /\{([^}]*)\}|\[([^\]:]+):([\d.]+)\]([^[{]*)/g;
+  const re = /\{([^}]*)\}|\[([^\]:|]+):([\d.]+)((?:\|[a-z]+=[^\]|]+)*)\]([^[{]*)/g;
   let m;
   let last = 0;
   while ((m = re.exec(src))) {
@@ -67,11 +67,17 @@ export function parseSong(text, id = '') {
     }
     const chord = m[2].trim();
     const beats = Number(m[3]);
-    const lyric = m[4].replace(/\s+/g, ' ').trim();
+    const lyric = m[5].replace(/\s+/g, ' ').trim();
+    let alts;
+    for (const a of m[4].split('|').filter(Boolean)) {
+      const [style, value] = a.split('=');
+      (alts ||= {})[style.trim()] = value.trim();
+      for (const ch of value.split('+')) if (!isValidChord(ch.trim())) errors.push(`unknown chord "${ch}" in ${style} override`);
+    }
     if (!current) startSection('Intro');
     if (!isValidChord(chord)) errors.push(`unknown chord "${chord}" in ${current.name}`);
     if (!(beats > 0 && beats <= 32)) errors.push(`bad beat count ${m[3]} for ${chord}`);
-    current.rows.push({ chord: isNoChord(chord) ? 'N.C.' : chord, beats, lyric });
+    current.rows.push({ chord: isNoChord(chord) ? 'N.C.' : chord, beats, lyric, ...(alts ? { alts } : {}) });
   }
   const tail = src.slice(last).trim();
   if (tail) errors.push(`text outside a chord token: "${tail.slice(0, 40)}"`);
@@ -105,7 +111,7 @@ export function difficulty(song) {
   const unique = [...new Set(chords)];
   const colorful = unique.filter((c) => {
     const p = parseChord(c);
-    return p && (QUALITIES[p.quality].length > 3 || !['', 'm', '7'].includes(p.quality) || p.bass !== null);
+    return p && (!['', 'm', '7'].includes(p.quality) || p.bass !== null);
   }).length;
   const bars = song.totalBeats / (song.meta.beatsPerBar || 4);
   const changesPerBar = chords.length / Math.max(bars, 1);

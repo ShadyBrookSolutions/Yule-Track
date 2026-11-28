@@ -1,6 +1,7 @@
 // The three-column scrolling player.
 import { parseSong } from './songformat.js';
-import { transposeChord, transposeKey, voiceSequence, keyPrefersFlats, isNoChord } from './theory.js';
+import { transposeChord, transposeKey, voiceHands, keyPrefersFlats, isNoChord, LEVELS } from './theory.js';
+import { arrange, STYLES, styleById } from './styles.js';
 import { keyboardSVG } from './keyboard.js';
 import { playChord, click, unlockAudio } from './audio.js';
 import { store } from './store.js';
@@ -48,6 +49,8 @@ export async function openPlayer(app, id, ctx) {
   P = {
     id, song, meta, ctx,
     semis: saved.semis || 0,
+    style: styleById(saved.style).id,
+    level: LEVELS.some((l) => l.id === saved.level) ? saved.level : 1,
     tempo: saved.tempo || 100,
     beat: 0, playing: false, raf: 0, lastT: 0, current: -1,
     loop: null, wake: null, countTimers: [], lastSetTop: -1,
@@ -62,6 +65,8 @@ export async function openPlayer(app, id, ctx) {
   window.addEventListener('resize', P.onResize);
   document.addEventListener('visibilitychange', P.onVis);
   document.addEventListener('keydown', P.onKey);
+  P.app = app;
+  P.rows = arrange(song, P.style);
   render(app);
 }
 
@@ -78,6 +83,7 @@ function beatDots(n) {
 function rowHTML(r, i) {
   let lyric;
   if (r.placeholder) lyric = `<div class="lyric placeholder">${esc(r.placeholder)}</div>`;
+  else if (r.cont) lyric = `<div class="lyric cont"></div>`;
   else if (!r.lyric) lyric = `<div class="lyric instrumental">♪</div>`;
   else lyric = `<div class="lyric">${esc(r.lyric)}</div>`;
   return `<div class="row" data-i="${i}">${lyric}<div class="chord"></div><button class="kbd" type="button" aria-label="Play chord"></button></div>`;
@@ -89,10 +95,11 @@ function render(app) {
   P.set = set;
   let html = '';
   let lastSection = -1;
-  song.rows.forEach((r, i) => {
+  P.rows.forEach((r, i) => {
     if (r.sectionIndex !== lastSection) {
       lastSection = r.sectionIndex;
-      html += `<div class="section-head" data-si="${r.sectionIndex}"><span>${esc(r.section)}</span><button class="loop-btn" data-loop="${r.sectionIndex}" aria-pressed="false">⟲ Loop</button></div>`;
+      const hint = P.level >= 3 && styleById(P.style).lh ? `<small class="lh-hint">LH: ${esc(styleById(P.style).lh)}</small>` : '';
+      html += `<div class="section-head" data-si="${r.sectionIndex}"><span>${esc(r.section)}${hint}</span><button class="loop-btn" data-loop="${r.sectionIndex}" aria-pressed="false">⟲ Loop</button></div>`;
     }
     html += rowHTML(r, i);
   });
@@ -111,7 +118,7 @@ function render(app) {
       <button class="hbtn" data-addset aria-label="Add to setlist">${ICON.plus}</button>
       <button class="hbtn" data-settings aria-label="Settings">${ICON.gear}</button>
     </header>
-    <div class="colheads"><span>Lyrics</span><span>Chord</span><span>Right hand</span></div>
+    <div class="colheads"><span>Lyrics</span><button data-arr class="arr-btn">${esc(styleById(P.style).name)} · ${esc(LEVELS.find((l) => l.id === P.level).name)} ▾</button></div>
     <div class="stage">
       <div class="scroller"><div class="rows"><div class="spacer-top"></div>${html}<div class="spacer-bottom"></div></div></div>
       <div class="now-band"></div>
@@ -146,21 +153,25 @@ function render(app) {
 function updateChords() {
   const key = currentKey();
   const flats = keyPrefersFlats(key);
-  const names = P.song.rows.map((r) => transposeChord(r.chord, P.semis, key));
-  const voicings = voiceSequence(names);
+  const names = P.rows.map((r) => transposeChord(r.chord, P.semis, key));
+  const voicings = voiceHands(names, { level: P.level, register: styleById(P.style).register });
   P.voicings = voicings;
   names.forEach((name, i) => {
     const row = P.rowEls[i];
-    const same = i > 0 && names[i - 1] === name && P.song.rows[i - 1].sectionIndex === P.song.rows[i].sectionIndex;
+    const same = i > 0 && names[i - 1] === name && P.rows[i - 1].sectionIndex === P.rows[i].sectionIndex;
     const ch = row.querySelector('.chord');
-    ch.className = `chord${same ? ' same' : ''}`;
-    ch.innerHTML = `${esc(isNoChord(name) ? 'N.C.' : name)}<span class="beats">${beatDots(P.song.rows[i].beats)}</span>`;
+    ch.className = `chord${same ? ' same' : ''}${P.rows[i].cont ? ' cont' : ''}`;
+    ch.innerHTML = `${esc(isNoChord(name) ? 'N.C.' : name)}<span class="beats">${beatDots(P.rows[i].beats)}</span>`;
     const kb = row.querySelector('.kbd');
     const v = voicings[i];
     if (!v) { kb.className = 'kbd nc'; kb.innerHTML = '—'; kb.disabled = true; return; }
-    kb.className = 'kbd';
+    kb.className = `kbd${v.lh ? ' two' : ''}`;
     kb.disabled = false;
-    kb.innerHTML = keyboardSVG(v, flats) + (v.bass !== null ? `<span class="lh">LH: ${esc(name.split('/')[1])}</span>` : '');
+    if (v.lh) {
+      kb.innerHTML = `<span class="hand"><b>R</b>${keyboardSVG(v.rh, flats, 'R')}</span><span class="hand"><b>L</b>${keyboardSVG(v.lh, flats, 'L')}</span>`;
+    } else {
+      kb.innerHTML = keyboardSVG(v.rh, flats, 'R') + (v.bassName ? `<span class="lh">LH: ${esc(name.split('/')[1])}</span>` : '');
+    }
   });
   P.root.querySelector('[data-key]').textContent = key;
 }
@@ -182,7 +193,7 @@ function measure() {
 }
 
 function rowAt(beat) {
-  const rows = P.song.rows;
+  const rows = P.rows;
   let i = Math.max(0, Math.min(P.current, rows.length - 1));
   while (i > 0 && rows[i].start > beat) i--;
   while (i < rows.length - 1 && rows[i].start + rows[i].beats <= beat) i++;
@@ -191,14 +202,14 @@ function rowAt(beat) {
 
 function yForBeat(beat) {
   const i = rowAt(beat);
-  const r = P.song.rows[i];
+  const r = P.rows[i];
   const frac = Math.min(1, Math.max(0, (beat - r.start) / r.beats));
   return P.tops[i] + frac * (P.nexts[i] - P.tops[i]) - P.nowOffset;
 }
 
 function beatForY(scrollTop) {
   const y = scrollTop + P.nowOffset;
-  const rows = P.song.rows;
+  const rows = P.rows;
   for (let i = 0; i < rows.length; i++) {
     if (y < P.nexts[i] || i === rows.length - 1) {
       const frac = Math.min(1, Math.max(0, (y - P.tops[i]) / Math.max(1, P.nexts[i] - P.tops[i])));
@@ -218,7 +229,7 @@ function highlight(i) {
   P.band.style.top = `${P.nowOffset}px`;
   P.band.style.height = `${P.heights[i]}px`;
   // Keep the footer loop button in sync with the section we're in.
-  const si = P.song.rows[i].sectionIndex;
+  const si = P.rows[i].sectionIndex;
   P.root.querySelector('[data-loopcur]').setAttribute('aria-pressed', P.loop ? 'true' : 'false');
   P.currentSection = si;
 }
@@ -316,9 +327,9 @@ function seek(beat) {
 
 function backLine() {
   const i = rowAt(P.beat);
-  const r = P.song.rows[i];
+  const r = P.rows[i];
   const into = P.beat - r.start;
-  const target = into > 0.75 || i === 0 ? r.start : P.song.rows[i - 1].start;
+  const target = into > 0.75 || i === 0 ? r.start : P.rows[i - 1].start;
   P.beat = target;
   P.atEnd = false;
   applyBeat();
@@ -330,7 +341,7 @@ function setLoop(si) {
   if (si === null || si === undefined) {
     P.loop = null;
   } else {
-    const rows = P.song.rows.filter((r) => r.sectionIndex === si);
+    const rows = P.rows.filter((r) => r.sectionIndex === si);
     P.loop = { si, start: rows[0].start, end: rows[rows.length - 1].start + rows[rows.length - 1].beats };
     if (P.beat < P.loop.start || P.beat >= P.loop.end) { P.beat = P.loop.start; P.atEnd = false; applyBeat(); }
     toast(`Looping ${P.song.sections[si].name}`);
@@ -362,6 +373,33 @@ function transpose(d) {
   applyBeat(true);
 }
 
+function arrangementSheet() {
+  const styles = STYLES.map((st) => `<button class="style-opt" data-style="${st.id}" aria-pressed="${st.id === P.style}"><strong>${esc(st.name)}</strong><small>${esc(st.blurb)}</small></button>`).join('');
+  const levels = LEVELS.map((l) => `<button class="level-opt" data-level="${l.id}" aria-pressed="${l.id === P.level}"><strong>${l.id}</strong><span>${esc(l.name)}</span></button>`).join('');
+  sheet(`<h2>Arrangement</h2>
+    <p class="sheet-label">Hands</p><div class="level-grid">${levels}</div>
+    <p class="sheet-note" data-level-blurb>${esc(LEVELS.find((l) => l.id === P.level).blurb)}</p>
+    <p class="sheet-label">Style</p><div class="style-grid">${styles}</div>
+    <p class="sheet-note">Styles rewrite the chords automatically from each chord's role in the key. Saved for this song on this device.</p>`, (el, close) => {
+    el.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => { close(); setArrangement(P.style, +b.dataset.level); }));
+    el.querySelectorAll('[data-style]').forEach((b) => b.addEventListener('click', () => { close(); setArrangement(b.dataset.style, P.level); }));
+  });
+}
+
+function setArrangement(style, level) {
+  const wasPlaying = P.playing;
+  pause();
+  P.style = style;
+  P.level = level;
+  store.setSong(P.id, { style, level });
+  P.rows = arrange(P.song, style);
+  P.loop = null;
+  P.current = -1;
+  render(P.app);
+  toast(`${styleById(style).name} · ${LEVELS.find((l) => l.id === level).name}`);
+  if (wasPlaying) play();
+}
+
 function settingsSheet() {
   const p = store.prefs;
   const m = P.song.meta;
@@ -389,9 +427,10 @@ function settingsSheet() {
 function bindEvents(root) {
   P.playBtn.addEventListener('click', togglePlay);
   root.querySelector('[data-prev]').addEventListener('click', backLine);
-  root.querySelector('[data-loopcur]').addEventListener('click', () => setLoop(P.loop ? null : P.song.rows[rowAt(P.beat)].sectionIndex));
+  root.querySelector('[data-loopcur]').addEventListener('click', () => setLoop(P.loop ? null : P.rows[rowAt(P.beat)].sectionIndex));
   root.querySelectorAll('[data-semi]').forEach((b) => b.addEventListener('click', () => transpose(+b.dataset.semi)));
   root.querySelector('[data-settings]').addEventListener('click', settingsSheet);
+  root.querySelectorAll('[data-arr]').forEach((b) => b.addEventListener('click', arrangementSheet));
   root.querySelector('[data-addset]').addEventListener('click', () => addToSetSheet(P.id));
   root.querySelector('[data-fav]').addEventListener('click', (e) => {
     const on = store.toggleFavorite(P.id);
@@ -412,7 +451,7 @@ function bindEvents(root) {
       const i = +kb.closest('.row').dataset.i;
       const v = P.voicings[i];
       if (v) {
-        playChord(v.notes, v.bass);
+        playChord(v.rh.notes, v.lh ? v.lh.notes : []);
         kb.classList.add('playing');
         setTimeout(() => kb.classList.remove('playing'), 450);
       }
@@ -427,7 +466,7 @@ function bindEvents(root) {
     if (e.target.closest('[data-restart]')) { setLoop(null); seek(0); play(); return; }
     if (P.playing || P.counting) { pause(); return; }
     const row = e.target.closest('.row');
-    if (row) seek(P.song.rows[+row.dataset.i].start);
+    if (row) seek(P.rows[+row.dataset.i].start);
   });
 
   // Dragging the page while playing pauses; while paused, scrolling scrubs.

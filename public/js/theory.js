@@ -10,39 +10,46 @@ const MAJOR_KEYS = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 
 const MINOR_KEYS = ['Cm', 'C#m', 'Dm', 'Ebm', 'Em', 'Fm', 'F#m', 'Gm', 'G#m', 'Am', 'Bbm', 'Bm'];
 const FLAT_KEYS = new Set(['F', 'Bb', 'Eb', 'Ab', 'Db', 'Gb', 'Cb', 'Dm', 'Gm', 'Cm', 'Fm', 'Bbm', 'Ebm']);
 
-// Chord qualities: intervals in semitones above the root (right hand plays these).
-// Seventh chords drop the 5th so every common chord fits three fingers.
+// Chord qualities: [interval, role] pairs. Roles decide which notes each hand
+// keeps when a chord has more notes than fingers (see ROLE_PRIORITY).
+const Q = (...pairs) => pairs;
 export const QUALITIES = {
-  '': [0, 4, 7],
-  'm': [0, 3, 7],
-  '7': [0, 4, 10],
-  'maj7': [0, 4, 11],
-  'm7': [0, 3, 10],
-  'mmaj7': [0, 3, 11],
-  '6': [0, 4, 9],
-  'm6': [0, 3, 9],
-  'dim': [0, 3, 6],
-  'dim7': [0, 3, 6, 9],
-  'm7b5': [0, 3, 6, 10],
-  'aug': [0, 4, 8],
-  'sus4': [0, 5, 7],
-  'sus2': [0, 2, 7],
-  '7sus4': [0, 5, 10],
-  'add9': [0, 2, 4, 7],
-  'madd9': [0, 2, 3, 7],
-  '9': [0, 2, 4, 10],
-  'm9': [0, 2, 3, 10],
-  'maj9': [0, 2, 4, 11],
-  '7b9': [0, 1, 4, 10],
-  '13': [0, 4, 9, 10],
+  '': Q([0, 'R'], [4, '3'], [7, '5']),
+  'm': Q([0, 'R'], [3, '3'], [7, '5']),
+  '7': Q([0, 'R'], [4, '3'], [7, '5'], [10, '7']),
+  'maj7': Q([0, 'R'], [4, '3'], [7, '5'], [11, '7']),
+  'm7': Q([0, 'R'], [3, '3'], [7, '5'], [10, '7']),
+  'mmaj7': Q([0, 'R'], [3, '3'], [7, '5'], [11, '7']),
+  '6': Q([0, 'R'], [4, '3'], [7, '5'], [9, '6']),
+  'm6': Q([0, 'R'], [3, '3'], [7, '5'], [9, '6']),
+  '69': Q([0, 'R'], [4, '3'], [7, '5'], [9, '6'], [2, '9']),
+  'dim': Q([0, 'R'], [3, '3'], [6, 'b5']),
+  'dim7': Q([0, 'R'], [3, '3'], [6, 'b5'], [9, 'bb7']),
+  'm7b5': Q([0, 'R'], [3, '3'], [6, 'b5'], [10, '7']),
+  'aug': Q([0, 'R'], [4, '3'], [8, '#5']),
+  'sus4': Q([0, 'R'], [5, 'sus4'], [7, '5']),
+  'sus2': Q([0, 'R'], [2, 'sus2'], [7, '5']),
+  '7sus4': Q([0, 'R'], [5, 'sus4'], [7, '5'], [10, '7']),
+  '9sus4': Q([0, 'R'], [5, 'sus4'], [7, '5'], [10, '7'], [2, '9']),
+  'add9': Q([0, 'R'], [4, '3'], [7, '5'], [2, '9']),
+  'madd9': Q([0, 'R'], [3, '3'], [7, '5'], [2, '9']),
+  '9': Q([0, 'R'], [4, '3'], [7, '5'], [10, '7'], [2, '9']),
+  'm9': Q([0, 'R'], [3, '3'], [7, '5'], [10, '7'], [2, '9']),
+  'maj9': Q([0, 'R'], [4, '3'], [7, '5'], [11, '7'], [2, '9']),
+  'm11': Q([0, 'R'], [3, '3'], [7, '5'], [10, '7'], [2, '9'], [5, '11']),
+  '7b9': Q([0, 'R'], [4, '3'], [7, '5'], [10, '7'], [1, 'b9']),
+  '13': Q([0, 'R'], [4, '3'], [7, '5'], [10, '7'], [2, '9'], [9, '13']),
 };
+
+// Most characteristic notes first; the root and plain 5th are the first to go.
+const ROLE_PRIORITY = ['3', 'sus4', 'sus2', 'b5', '#5', 'bb7', '7', '6', 'b9', '13', '9', '11', '5', 'R'];
 
 const QUALITY_ALIASES = {
   'M': '', 'maj': '', 'min': 'm', '-': 'm', 'mi': 'm',
   'M7': 'maj7', 'Maj7': 'maj7', 'ma7': 'maj7', 'Δ': 'maj7', 'Δ7': 'maj7',
   'min7': 'm7', '-7': 'm7', 'mi7': 'm7',
   '°': 'dim', 'o': 'dim', '°7': 'dim7', 'o7': 'dim7',
-  'ø': 'm7b5', 'ø7': 'm7b5', 'm7-5': 'm7b5',
+  'ø': 'm7b5', 'ø7': 'm7b5', 'm7-5': 'm7b5', '6/9': '69', '6add9': '69', '9sus': '9sus4',
   '+': 'aug', '+5': 'aug', '#5': 'aug',
   'sus': 'sus4', '2': 'sus2', '7sus': '7sus4',
   'add2': 'add9', 'madd2': 'madd9', 'mM7': 'mmaj7', 'm(maj7)': 'mmaj7',
@@ -123,30 +130,52 @@ export function noteName(midi, preferFlats) {
 }
 
 // ---------------------------------------------------------------------------
-// Voicing: pick a close-position right-hand shape near middle C that moves as
-// little as possible from the previous chord ("smooth inversions").
+// Voicing. Right hand: close-position shape that moves as little as possible
+// from the previous chord ("smooth inversions"). Left hand: open shape whose
+// bass note moves smoothly. Complexity levels:
+//   1  right hand only (root + 2 most characteristic notes)
+//   2  left-hand bass note + right hand 3 notes
+//   3  left hand root & 5th (or octave) + right hand up to 4 notes
+//   4  left hand shell (root & 7th) + right hand colour notes
 
-const LOW = 53;   // F3
-const HIGH = 79;  // G5
-const CENTER = 64; // E4
+export const LEVELS = [
+  { id: 1, name: 'Right hand', blurb: 'Three-note shapes, right hand only' },
+  { id: 2, name: '+ Bass note', blurb: 'Left hand adds the root' },
+  { id: 3, name: 'Both hands', blurb: 'LH root & 5th, RH full chord' },
+  { id: 4, name: 'Full', blurb: 'LH root & 7th, RH colour tones' },
+];
 
-function chordPcs(c) {
-  const seen = new Set();
-  const pcs = [];
-  for (const iv of QUALITIES[c.quality]) {
-    const pc = (c.root + iv) % 12;
-    if (!seen.has(pc)) { seen.add(pc); pcs.push(pc); }
-  }
-  // Order pitch classes upward from the root so rotations are real inversions.
-  return pcs.sort((a, b) => ((a - c.root + 12) % 12) - ((b - c.root + 12) % 12));
+const RANGES = {
+  normal: { low: 53, high: 79, center: 64 },
+  full: { low: 55, high: 84, center: 67 },
+  high: { low: 67, high: 93, center: 77 },
+};
+
+function tones(c) {
+  return QUALITIES[c.quality].map(([iv, role]) => ({ pc: (c.root + iv) % 12, role }));
 }
 
-function candidates(c) {
-  const pcs = chordPcs(c);
+/** Choose `n` pitch classes for the right hand by role priority. */
+function pickPcs(c, n, { includeRoot, exclude = [] }) {
+  const t = tones(c).filter((x) => !exclude.includes(x.role));
+  const sorted = t.slice().sort((a, b) => ROLE_PRIORITY.indexOf(a.role) - ROLE_PRIORITY.indexOf(b.role));
+  let chosen;
+  if (includeRoot) {
+    chosen = [t.find((x) => x.role === 'R'), ...sorted.filter((x) => x.role !== 'R').slice(0, n - 1)];
+  } else {
+    chosen = sorted.filter((x) => x.role !== 'R').slice(0, n);
+    // Plain triads with the root in the bass still want three notes up top.
+    if (chosen.length < Math.min(n, 3)) chosen.push(t.find((x) => x.role === 'R'));
+  }
+  const seen = new Set();
+  return chosen.filter((x) => x && !seen.has(x.pc) && seen.add(x.pc)).map((x) => x.pc);
+}
+
+function closeCandidates(pcs, range) {
   const out = [];
   for (let r = 0; r < pcs.length; r++) {
     const order = pcs.slice(r).concat(pcs.slice(0, r));
-    for (let base = LOW; base <= HIGH; base++) {
+    for (let base = range.low; base <= range.high; base++) {
       if (base % 12 !== order[0]) continue;
       const notes = [base];
       for (let i = 1; i < order.length; i++) {
@@ -154,9 +183,7 @@ function candidates(c) {
         while (n % 12 !== order[i]) n++;
         notes.push(n);
       }
-      if (notes[notes.length - 1] <= HIGH && notes[notes.length - 1] - notes[0] <= 12) {
-        out.push({ notes, inversion: r });
-      }
+      if (notes[notes.length - 1] <= range.high && notes[notes.length - 1] - notes[0] <= 12) out.push({ notes, inversion: r });
     }
   }
   return out;
@@ -171,6 +198,18 @@ function movement(a, b) {
 }
 
 const mean = (arr) => arr.reduce((s, n) => s + n, 0) / arr.length;
+
+function smoothest(pcs, prev, range, rootPc) {
+  let best = null;
+  let bestCost = Infinity;
+  for (const cand of closeCandidates(pcs.slice().sort((a, b) => a - b), range)) {
+    const center = Math.abs(mean(cand.notes) - range.center);
+    const rootPos = cand.notes[0] % 12 === rootPc ? 0 : 1;
+    const cost = prev ? movement(prev, cand.notes) + 0.3 * center + 0.4 * rootPos : center + 2.5 * rootPos;
+    if (cost < bestCost) { bestCost = cost; best = cand; }
+  }
+  return best ? best.notes : null;
+}
 
 /** Right-hand finger numbers (1 = thumb) for an ascending set of notes. */
 export function fingering(notes) {
@@ -187,39 +226,73 @@ export function fingering(notes) {
   return [1, 2, 3, 5];
 }
 
-/** Voice one chord given the previous voicing (or null). */
-export function voiceChord(name, prev) {
-  const c = parseChord(name);
-  if (!c) return null;
-  let best = null;
-  let bestCost = Infinity;
-  for (const cand of candidates(c)) {
-    const center = Math.abs(mean(cand.notes) - CENTER);
-    let cost;
-    if (!prev) cost = center + (cand.inversion === 0 ? 0 : 2.5);
-    else cost = movement(prev, cand.notes) + 0.3 * center + (cand.inversion === 0 ? 0 : 0.4);
-    if (cost < bestCost) { bestCost = cost; best = cand; }
-  }
-  if (!best) return null;
-  let bass = null;
-  if (c.bass !== null) {
-    bass = 48 + c.bass; // left-hand bass note in the octave below middle C
-    if (bass > 52) bass -= 12;
-  }
-  return { notes: best.notes, fingers: fingering(best.notes), bass, inversion: best.inversion };
+/** Left-hand fingers, listed low to high (5 = pinky on the bass note). */
+export function lhFingering(notes) {
+  if (notes.length === 1) return [5];
+  if (notes.length === 2) return notes[1] - notes[0] <= 4 ? [3, 1] : [5, 1];
+  if (notes.length === 3) return notes[2] - notes[1] <= 5 ? [5, 2, 1] : [5, 3, 1];
+  return [5, 3, 2, 1];
 }
 
-/** Voice a sequence of chord names smoothly. Returns an array aligned with input. */
-export function voiceSequence(names) {
-  let prev = null;
-  const cache = [];
-  return names.map((n) => {
-    if (isNoChord(n)) return null;
-    const v = voiceChord(n, prev);
-    if (v) prev = v.notes;
-    cache.push(v);
-    return v;
+function lhShape(c, level) {
+  if (level <= 2) return [0];
+  const t = tones(c);
+  const has = (role) => t.find((x) => x.role === role);
+  if (c.bass !== null) return [0, 12];
+  if (level === 3) return has('5') ? [0, 7] : [0, 12];
+  const sev = has('7') || has('6') || has('bb7');
+  if (sev) return [0, (sev.pc - c.root + 12) % 12];
+  return has('5') ? [0, 7, 12] : [0, 12];
+}
+
+/**
+ * Voice a sequence of chord names for both hands.
+ * opts: { level: 1-4, register: 'normal' | 'high' }
+ * Returns per chord: { rh: {notes, fingers}, lh: {notes, fingers} | null, bassName } or null for N.C.
+ */
+export function voiceHands(names, opts = {}) {
+  const level = opts.level || 1;
+  const range = opts.register === 'high' ? RANGES.high : level >= 3 ? RANGES.full : RANGES.normal;
+  const lhLow = opts.register === 'high' ? 48 : 38;
+  const lhCenter = opts.register === 'high' ? 53 : 45;
+  let prevRH = null;
+  let prevBass = null;
+  return names.map((name) => {
+    if (isNoChord(name)) return null;
+    const c = parseChord(name);
+    if (!c) return null;
+    let pcs;
+    if (level === 1) pcs = pickPcs(c, 3, { includeRoot: true });
+    else if (level === 2) pcs = pickPcs(c, 3, { includeRoot: false });
+    else if (level === 3) pcs = pickPcs(c, 4, { includeRoot: false });
+    else {
+      const shape = lhShape(c, 4);
+      const lhRoles = shape.length === 2 && shape[1] !== 12 ? ['7', '6', 'bb7'] : [];
+      pcs = pickPcs(c, 4, { includeRoot: false, exclude: lhRoles });
+    }
+    const rhNotes = smoothest(pcs, prevRH, range, c.root);
+    if (!rhNotes) return null;
+    prevRH = rhNotes;
+    const out = { rh: { notes: rhNotes, fingers: fingering(rhNotes) }, lh: null, bassName: c.bassName };
+    if (level >= 2) {
+      const bassPc = c.bass !== null ? c.bass : c.root;
+      let bass = lhLow + ((bassPc - lhLow) % 12 + 12) % 12;
+      // Pick the octave closest to the previous bass (or the centre).
+      const target = prevBass ?? lhCenter;
+      if (Math.abs(bass + 12 - target) < Math.abs(bass - target) && bass + 12 <= lhLow + 14) bass += 12;
+      prevBass = bass;
+      let notes = lhShape(c, level).map((iv) => bass + iv);
+      // Keep the left hand below the right hand.
+      notes = notes.filter((n, i) => i === 0 || n < rhNotes[0]);
+      out.lh = { notes, fingers: lhFingering(notes) };
+    }
+    return out;
   });
+}
+
+/** Right-hand only, smooth inversions (level 1). Kept for scripts/tests. */
+export function voiceSequence(names) {
+  return voiceHands(names, { level: 1 }).map((v) => v && { notes: v.rh.notes, fingers: v.rh.fingers });
 }
 
 export function isBlack(midi) {

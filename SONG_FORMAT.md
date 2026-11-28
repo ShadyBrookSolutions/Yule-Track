@@ -55,6 +55,23 @@ The app works out the right-hand voicing (the smoothest inversion from the previ
 chord) and the finger numbers itself, and transposes everything, so song files only
 contain chord names.
 
+## Style overrides
+
+The app rewrites every song in ten styles automatically (`traditional`, `jazz`, `gospel`,
+`pop`, `classical`, `boogie`, `lofi`, `bossa`, `stride`, `musicbox`). If an automatic
+chord sounds wrong, override it:
+
+```
+jazz: G7=G13, Am=Am9          # header: replace a chord everywhere in that style
+gospel: F=F/G
+---
+[G7:4|jazz=Dm7+G7]Sleep in    # inline: replace one row in one style
+[C:6|bossa=C69|lofi=Cmaj9]peace
+```
+
+`+` splits a row into equal parts, for example a ii–V inside one bar. Overrides are
+checked by `npm run build`.
+
 ## Arranging guidelines
 
 - Use the traditional, singable key. Prefer easy keys (C, G, F, D, Bb) for beginners.

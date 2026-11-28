@@ -7,7 +7,7 @@ const BW = 7.4;  // black key width
 const BH = 28;   // black key height
 const isWhite = (m) => !isBlack(m);
 
-export function keyboardSVG(voicing, preferFlats) {
+export function keyboardSVG(voicing, preferFlats, hand = 'R') {
   const { notes, fingers } = voicing;
   let lo = notes[0] - 1;
   let hi = notes[notes.length - 1] + 1;
@@ -45,7 +45,8 @@ export function keyboardSVG(voicing, preferFlats) {
     }
   }
   const label = notes.map((n) => noteName(n, preferFlats)).join(' ');
-  return `<svg viewBox="0 0 ${W} ${WH}" role="img" aria-label="Right hand ${label}, fingers ${fingers.join(' ')}">
-<style>.k-w{fill:#fbf6ea;stroke:#3a3428;stroke-width:.8}.k-w.on{fill:#f0cf7a}.k-b{fill:#1d1a14}.k-b.on{fill:#d9a93b;stroke:#1d1a14;stroke-width:.6}.k-dot{fill:#133324}.k-dot.b{fill:#133324}.k-num{fill:#f5ecd7;font:700 7.4px Inter,system-ui,sans-serif;text-anchor:middle}.k-num.s{font-size:6.4px}.k-mid{fill:#b9ab89}</style>
+  const handName = hand === 'L' ? 'Left' : 'Right';
+  return `<svg class="hand-${hand}" viewBox="0 0 ${W} ${WH}" role="img" aria-label="${handName} hand ${label}, fingers ${fingers.join(' ')}">
+<style>.k-w{fill:#fbf6ea;stroke:#3a3428;stroke-width:.8}.k-w.on{fill:#f0cf7a}.k-b{fill:#1d1a14}.k-b.on{fill:#d9a93b;stroke:#1d1a14;stroke-width:.6}.k-dot{fill:#133324}.k-dot.b{fill:#133324}.k-num{fill:#f5ecd7;font:700 7.4px Inter,system-ui,sans-serif;text-anchor:middle}.k-num.s{font-size:6.4px}.k-mid{fill:#b9ab89}.hand-L .k-w.on{fill:#9fd0b2}.hand-L .k-b.on{fill:#3f9a68}</style>
 ${white}${black}</svg>`;
 }

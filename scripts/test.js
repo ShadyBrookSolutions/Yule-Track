@@ -2,6 +2,8 @@
 import assert from 'node:assert/strict';
 import { parseChord, transposeChord, transposeKey, voiceSequence, fingering } from '../public/js/theory.js';
 import { parseSong } from '../public/js/songformat.js';
+import { voiceHands } from '../public/js/theory.js';
+import { arrange, STYLE_IDS } from '../public/js/styles.js';
 
 assert.equal(parseChord('F#m7/C#').quality, 'm7');
 assert.equal(parseChord('Bbmaj7').root, 10);
@@ -28,4 +30,24 @@ assert.deepEqual(s.errors, []);
 assert.equal(s.totalBeats, 20);
 assert.equal(s.rows[1].placeholder, 'Chorus · line 2');
 assert.equal(s.sections.length, 3);
+// Two-hand levels: LH below RH, RH never more than 4 notes or an octave wide.
+for (const level of [1, 2, 3, 4]) {
+  for (const v of voiceHands(['Cmaj9', 'Am11', 'D7b9', 'G13', 'C69', 'F#dim7', 'C/G'], { level })) {
+    assert.ok(v.rh.notes.length <= 4 && v.rh.notes.at(-1) - v.rh.notes[0] <= 12);
+    if (level === 1) assert.equal(v.lh, null);
+    else assert.ok(v.lh.notes.at(-1) < v.rh.notes[0]);
+  }
+}
+// Shell voicing: Cmaj9 at level 4 → LH C + B, RH without B.
+const full = voiceHands(['Cmaj9'], { level: 4 })[0];
+assert.deepEqual(full.lh.notes.map((n) => n % 12), [0, 11]);
+assert.ok(!full.rh.notes.some((n) => n % 12 === 11));
+
+// Styles keep every beat and honour overrides.
+const sn = parseSong(`title: T\nkey: C\nbpm: 90\ntime: 4/4\ncategory: sacred\nlicense: pd\nrank: 1\njazz: F=F6\n---\n{V}\n[C:4]a [F:4]b [G7:4]c [C:4]d [Am:4|gospel=Am7+D7]e`);
+assert.deepEqual(sn.errors, []);
+for (const st of STYLE_IDS) assert.equal(arrange(sn, st).reduce((t, r) => t + r.beats, 0), sn.totalBeats);
+assert.deepEqual(arrange(sn, 'jazz').map((r) => r.chord), ['Cmaj7', 'C7', 'F6', 'Dm7', 'G13', 'Cmaj7', 'E7b9', 'Am7']);
+assert.deepEqual(arrange(sn, 'gospel').slice(-2).map((r) => r.chord), ['Am7', 'D7']);
+assert.equal(arrange(sn, 'gospel').at(-1).cont, true);
 console.log('all tests passed');

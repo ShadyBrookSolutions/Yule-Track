@@ -43,12 +43,12 @@ function pianoNote(midi, when, gain = 0.22, dur = 2.4) {
 
 export function unlockAudio() { ensure(); }
 
-/** Play a chord: optional bass note first, then a quick roll up the right hand. */
-export function playChord(notes, bass = null) {
+/** Play a chord: left-hand notes first, then a quick roll up the right hand. */
+export function playChord(notes, lh = []) {
   if (!ensure()) return;
   const t = ctx.currentTime + 0.02;
-  if (bass !== null) pianoNote(bass, t, 0.26, 2.8);
-  notes.forEach((n, i) => pianoNote(n, t + 0.025 * i, 0.2));
+  lh.forEach((n, i) => pianoNote(n, t + 0.02 * i, 0.22, 2.8));
+  notes.forEach((n, i) => pianoNote(n, t + 0.04 + 0.025 * i, 0.2));
 }
 
 export function click(accent = false) {

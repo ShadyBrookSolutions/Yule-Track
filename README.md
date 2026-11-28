@@ -14,6 +14,16 @@ A phone-first Christmas piano play-along. Each song scrolls at tempo in three co
 - **Smooth inversions**: each right-hand shape is picked to move as little as possible
   from the previous chord, near middle C, with fingering (1 = thumb). Slash chords show
   the left-hand bass note.
+- **Four hand levels per song**: 1 right hand only · 2 plus a left-hand bass note ·
+  3 both hands (left hand root & 5th, right hand full chord) · 4 full (left-hand shell of
+  root & 7th, right hand colour tones). With two hands, the right- and left-hand keyboards
+  are stacked, each with finger numbers.
+- **Ten chord styles per song**: Traditional, Jazzy, Gospel, Pop ballad, Classical,
+  Boogie, Lo-fi, Bossa nova, Stride and Music box. A rules engine (`public/js/styles.js`)
+  works out each chord's role in the key and rewrites it: extensions, ii–V lead-ins,
+  passing diminished chords, cadences and a stepwise pop bass line. At levels 3–4 each
+  section shows the style's left-hand pattern. You can override any chord per song
+  (see SONG_FORMAT.md). Style and level are remembered per song.
 - **Transpose to any key**. Chord spellings follow the new key, and the phone remembers
   the key and tempo you chose for each song.
 - **Tap any keyboard** to hear the chord (a built-in Web Audio piano, no samples to load).
