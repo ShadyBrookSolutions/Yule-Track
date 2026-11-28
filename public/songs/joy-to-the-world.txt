@@ -1,0 +1,64 @@
+title: Joy to the World
+key: D
+bpm: 100
+time: 2/4
+category: sacred
+license: pd
+rank: 4
+credit: Words: Isaac Watts (1719). Music: "Antioch", arranged by Lowell Mason (1839).
+---
+{Verse 1}
+[D:4]Joy to the world! the
+[G:1]Lord [A7:1]is
+[D:2]come; Let
+[G:2]earth re-
+[A7:2]ceive her
+[D:2]King; Let
+[D:4]every heart prepare Him room,
+[D:4]And heaven and nature sing,
+[A7:4]And heaven and nature sing,
+[D:2]And heaven, [G:2]and heaven,
+[D:1]and [A7:1]nature
+[D:2]sing.
+
+{Verse 2}
+[D:4]Joy to the earth! the
+[G:1]Sav-[A7:1]iour
+[D:2]reigns; Let
+[G:2]men their
+[A7:2]songs em-
+[D:2]ploy; While
+[D:4]fields and floods, rocks, hills, and plains
+[D:4]Repeat the sounding joy,
+[A7:4]Repeat the sounding joy,
+[D:2]Repeat, [G:2]repeat
+[D:1]the [A7:1]sounding
+[D:2]joy.
+
+{Verse 3}
+[D:4]No more let sins and
+[G:1]sor-[A7:1]rows
+[D:2]grow, Nor
+[G:2]thorns in-
+[A7:2]fest the
+[D:2]ground; He
+[D:4]comes to make His blessings flow
+[D:4]Far as the curse is found,
+[A7:4]Far as the curse is found,
+[D:2]Far as, [G:2]far as
+[D:1]the [A7:1]curse is
+[D:2]found.
+
+{Verse 4}
+[D:4]He rules the world with
+[G:1]truth [A7:1]and
+[D:2]grace, And
+[G:2]makes the
+[A7:2]nations
+[D:2]prove The
+[D:4]glories of His righteousness,
+[D:4]And wonders of His love,
+[A7:4]And wonders of His love,
+[D:2]And wonders, [G:2]wonders
+[D:1]of [A7:1]His
+[D:2]love.

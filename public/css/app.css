@@ -176,7 +176,7 @@ a { color: inherit; }
 .lyric.placeholder { font-family: var(--sans); font-size: 12.5px; color: var(--muted); border: 1px dashed rgba(159,179,166,.45); border-radius: 8px; padding: 6px 8px; }
 .lyric.instrumental { color: var(--muted); font-size: 16px; }
 .chord { text-align: center; font-weight: 700; font-size: 21px; letter-spacing: -.3px; line-height: 1.1; overflow-wrap: anywhere; }
-.chord .beats { display: block; font-size: 10px; font-weight: 500; color: var(--muted); letter-spacing: 1.5px; margin-top: 3px; }
+.chord .beats { display: block; font-size: 10px; font-weight: 500; color: var(--muted); letter-spacing: 2px; margin-top: 3px; white-space: nowrap; }
 .chord.same { color: var(--cream-dim); font-weight: 500; }
 .row.now .chord { color: var(--gold-soft); }
 .row.now .lyric { color: #fff; }

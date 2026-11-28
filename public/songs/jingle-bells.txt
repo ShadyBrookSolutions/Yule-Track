@@ -1,0 +1,62 @@
+title: Jingle Bells
+key: G
+bpm: 140
+time: 4/4
+category: secular
+license: pd
+rank: 2
+credit: Words and music: James Lord Pierpont (1857, as "One Horse Open Sleigh").
+aka: One Horse Open Sleigh
+---
+{Verse 1}
+[G:8]Dashing through the snow, in a
+[G:4]one-horse open [C:4]sleigh,
+[C:4]O'er the fields we [D7:4]go,
+[D7:4]laughing all the [G:4]way;
+[G:8]Bells on bob-tail ring, making
+[G:4]spirits [C:4]bright;
+[C:4]What fun it is to [D7:4]ride and sing a
+[D7:4]sleighing song to-[G:4]night!
+
+{Chorus}
+[G:8]Jingle bells, jingle bells,
+[G:8]Jingle all the way!
+[C:4]Oh, what fun it [G:4]is to ride in a
+[A7:4]one-horse open [D7:4]sleigh, hey!
+[G:8]Jingle bells, jingle bells,
+[G:8]Jingle all the way!
+[C:4]Oh, what fun it [G:4]is to ride in a
+[D7:4]one-horse open [G:4]sleigh!
+
+{Verse 2}
+[G:8]A day or two ago, I
+[G:4]thought I'd take a [C:4]ride,
+[C:4]And soon Miss Fanny [D7:4]Bright
+[D7:4]Was seated by my [G:4]side;
+[G:8]The horse was lean and lank, Mis-
+[G:4]fortune seemed his [C:4]lot;
+[C:4]He got into a [D7:4]drifted bank, and
+[D7:4]we, we got up-[G:4]sot.
+{repeat Chorus}
+
+{Verse 3}
+[G:8]A day or two ago, the
+[G:4]story I must [C:4]tell,
+[C:4]I went out on the [D7:4]snow,
+[D7:4]And on my back I [G:4]fell;
+[G:8]A gent was riding by in a
+[G:4]one-horse open [C:4]sleigh,
+[C:4]He laughed as there I [D7:4]sprawling lie, but
+[D7:4]quickly drove a-[G:4]way.
+{repeat Chorus}
+
+{Verse 4}
+[G:8]Now the ground is white,
+[G:4]Go it while you're [C:4]young,
+[C:4]Take the girls to-[D7:4]night,
+[D7:4]And sing this sleighing [G:4]song;
+[G:8]Just get a bob-tailed bay,
+[G:4]Two-forty as his [C:4]speed,
+[C:4]Hitch him to an [D7:4]open sleigh, and
+[D7:4]crack! you'll take the [G:4]lead.
+{repeat Chorus}

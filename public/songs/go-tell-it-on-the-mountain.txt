@@ -1,0 +1,54 @@
+title: Go Tell It on the Mountain
+key: G
+bpm: 100
+time: 4/4
+category: sacred
+license: pd
+rank: 34
+credit: African-American spiritual. Verses: John Wesley Work Jr. (published 1907).
+---
+{Refrain}
+[G:4]Go, tell it on the
+[C:4]mountain,
+[G:4]Over the hills and
+[D7:4]everywhere;
+[G:4]Go, tell it on the
+[C:4]mountain That
+[G:2]Jesus [D7:2]Christ is
+[G:4]born.
+
+{Verse 1}
+[N.C.:1]While
+[G:4]shepherds kept their
+[C:2]watching [G:2]O'er
+[G:4]silent flocks by
+[D7:4]night, Be-
+[G:4]hold throughout the
+[C:2]heavens [G:2]There
+[G:2]shone a [D7:2]holy
+[G:3]light.
+{repeat Refrain}
+
+{Verse 2}
+[N.C.:1]The
+[G:4]shepherds feared and
+[C:2]trembled [G:2]When
+[G:4]lo! above the
+[D7:4]earth Rang
+[G:4]out the angel
+[C:2]chorus [G:2]That
+[G:2]hailed our [D7:2]Saviour's
+[G:3]birth.
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:1]Down
+[G:4]in a lowly
+[C:2]manger [G:2]The
+[G:4]humble Christ was
+[D7:4]born, And
+[G:4]God sent us sal-
+[C:2]vation [G:2]That
+[G:2]blessed [D7:2]Christmas
+[G:3]morn.
+{repeat Refrain}

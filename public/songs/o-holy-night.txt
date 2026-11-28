@@ -1,0 +1,91 @@
+title: O Holy Night
+key: C
+bpm: 132
+time: 12/8
+category: sacred
+license: pd
+rank: 6
+credit: Music: Adolphe Adam (1847). French words: Placide Cappeau (1843). English: John Sullivan Dwight (1855).
+aka: Cantique de Noel, Minuit Chretiens
+---
+# 12/8: beats are eighth notes, 12 to a bar.
+{Verse 1}
+[N.C.:3]O holy
+[C:12]night! The stars are
+[F:6]brightly [C:6]shining, It is the
+[C:12]night of the dear
+[G7:6]Saviour's [C:6]birth. Long lay the
+[C:12]world in sin and
+[F:6]error [C:6]pining, Till He ap-
+[Em:12]peared and the
+[B7:6]soul felt its [Em:6]worth. A thrill of
+[G7:12]hope, the weary world re-
+[C:12]joices, For yonder
+[G7:12]breaks a new and
+[G7:6]glorious [C:6]morn.
+[Am:12]Fall on your
+[Em:12]knees! O
+[Dm:12]hear the angel
+[Am:12]voices! O
+[C:6]night di-[G7:6]vine, O
+[C:6]night [F:6]when
+[C:6]Christ was [G7:6]born; O
+[C:12]born. O
+[C:6]night di-[G7:6]vine, O
+[Am:6]night, O [F:6]night di-
+[C:6]vine, [G7:6]di-
+[C:9]vine.
+
+{Verse 2}
+[N.C.:3]Led by the
+[C:12]light of Faith se-
+[F:6]renely [C:6]beaming, With glowing
+[C:12]hearts by His
+[G7:6]cradle we [C:6]stand. So led by
+[C:12]light of a star
+[F:6]sweetly [C:6]gleaming, Here came the
+[Em:12]wise men from
+[B7:6]Orient [Em:6]land. The King of
+[G7:12]Kings lay thus in lowly
+[C:12]manger, In all our
+[G7:12]trials born to
+[G7:6]be our [C:6]friend.
+[Am:12]He knows our
+[Em:12]need, our
+[Dm:12]weakness is no
+[Am:12]stranger. Be-
+[C:6]hold your [G7:6]King! Be-
+[C:6]fore [F:6]Him
+[C:6]lowly [G7:6]bend! Be-
+[C:12]hold your
+[C:6]King, be-[G7:6]fore Him
+[Am:6]lowly, [F:6]lowly
+[C:6]bend, [G7:6]lowly
+[C:9]bend!
+
+{Verse 3}
+[N.C.:3]Truly He
+[C:12]taught us to love
+[F:6]one an-[C:6]other; His law is
+[C:12]love and His
+[G7:6]gospel is [C:6]peace. Chains shall He
+[C:12]break, for the slave
+[F:6]is our [C:6]brother, And in His
+[Em:12]name all op-
+[B7:6]pression shall [Em:6]cease. Sweet hymns of
+[G7:12]joy in grateful chorus
+[C:12]raise we, Let all with-
+[G7:12]in us praise His
+[G7:6]holy [C:6]name.
+[Am:12]Christ is the
+[Em:12]Lord! O
+[Dm:12]praise His name for-
+[Am:12]ever! His
+[C:6]power and [G7:6]glory
+[C:6]ever-[F:6]more pro-
+[C:6]claim! His [G7:6]power and
+[C:12]glory
+[C:6]ever-[G7:6]more pro-
+[Am:6]claim, [F:6]ever-
+[C:6]more [G7:6]pro-
+[C:9]claim!

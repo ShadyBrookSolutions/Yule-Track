@@ -1,0 +1,98 @@
+title: We Three Kings
+key: Em
+bpm: 108
+time: 3/4
+category: sacred
+license: pd
+rank: 41
+credit: Words and music: John Henry Hopkins Jr. (1857).
+aka: We Three Kings of Orient Are
+---
+{Verse 1}
+[Em:6]We three kings of
+[B7:3]Orient
+[Em:3]are,
+[Em:6]Bearing gifts we
+[B7:3]traverse a-
+[Em:3]far,
+[G:6]Field and fountain,
+[Am:3]moor and
+[Em:3]mountain,
+[Am:3]Following
+[B7:3]yonder
+[Em:6]star.
+
+{Refrain}
+[G:3]O star of
+[C:3]wonder,
+[G:6]star of night,
+[G:3]Star with
+[C:3]royal
+[G:6]beauty bright,
+[G:3]Westward
+[D:3]leading,
+[G:3]still pro-
+[C:3]ceeding,
+[G:3]Guide us to thy
+[D7:3]perfect
+[G:6]light.
+
+{Verse 2}
+[Em:6]Born a King on
+[B7:3]Bethlehem's
+[Em:3]plain,
+[Em:6]Gold I bring to
+[B7:3]crown Him a-
+[Em:3]gain,
+[G:6]King forever,
+[Am:3]ceasing
+[Em:3]never,
+[Am:3]Over us
+[B7:3]all to
+[Em:6]reign.
+{repeat Refrain}
+
+{Verse 3}
+[Em:6]Frankincense to
+[B7:3]offer have
+[Em:3]I;
+[Em:6]Incense owns a
+[B7:3]Deity
+[Em:3]nigh;
+[G:6]Prayer and praising,
+[Am:3]all men
+[Em:3]raising,
+[Am:3]Worship Him,
+[B7:3]God most
+[Em:6]high.
+{repeat Refrain}
+
+{Verse 4}
+[Em:6]Myrrh is mine; its
+[B7:3]bitter per-
+[Em:3]fume
+[Em:6]Breathes a life of
+[B7:3]gathering
+[Em:3]gloom;
+[G:6]Sorrowing, sighing,
+[Am:3]bleeding,
+[Em:3]dying,
+[Am:3]Sealed in the
+[B7:3]stone-cold
+[Em:6]tomb.
+{repeat Refrain}
+
+{Verse 5}
+[Em:6]Glorious now be-
+[B7:3]hold Him a-
+[Em:3]rise,
+[Em:6]King and God and
+[B7:3]Sacri-
+[Em:3]fice;
+[G:6]Alleluia,
+[Am:3]Alle-
+[Em:3]luia,
+[Am:3]Sounds through the
+[B7:3]earth and
+[Em:6]skies.
+{repeat Refrain}

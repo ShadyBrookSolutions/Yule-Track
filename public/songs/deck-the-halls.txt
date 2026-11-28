@@ -1,0 +1,63 @@
+title: Deck the Halls
+key: G
+bpm: 120
+time: 4/4
+category: secular
+license: pd
+rank: 8
+credit: Music: traditional Welsh ("Nos Galan"). English words: Thomas Oliphant (1862), traditional form.
+aka: Deck the Hall
+---
+{Verse 1}
+[G:4]Deck the halls with
+[D7:2]boughs of [G:2]holly,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.
+[G:4]'Tis the season
+[D7:2]to be [G:2]jolly,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.
+[D7:4]Don we now our
+[G:4]gay apparel,
+[A7:4]Fa la la, la la la,
+[D:2]la la [D7:2]la.
+[G:4]Troll the ancient
+[C:2]Yule-tide [G:2]carol,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.
+
+{Verse 2}
+[G:4]See the blazing
+[D7:2]Yule be-[G:2]fore us,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.
+[G:4]Strike the harp and
+[D7:2]join the [G:2]chorus,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.
+[D7:4]Follow me in
+[G:4]merry measure,
+[A7:4]Fa la la, la la la,
+[D:2]la la [D7:2]la.
+[G:4]While I tell of
+[C:2]Yule-tide [G:2]treasure,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.
+
+{Verse 3}
+[G:4]Fast away the
+[D7:2]old year [G:2]passes,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.
+[G:4]Hail the new, ye
+[D7:2]lads and [G:2]lasses,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.
+[D7:4]Sing we joyous
+[G:4]all together,
+[A7:4]Fa la la, la la la,
+[D:2]la la [D7:2]la.
+[G:4]Heedless of the
+[C:2]wind and [G:2]weather,
+[C:2]Fa la la la [G:2]la,
+[D7:2]la la [G:2]la la.

@@ -1,0 +1,103 @@
+title: O Little Town of Bethlehem
+key: F
+bpm: 88
+time: 4/4
+category: sacred
+license: pd
+rank: 19
+credit: Words: Phillips Brooks (1868). Music: "St. Louis", Lewis H. Redner (1868).
+---
+{Verse 1}
+[N.C.:1]O
+[F:4]little town of
+[C7:2]Bethle-[F:2]hem, how
+[Bb:2]still we [C7:2]see thee
+[F:4]lie! A-
+[F:4]bove thy deep and
+[C7:2]dreamless [F:2]sleep the
+[Bb:2]silent [C7:2]stars go
+[F:4]by. Yet
+[Dm:4]in thy dark streets
+[A7:2]shineth [Dm:2]the
+[Dm:2]everlast-[G7:2]ing
+[C:4]Light; The
+[F:4]hopes and fears of
+[C7:2]all the [F:2]years are
+[Bb:2]met in [C7:2]thee to-
+[F:3]night.
+
+{Verse 2}
+[N.C.:1]For
+[F:4]Christ is born of
+[C7:2]Mary, [F:2]and
+[Bb:2]gathered [C7:2]all a-
+[F:4]bove, While
+[F:4]mortals sleep, the
+[C7:2]angels [F:2]keep their
+[Bb:2]watch of [C7:2]wondering
+[F:4]love. O
+[Dm:4]morning stars, to-
+[A7:2]gether [Dm:2]pro-
+[Dm:2]claim the [G7:2]holy
+[C:4]birth, And
+[F:4]praises sing to
+[C7:2]God the [F:2]King, and
+[Bb:2]peace to [C7:2]men on
+[F:3]earth!
+
+{Verse 3}
+[N.C.:1]How
+[F:4]silently, how
+[C7:2]silent-[F:2]ly, the
+[Bb:2]wondrous [C7:2]gift is
+[F:4]given! So
+[F:4]God imparts to
+[C7:2]human [F:2]hearts the
+[Bb:2]blessings [C7:2]of His
+[F:4]heaven. No
+[Dm:4]ear may hear His
+[A7:2]coming, [Dm:2]but
+[Dm:2]in this [G7:2]world of
+[C:4]sin, Where
+[F:4]meek souls will re-
+[C7:2]ceive Him [F:2]still, the
+[Bb:2]dear Christ [C7:2]enters
+[F:3]in.
+
+{Verse 4}
+[N.C.:1]Where
+[F:4]children pure and
+[C7:2]happy [F:2]pray
+[Bb:2]to the [C7:2]blessed
+[F:4]Child, Where
+[F:4]misery cries
+[C7:2]out to [F:2]Thee, Son
+[Bb:2]of the [C7:2]mother
+[F:4]mild; Where
+[Dm:4]charity stands
+[A7:2]watching [Dm:2]and
+[Dm:2]faith holds [G7:2]wide the
+[C:4]door, The
+[F:4]dark night wakes, the
+[C7:2]glory [F:2]breaks, and
+[Bb:2]Christmas [C7:2]comes once
+[F:3]more.
+
+{Verse 5}
+[N.C.:1]O
+[F:4]holy Child of
+[C7:2]Bethle-[F:2]hem, de-
+[Bb:2]scend to [C7:2]us, we
+[F:4]pray; Cast
+[F:4]out our sin, and
+[C7:2]enter [F:2]in, be
+[Bb:2]born in [C7:2]us to-
+[F:4]day. We
+[Dm:4]hear the Christmas
+[A7:2]angels [Dm:2]the
+[Dm:2]great glad [G7:2]tidings
+[C:4]tell; O
+[F:4]come to us, a-
+[C7:2]bide with [F:2]us, our
+[Bb:2]Lord Em-[C7:2]manu-
+[F:3]el!

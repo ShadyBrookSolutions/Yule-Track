@@ -1,0 +1,54 @@
+title: O Christmas Tree
+key: G
+bpm: 100
+time: 3/4
+category: secular
+license: pd
+rank: 27
+credit: German words: Ernst Anschütz (1824). Music: traditional German. English: traditional.
+aka: O Tannenbaum
+---
+{Verse 1}
+[N.C.:1]O
+[G:6]Christmas tree, O Christmas tree, Thy
+[D7:3]leaves are so un-
+[G:3]changing! O
+[G:6]Christmas tree, O Christmas tree, Thy
+[D7:3]leaves are so un-
+[G:3]changing! Not
+[G:3]only green when
+[D7:6]summer's here, But also when 'tis
+[G:3]cold and drear. O
+[G:6]Christmas tree, O Christmas tree, Thy
+[D7:3]leaves are so un-
+[G:2]changing!
+
+{Verse 2}
+[N.C.:1]O
+[G:6]Christmas tree, O Christmas tree, Much
+[D7:3]pleasure thou canst
+[G:3]give me! O
+[G:6]Christmas tree, O Christmas tree, Much
+[D7:3]pleasure thou canst
+[G:3]give me! How
+[G:3]often has the
+[D7:6]Christmas tree Afforded me the
+[G:3]greatest glee! O
+[G:6]Christmas tree, O Christmas tree, Much
+[D7:3]pleasure thou canst
+[G:2]give me!
+
+{Verse 3}
+[N.C.:1]O
+[G:6]Christmas tree, O Christmas tree, Thy
+[D7:3]candles shine so
+[G:3]brightly! O
+[G:6]Christmas tree, O Christmas tree, Thy
+[D7:3]candles shine so
+[G:3]brightly! From
+[G:3]base to summit,
+[D7:6]gay and bright, There's only splendor
+[G:3]for the sight. O
+[G:6]Christmas tree, O Christmas tree, Thy
+[D7:3]candles shine so
+[G:2]brightly!

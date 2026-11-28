@@ -1,0 +1,98 @@
+title: Good King Wenceslas
+key: G
+bpm: 108
+time: 4/4
+category: sacred
+license: pd
+rank: 42
+credit: Words: John Mason Neale (1853). Music: "Tempus adest floridum", from Piae Cantiones (1582).
+---
+{Verse 1}
+[G:4]Good King Wences-
+[D:2]las looked [G:2]out
+[C:2]On the [D:2]feast of
+[G:4]Stephen,
+[G:4]When the snow lay
+[D:2]round a- [G:2]bout,
+[C:2]Deep and [D:2]crisp and
+[G:4]even;
+[G:4]Brightly shone the
+[D:2]moon that [G:2]night,
+[C:2]Though the [D:2]frost was
+[G:4]cruel,
+[G:4]When a poor man
+[Em:2]came in [D:2]sight,
+[C:2]Gath'ring [D:2]winter
+[G:4]fuel.
+
+{Verse 2}
+[G:4]"Hither, page, and
+[D:2]stand by [G:2]me,
+[C:2]If thou [D:2]know'st it,
+[G:4]telling,
+[G:4]Yonder peasant,
+[D:2]who is [G:2]he?
+[C:2]Where and [D:2]what his
+[G:4]dwelling?"
+[G:4]"Sire, he lives a
+[D:2]good league [G:2]hence,
+[C:2]Under- [D:2]neath the
+[G:4]mountain,
+[G:4]Right against the
+[Em:2]forest [D:2]fence,
+[C:2]By Saint [D:2]Agnes'
+[G:4]fountain."
+
+{Verse 3}
+[G:4]"Bring me flesh, and
+[D:2]bring me [G:2]wine,
+[C:2]Bring me [D:2]pine logs
+[G:4]hither:
+[G:4]Thou and I will
+[D:2]see him [G:2]dine,
+[C:2]When we [D:2]bear them
+[G:4]thither."
+[G:4]Page and monarch,
+[D:2]forth they [G:2]went,
+[C:2]Forth they [D:2]went to-
+[G:4]gether;
+[G:4]Through the rude wind's
+[Em:2]wild la- [D:2]ment
+[C:2]And the [D:2]bitter
+[G:4]weather.
+
+{Verse 4}
+[G:4]"Sire, the night is
+[D:2]darker [G:2]now,
+[C:2]And the [D:2]wind blows
+[G:4]stronger;
+[G:4]Fails my heart, I
+[D:2]know not [G:2]how;
+[C:2]I can [D:2]go no
+[G:4]longer."
+[G:4]"Mark my footsteps,
+[D:2]good my [G:2]page;
+[C:2]Tread thou [D:2]in them
+[G:4]boldly:
+[G:4]Thou shalt find the
+[Em:2]winter's [D:2]rage
+[C:2]Freeze thy [D:2]blood less
+[G:4]coldly."
+
+{Verse 5}
+[G:4]In his master's
+[D:2]steps he [G:2]trod,
+[C:2]Where the [D:2]snow lay
+[G:4]dinted;
+[G:4]Heat was in the
+[D:2]very [G:2]sod
+[C:2]Which the [D:2]saint had
+[G:4]printed.
+[G:4]Therefore, Christian
+[D:2]men, be [G:2]sure,
+[C:2]Wealth or [D:2]rank pos-
+[G:4]sessing,
+[G:4]Ye who now will
+[Em:2]bless the [D:2]poor,
+[C:2]Shall your- [D:2]selves find
+[G:4]blessing.

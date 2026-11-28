@@ -1,0 +1,159 @@
+title: The Twelve Days of Christmas
+key: G
+bpm: 120
+time: 4/4
+category: secular
+license: pd
+rank: 31
+credit: Words: traditional English (printed in "Mirth without Mischief", c. 1780). Melody: traditional, as set by Frederic Austin (1909).
+aka: 12 Days of Christmas
+---
+{Verse 1}
+[N.C.:1]On the
+[G:4]first day of Christmas my
+[D7:2]true love [G:2]sent to me A
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 2}
+[N.C.:1]On the
+[G:4]second day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 3}
+[N.C.:1]On the
+[G:4]third day of Christmas my
+[D7:2]true love [G:2]sent to me
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 4}
+[N.C.:1]On the
+[G:4]fourth day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 5}
+[N.C.:1]On the
+[G:4]fifth day of Christmas my
+[D7:2]true love [G:2]sent to me
+[D:2]Five [A7:2]gold [D:4]rings,
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 6}
+[N.C.:1]On the
+[G:4]sixth day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:2]Six geese a- [D:2]laying,
+[D:2]Five [A7:2]gold [D:4]rings,
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 7}
+[N.C.:1]On the
+[G:4]seventh day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:2]Seven swans a- [D:2]swimming,
+[G:2]Six geese a- [D:2]laying,
+[D:2]Five [A7:2]gold [D:4]rings,
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 8}
+[N.C.:1]On the
+[G:4]eighth day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:2]Eight maids a- [D:2]milking,
+[G:2]Seven swans a- [D:2]swimming,
+[G:2]Six geese a- [D:2]laying,
+[D:2]Five [A7:2]gold [D:4]rings,
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 9}
+[N.C.:1]On the
+[G:4]ninth day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:2]Nine ladies [D:2]dancing,
+[G:2]Eight maids a- [D:2]milking,
+[G:2]Seven swans a- [D:2]swimming,
+[G:2]Six geese a- [D:2]laying,
+[D:2]Five [A7:2]gold [D:4]rings,
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 10}
+[N.C.:1]On the
+[G:4]tenth day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:2]Ten lords a- [D:2]leaping,
+[G:2]Nine ladies [D:2]dancing,
+[G:2]Eight maids a- [D:2]milking,
+[G:2]Seven swans a- [D:2]swimming,
+[G:2]Six geese a- [D:2]laying,
+[D:2]Five [A7:2]gold [D:4]rings,
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 11}
+[N.C.:1]On the
+[G:4]eleventh day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:2]Eleven pipers [D:2]piping,
+[G:2]Ten lords a- [D:2]leaping,
+[G:2]Nine ladies [D:2]dancing,
+[G:2]Eight maids a- [D:2]milking,
+[G:2]Seven swans a- [D:2]swimming,
+[G:2]Six geese a- [D:2]laying,
+[D:2]Five [A7:2]gold [D:4]rings,
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.
+
+{Verse 12}
+[N.C.:1]On the
+[G:4]twelfth day of Christmas my
+[D7:2]true love [G:2]sent to me
+[G:2]Twelve drummers [D:2]drumming,
+[G:2]Eleven pipers [D:2]piping,
+[G:2]Ten lords a- [D:2]leaping,
+[G:2]Nine ladies [D:2]dancing,
+[G:2]Eight maids a- [D:2]milking,
+[G:2]Seven swans a- [D:2]swimming,
+[G:2]Six geese a- [D:2]laying,
+[D:2]Five [A7:2]gold [D:4]rings,
+[G:4]Four calling birds,
+[D7:4]Three French hens,
+[G:4]Two turtle doves, and a
+[C:2]partridge [G:2]in a
+[D7:2]pear [G:1]tree.

@@ -1,0 +1,103 @@
+title: What Child Is This?
+key: Em
+bpm: 108
+time: 3/4
+category: sacred
+license: pd
+rank: 25
+credit: Words: William Chatterton Dix (1865). Music: "Greensleeves", traditional English (16th century).
+aka: Greensleeves
+---
+# Dix's original text: each verse has its own second half (refrain).
+{Verse 1}
+[N.C.:1]What
+[Em:3]Child is
+[G:3]this, who,
+[D:3]laid to
+[Bm:3]rest, On
+[Em:3]Mary's
+[B7:6]lap is sleep-
+[Em:3]ing? Whom
+[Em:3]angels
+[G:3]greet with
+[D:3]anthems
+[Bm:3]sweet, While
+[Em:3]shepherds
+[B7:3]watch are
+[Em:5]keeping?
+
+{Refrain}
+[G:6]This, this is
+[D:3]Christ the
+[Bm:3]King, Whom
+[Em:3]shepherds
+[B7:6]guard and angels
+[Em:3]sing:
+[G:6]Haste, haste to
+[D:3]bring Him
+[Bm:3]laud, The
+[Em:3]Babe, the
+[B7:3]Son of
+[Em:6]Mary!
+
+{Verse 2}
+[N.C.:1]Why
+[Em:3]lies He
+[G:3]in such
+[D:3]mean es-
+[Bm:3]tate, Where
+[Em:3]ox and
+[B7:6]ass are feed-
+[Em:3]ing? Good
+[Em:3]Christian,
+[G:3]fear: for
+[D:3]sinners
+[Bm:3]here The
+[Em:3]silent
+[B7:3]Word is
+[Em:5]pleading.
+
+{Refrain}
+[G:6]Nails, spear shall
+[D:3]pierce Him
+[Bm:3]through, The
+[Em:3]Cross be
+[B7:6]borne for me, for
+[Em:3]you:
+[G:6]Hail, hail the
+[D:3]Word made
+[Bm:3]flesh, The
+[Em:3]Babe, the
+[B7:3]Son of
+[Em:6]Mary!
+
+{Verse 3}
+[N.C.:1]So
+[Em:3]bring Him
+[G:3]incense,
+[D:3]gold, and
+[Bm:3]myrrh, Come,
+[Em:3]peasant,
+[B7:6]king, to own
+[Em:3]Him; The
+[Em:3]King of
+[G:3]kings sal-
+[D:3]vation
+[Bm:3]brings, Let
+[Em:3]loving
+[B7:3]hearts en-
+[Em:5]throne Him.
+
+{Refrain}
+[G:6]Raise, raise the
+[D:3]song on
+[Bm:3]high, The
+[Em:3]Virgin
+[B7:6]sings her lulla-
+[Em:3]by:
+[G:6]Joy, joy, for
+[D:3]Christ is
+[Bm:3]born, The
+[Em:3]Babe, the
+[B7:3]Son of
+[Em:6]Mary!

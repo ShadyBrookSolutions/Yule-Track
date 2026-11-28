@@ -1,0 +1,65 @@
+title: Away in a Manger
+key: G
+bpm: 96
+time: 3/4
+category: sacred
+license: pd
+rank: 18
+credit: Words: anonymous (1880s); verse 3 first printed 1892. Music: "Cradle Song", William J. Kirkpatrick (1895).
+---
+{Verse 1}
+[N.C.:1]A-
+[G:3]way in a
+[C:3]manger, no
+[G:3]crib for a
+[D:3]bed, The
+[G:3]little Lord
+[C:3]Jesus laid
+[D7:3]down His sweet
+[G:3]head. The
+[G:3]stars in the
+[C:3]bright sky looked
+[G:3]down where He
+[D:3]lay, The
+[G:3]little Lord
+[C:3]Jesus, a-
+[D7:3]sleep on the
+[G:2]hay.
+
+{Verse 2}
+[N.C.:1]The
+[G:3]cattle are
+[C:3]lowing, the
+[G:3]Baby a-
+[D:3]wakes, But
+[G:3]little Lord
+[C:3]Jesus no
+[D7:3]crying He
+[G:3]makes. I
+[G:3]love Thee, Lord
+[C:3]Jesus! Look
+[G:3]down from the
+[D:3]sky, And
+[G:3]stay by my
+[C:3]cradle till
+[D7:3]morning is
+[G:2]nigh.
+
+{Verse 3}
+[N.C.:1]Be
+[G:3]near me, Lord
+[C:3]Jesus; I
+[G:3]ask Thee to
+[D:3]stay Close
+[G:3]by me for-
+[C:3]ever, and
+[D7:3]love me, I
+[G:3]pray. Bless
+[G:3]all the dear
+[C:3]children in
+[G:3]Thy tender
+[D:3]care, And
+[G:3]fit us for
+[C:3]heaven, to
+[D7:3]live with Thee
+[G:2]there.

@@ -1,0 +1,79 @@
+title: O Come, All Ye Faithful
+key: G
+bpm: 96
+time: 4/4
+category: sacred
+license: pd
+rank: 12
+credit: Latin words and music: attributed to John Francis Wade (c. 1743). English: Frederick Oakeley (1841).
+aka: Adeste Fideles
+---
+{Verse 1}
+[N.C.:1]O
+[G:4]come, all ye
+[D:4]faithful,
+[G:4]joyful and tri-
+[D:4]umphant, O
+[G:2]come ye, [Em:2]O
+[D:4]come ye to Beth-
+[A7:2]le-[D:2]hem;
+[G:4]Come and be-
+[G:2]hold Him, [D:2]born the
+[Am:2]King of [D:2]an-
+[G:3]gels:
+
+{Refrain}
+[G:1]O
+[G:4]come, let us a-
+[G:4]dore Him, O
+[G:2]come, let [C:2]us a-
+[G:2]dore [D:2]Him, O
+[G:2]come, let [D:2]us a-
+[C:2]dore [G:2]Him,
+[D:2]Christ [D7:2]the
+[G:3]Lord.
+
+{Verse 2}
+[N.C.:1]God
+[G:4]of God,
+[D:4]Light of
+[G:4]Light;
+[D:4]Lo! He ab-
+[G:2]hors [Em:2]not
+[D:4]the Vir-
+[A7:2]gin's [D:2]womb;
+[G:4]Very God,
+[G:2]begot- [D:2]ten, not
+[Am:2]cre- [D:2]a-
+[G:3]ted:
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:1]Sing,
+[G:4]choirs of
+[D:4]angels,
+[G:4]sing in ex-
+[D:4]ultation,
+[G:2]Sing, all [Em:2]ye
+[D:4]citizens of
+[A7:2]heav'n a- [D:2]bove;
+[G:4]Glory to
+[G:2]God, all [D:2]glory
+[Am:2]in the [D:2]high-
+[G:3]est:
+{repeat Refrain}
+
+{Verse 4}
+[N.C.:1]Yea,
+[G:4]Lord, we
+[D:4]greet Thee,
+[G:4]born this hap-
+[D:4]py morning;
+[G:2]Jesu, [Em:2]to
+[D:4]Thee be glory
+[A7:2]giv- [D:2]en;
+[G:4]Word of the
+[G:2]Father, [D:2]now in
+[Am:2]flesh ap- [D:2]pear-
+[G:3]ing:
+{repeat Refrain}

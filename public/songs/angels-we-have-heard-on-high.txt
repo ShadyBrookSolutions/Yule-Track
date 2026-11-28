@@ -1,0 +1,62 @@
+title: Angels We Have Heard on High
+key: G
+bpm: 108
+time: 4/4
+category: sacred
+license: pd
+rank: 24
+credit: Words: traditional French ("Les Anges dans nos campagnes"), English by James Chadwick (1862). Music: traditional French.
+aka: Gloria in Excelsis Deo, Les Anges dans nos campagnes
+---
+{Verse 1}
+[G:4]Angels we have
+[D:2]heard on [G:2]high,
+[G:4]Sweetly singing
+[D:2]o'er the [G:2]plains,
+[G:4]And the mountains
+[D:2]in re-[G:2]ply
+[G:4]Echoing their
+[D:2]joyous [G:2]strains.
+
+{Refrain}
+[G:2]Glo- [Em:2]o-
+[Am:2]o- [D:2]o-
+[G:2]ri-a [C:2]in ex-
+[G:2]cel-sis [D:2]De-o!
+[G:2]Glo- [Em:2]o-
+[Am:2]o- [D:2]o-
+[G:2]ri-a [C:2]in ex-
+[D7:2]cel-sis [G:2]De-o!
+
+{Verse 2}
+[G:4]Shepherds, why this
+[D:2]jubi-[G:2]lee?
+[G:4]Why your joyous
+[D:2]strains pro-[G:2]long?
+[G:4]What the gladsome
+[D:2]tidings [G:2]be
+[G:4]Which inspire your
+[D:2]heavenly [G:2]song?
+{repeat Refrain}
+
+{Verse 3}
+[G:4]Come to Bethlehem
+[D:2]and [G:2]see
+[G:4]Him whose birth the
+[D:2]angels [G:2]sing;
+[G:4]Come, adore on
+[D:2]bended [G:2]knee
+[G:4]Christ the Lord, the
+[D:2]newborn [G:2]King.
+{repeat Refrain}
+
+{Verse 4}
+[G:4]See Him in a
+[D:2]manger [G:2]laid,
+[G:4]Whom the choirs of
+[D:2]angels [G:2]praise;
+[G:4]Mary, Joseph,
+[D:2]lend your [G:2]aid,
+[G:4]While our hearts in
+[D:2]love we [G:2]raise.
+{repeat Refrain}

@@ -1,0 +1,71 @@
+title: Hark! The Herald Angels Sing
+key: F
+bpm: 100
+time: 4/4
+category: sacred
+license: pd
+rank: 11
+credit: Words: Charles Wesley (1739), altered by George Whitefield (1753) and others. Music: Felix Mendelssohn (1840), adapted by William H. Cummings (1855).
+aka: Hark the Herald
+---
+{Verse 1}
+[F:4]Hark! the herald
+[F:2]angels [C:2]sing,
+[F:4]"Glory to the
+[C7:2]newborn [F:2]King;
+[F:4]Peace on earth, and
+[F:2]mercy [C:2]mild,
+[C:2]God and [G7:2]sinners
+[C:4]reconciled!"
+[C7:4]Joyful, all ye
+[F:4]nations, rise,
+[C7:4]Join the triumph
+[F:4]of the skies;
+[Bb:4]With th'angelic
+[F:2]host pro-[C:2]claim,
+[F:4]"Christ is born in
+[C7:2]Bethle-[F:2]hem!"
+
+{Refrain}
+[Bb:4]Hark! the herald
+[F:2]angels [C:2]sing,
+[F:4]"Glory to the
+[C7:2]newborn [F:2]King!"
+
+{Verse 2}
+[F:4]Christ, by highest
+[F:2]heaven a-[C:2]dored;
+[F:4]Christ, the ever-
+[C7:2]lasting [F:2]Lord;
+[F:4]Late in time be-
+[F:2]hold Him [C:2]come,
+[C:2]Offspring [G7:2]of the
+[C:4]Virgin's womb.
+[C7:4]Veiled in flesh the
+[F:4]Godhead see;
+[C7:4]Hail th'incarnate
+[F:4]Deity,
+[Bb:4]Pleased as man with
+[F:2]man to [C:2]dwell,
+[F:4]Jesus, our Em-
+[C7:2]manu-[F:2]el.
+{repeat Refrain}
+
+{Verse 3}
+[F:4]Hail the heaven-born
+[F:2]Prince of [C:2]Peace!
+[F:4]Hail the Sun of
+[C7:2]Righteous-[F:2]ness!
+[F:4]Light and life to
+[F:2]all He [C:2]brings,
+[C:2]Risen [G7:2]with
+[C:4]healing in His wings.
+[C7:4]Mild He lays His
+[F:4]glory by,
+[C7:4]Born that man no
+[F:4]more may die,
+[Bb:4]Born to raise the
+[F:2]sons of [C:2]earth,
+[F:4]Born to give them
+[C7:2]second [F:2]birth.
+{repeat Refrain}

@@ -1,0 +1,62 @@
+title: Jolly Old Saint Nicholas
+key: C
+bpm: 100
+time: 4/4
+category: secular
+license: pd
+rank: 33
+credit: Words: traditional American (19th century), often credited to Emily Huntington Miller (1865). Music: traditional.
+---
+{Verse 1}
+[C:4]Jolly old Saint
+[G7:4]Nicholas,
+[C:4]Lean your ear this
+[C:4]way!
+[F:4]Don't you tell a
+[C:4]single soul
+[D7:4]What I'm going to
+[G:4]say;
+[C:4]Christmas Eve is
+[G7:4]coming soon;
+[C:4]Now, you dear old
+[C:4]man,
+[F:4]Whisper what you'll
+[C:4]bring to me;
+[G7:4]Tell me if you
+[C:4]can.
+
+{Verse 2}
+[C:4]When the clock is
+[G7:4]striking twelve,
+[C:4]When I'm fast a-
+[C:4]sleep,
+[F:4]Down the chimney
+[C:4]broad and black,
+[D7:4]With your pack you'll
+[G:4]creep;
+[C:4]All the stockings
+[G7:4]you will find
+[C:4]Hanging in a
+[C:4]row;
+[F:4]Mine will be the
+[C:4]shortest one,
+[G7:4]You'll be sure to
+[C:4]know.
+
+{Verse 3}
+[C:4]Johnny wants a
+[G7:4]pair of skates;
+[C:4]Susy wants a
+[C:4]sled;
+[F:4]Nellie wants a
+[C:4]picture book,
+[D7:4]Yellow, blue, and
+[G:4]red;
+[C:4]Now I think I'll
+[G7:4]leave to you
+[C:4]What to give the
+[C:4]rest;
+[F:4]Choose for me, dear
+[C:4]Santa Claus,
+[G7:4]You will know the
+[C:4]best.

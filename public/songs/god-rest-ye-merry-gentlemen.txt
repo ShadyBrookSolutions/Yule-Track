@@ -1,0 +1,113 @@
+title: God Rest Ye Merry, Gentlemen
+key: Em
+bpm: 120
+time: 4/4
+category: sacred
+license: pd
+rank: 26
+credit: Words and music: traditional English (18th century).
+aka: God Rest You Merry Gentlemen
+---
+{Verse 1}
+[N.C.:1]God
+[Em:4]rest ye merry,
+[Em:3]gentlemen, [D:1]let
+[Em:2]nothing [Am:2]you dis-
+[B7:3]may, [Em:1]Re-
+[Em:4]member Christ our
+[Em:3]Saviour [D:1]was
+[Em:2]born on [Am:2]Christmas
+[B7:3]Day, [Em:1]To
+[Am:4]save us all from
+[G:4]Satan's power when
+[Em:4]we were gone a-
+[B7:3]stray.
+
+{Refrain}
+[B7:1]O
+[Em:2]tidings of [D:2]com-
+[Em:2]fort and [B7:2]joy,
+[Em:2]comfort [D:2]and
+[G:4]joy; O
+[Em:2]tidings of [Am:2]com-
+[B7:2]fort and [Em:1]joy!
+
+{Verse 2}
+[N.C.:1]From
+[Em:4]God our heaven-
+[Em:3]ly Fa- [D:1]ther
+[Em:2]A blessed [Am:2]angel
+[B7:3]came; [Em:1]And
+[Em:4]unto certain
+[Em:3]shepherds [D:1]Brought
+[Em:2]tidings [Am:2]of the
+[B7:3]same; [Em:1]How
+[Am:4]that in Bethle-
+[G:4]hem was born The
+[Em:4]Son of God by
+[B7:3]name.
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:1]"Fear
+[Em:4]not then," said the
+[Em:3]angel, [D:1]"Let
+[Em:2]nothing [Am:2]you af-
+[B7:3]fright; [Em:1]This
+[Em:4]day is born a
+[Em:3]Saviour [D:1]Of
+[Em:2]a pure [Am:2]Virgin
+[B7:3]bright, [Em:1]To
+[Am:4]free all those who
+[G:4]trust in Him From
+[Em:4]Satan's power and
+[B7:3]might."
+{repeat Refrain}
+
+{Verse 4}
+[N.C.:1]The
+[Em:4]shepherds at those
+[Em:3]tidings [D:1]Re-
+[Em:2]joiced [Am:2]much in
+[B7:3]mind, [Em:1]And
+[Em:4]left their flocks a-
+[Em:3]feeding [D:1]In
+[Em:2]tempest, [Am:2]storm, and
+[B7:3]wind, [Em:1]And
+[Am:4]went to Bethle-
+[G:4]hem straightway, The
+[Em:4]Son of God to
+[B7:3]find.
+{repeat Refrain}
+
+{Verse 5}
+[N.C.:1]And
+[Em:4]when they came to
+[Em:3]Bethle- [D:1]hem
+[Em:2]Where our [Am:2]dear Saviour
+[B7:3]lay, [Em:1]They
+[Em:4]found Him in a
+[Em:3]manger [D:1]Where
+[Em:2]oxen [Am:2]feed on
+[B7:3]hay; [Em:1]His
+[Am:4]mother Mary
+[G:4]kneeling down Un-
+[Em:4]to the Lord did
+[B7:3]pray.
+{repeat Refrain}
+
+{Verse 6}
+[N.C.:1]Now
+[Em:4]to the Lord sing
+[Em:3]praises, [D:1]All
+[Em:2]you with- [Am:2]in this
+[B7:3]place, [Em:1]And
+[Em:4]with true love and
+[Em:3]brother- [D:1]hood
+[Em:2]Each other [Am:2]now em-
+[B7:3]brace; [Em:1]This
+[Am:4]holy tide of
+[G:4]Christmas All
+[Em:4]other doth de-
+[B7:3]face.
+{repeat Refrain}

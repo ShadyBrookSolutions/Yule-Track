@@ -1,0 +1,104 @@
+title: It Came Upon the Midnight Clear
+key: C
+bpm: 144
+time: 6/8
+category: sacred
+license: pd
+rank: 23
+credit: Words: Edmund Hamilton Sears (1849). Music: "Carol", Richard Storrs Willis (1850).
+---
+# 6/8: beats are eighth notes, 6 to a bar.
+{Verse 1}
+[N.C.:1]It
+[C:6]came upon the
+[F:3]midnight [C:3]clear, That
+[Am:3]glorious [D7:3]song of
+[G:6]old, From
+[C:6]angels bending
+[F:3]near the [C:3]earth, To
+[Dm:3]touch their [G7:3]harps of
+[C:6]gold: "Peace
+[E7:6]on the earth, good
+[Am:6]will to men, From
+[D7:6]heaven's all-gracious
+[G7:6]King." The
+[C:6]world in solemn
+[F:3]stillness [C:3]lay, To
+[Dm:3]hear the [G7:3]angels
+[C:5]sing.
+
+{Verse 2}
+[N.C.:1]Still
+[C:6]through the cloven
+[F:3]skies they [C:3]come, With
+[Am:3]peaceful [D7:3]wings un-
+[G:6]furled, And
+[C:6]still their heavenly
+[F:3]music [C:3]floats O'er
+[Dm:3]all the [G7:3]weary
+[C:6]world; A-
+[E7:6]bove its sad and
+[Am:6]lowly plains They
+[D7:6]bend on hovering
+[G7:6]wing, And
+[C:6]ever o'er its
+[F:3]Babel [C:3]sounds The
+[Dm:3]blessed [G7:3]angels
+[C:5]sing.
+
+{Verse 3}
+[N.C.:1]Yet
+[C:6]with the woes of
+[F:3]sin and [C:3]strife The
+[Am:3]world has [D7:3]suffered
+[G:6]long; Be-
+[C:6]neath the angel-
+[F:3]strain have [C:3]rolled Two
+[Dm:3]thousand [G7:3]years of
+[C:6]wrong; And
+[E7:6]man, at war with
+[Am:6]man, hears not The
+[D7:6]love-song which they
+[G7:6]bring: O
+[C:6]hush the noise, ye
+[F:3]men of [C:3]strife, And
+[Dm:3]hear the [G7:3]angels
+[C:5]sing!
+
+{Verse 4}
+[N.C.:1]And
+[C:6]ye, beneath life's
+[F:3]crushing [C:3]load, Whose
+[Am:3]forms are [D7:3]bending
+[G:6]low, Who
+[C:6]toil along the
+[F:3]climbing [C:3]way With
+[Dm:3]painful [G7:3]steps and
+[C:6]slow, Look
+[E7:6]now! for glad and
+[Am:6]golden hours Come
+[D7:6]swiftly on the
+[G7:6]wing: O
+[C:6]rest beside the
+[F:3]weary [C:3]road, And
+[Dm:3]hear the [G7:3]angels
+[C:5]sing!
+
+{Verse 5}
+[N.C.:1]For
+[C:6]lo! the days are
+[F:3]hastening [C:3]on, By
+[Am:3]prophet [D7:3]bards fore-
+[G:6]told, When
+[C:6]with the ever-
+[F:3]circling [C:3]years Comes
+[Dm:3]round the [G7:3]age of
+[C:6]gold; When
+[E7:6]peace shall over
+[Am:6]all the earth Its
+[D7:6]ancient splendors
+[G7:6]fling, And the
+[C:6]whole world give
+[F:3]back the [C:3]song Which
+[Dm:3]now the [G7:3]angels
+[C:5]sing.

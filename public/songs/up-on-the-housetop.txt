@@ -1,0 +1,50 @@
+title: Up on the Housetop
+key: C
+bpm: 120
+time: 4/4
+category: secular
+license: pd
+rank: 32
+credit: Words and music: Benjamin R. Hanby (1864).
+---
+{Verse 1}
+[C:4]Up on the housetop
+[F:2]reindeer [C:2]pause,
+[C:4]Out jumps good old
+[G7:4]Santa Claus;
+[C:4]Down through the chimney with
+[F:2]lots of [C:2]toys,
+[F:2]All for the [C:2]little ones'
+[G7:2]Christmas [C:2]joys.
+
+{Chorus}
+[F:4]Ho, ho, ho!
+[C:4]Who wouldn't go?
+[G7:4]Ho, ho, ho!
+[C:4]Who wouldn't go?
+[C:4]Up on the housetop,
+[F:2]click, click, [C:2]click,
+[F:2]Down through the [C:2]chimney with
+[G7:2]good Saint [C:2]Nick.
+
+{Verse 2}
+[C:4]First comes the stocking of
+[F:2]little [C:2]Nell;
+[C:4]Oh, dear Santa,
+[G7:4]fill it well;
+[C:4]Give her a dolly that
+[F:2]laughs and [C:2]cries,
+[F:2]One that will [C:2]open and
+[G7:2]shut her [C:2]eyes.
+{repeat Chorus}
+
+{Verse 3}
+[C:4]Next comes the stocking of
+[F:2]little [C:2]Will;
+[C:4]Oh, just see what a
+[G7:4]glorious fill!
+[C:4]Here is a hammer and
+[F:2]lots of [C:2]tacks,
+[F:2]Also a [C:2]ball and a
+[G7:2]whip that [C:2]cracks.
+{repeat Chorus}

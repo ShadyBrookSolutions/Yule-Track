@@ -72,7 +72,7 @@ const bpm = () => Math.round(P.song.meta.bpm * P.tempo / 100);
 
 function beatDots(n) {
   if (n > 8 || n !== Math.floor(n)) return `${n} beats`;
-  return '•'.repeat(n).split('').join(' ');
+  return '•'.repeat(n);
 }
 
 function rowHTML(r, i) {

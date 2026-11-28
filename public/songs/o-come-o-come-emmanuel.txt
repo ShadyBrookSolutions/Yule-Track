@@ -1,0 +1,75 @@
+title: O Come, O Come, Emmanuel
+key: Em
+bpm: 76
+time: 4/4
+category: sacred
+license: pd
+rank: 43
+credit: Words: Latin antiphons ("Veni, veni, Emmanuel"), English by John Mason Neale (1851, revised 1861). Music: "Veni Emmanuel", 15th-century French processional, adapted by Thomas Helmore (1856).
+aka: Veni Emmanuel
+---
+{Verse 1}
+[N.C.:1]O
+[Em:4]come, O come, Em-
+[D:2]manu- [Em:2]el, And
+[Am:2]ransom [C:2]captive
+[D:2]Isra- [Em:2]el, That
+[D:2]mourns in [G:2]lonely
+[Am:2]exile [Em:2]here, Un-
+[G:2]til the [Am:2]Son of
+[Em:1]God [D:1]ap- [Em:1]pear.
+
+{Refrain}
+[N.C.:1]Re-
+[D:2]joice! Re- [Em:2]joice! Em-
+[D:2]manu- [G:2]el Shall
+[C:2]come to [G:2]thee, O
+[Am:2]Isra- [Em:1]el.
+
+{Verse 2}
+[N.C.:1]O
+[Em:4]come, Thou Rod of
+[D:2]Jesse, [Em:2]free Thine
+[Am:2]own from [C:2]Satan's
+[D:2]tyran- [Em:2]ny; From
+[D:2]depths of [G:2]hell Thy
+[Am:2]people [Em:2]save, And
+[G:2]give them [Am:2]victory
+[Em:1]o'er [D:1]the [Em:1]grave.
+{repeat Refrain}
+
+{Verse 3}
+[N.C.:1]O
+[Em:4]come, Thou Dayspring,
+[D:2]come and [Em:2]cheer Our
+[Am:2]spirits [C:2]by Thine
+[D:2]advent [Em:2]here; Dis-
+[D:2]perse the [G:2]gloomy
+[Am:2]clouds of [Em:2]night, And
+[G:2]death's dark [Am:2]shadows
+[Em:1]put [D:1]to [Em:1]flight.
+{repeat Refrain}
+
+{Verse 4}
+[N.C.:1]O
+[Em:4]come, Thou Key of
+[D:2]David, [Em:2]come, And
+[Am:2]open [C:2]wide our
+[D:2]heavenly [Em:2]home; Make
+[D:2]safe the [G:2]way that
+[Am:2]leads on [Em:2]high, And
+[G:2]close the [Am:2]path to
+[Em:1]mis- [D:1]er- [Em:1]y.
+{repeat Refrain}
+
+{Verse 5}
+[N.C.:1]O
+[Em:4]come, O come, Thou
+[D:2]Lord of [Em:2]Might, Who
+[Am:2]to Thy [C:2]tribes, on
+[D:2]Sinai's [Em:2]height, In
+[D:2]ancient [G:2]times didst
+[Am:2]give the [Em:2]Law, In
+[G:2]cloud, and [Am:2]majes-
+[Em:1]ty, [D:1]and [Em:1]awe.
+{repeat Refrain}
