@@ -1,0 +1,39 @@
+title: The Christmas Song
+key: C
+bpm: 70
+time: 4/4
+category: secular
+license: placeholder
+rank: 10
+credit: Words and music: Mel Tormé and Bob Wells (1945). Lyrics pending licence.
+aka: Chestnuts Roasting on an Open Fire
+---
+{Intro}
+[Dm7:4] [G7:4]
+
+{Verse 1}
+[C:2]_ [Am7:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am7:2]_ [Dm7:2]_ [G7:2]_
+[Gm7:2]_ [C7:2]_ [F:2]_ [Fm:2]_
+[C:2]_ [Am7:2]_ [Dm7:2]_ [G7:2]_
+
+{Verse 2}
+[C:2]_ [Am7:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am7:2]_ [Dm7:2]_ [G7:2]_
+[Gm7:2]_ [C7:2]_ [F:2]_ [Fm:2]_
+[C:2]_ [Dm7:2]_ [C:4]_
+
+{Bridge}
+[Gm7:2]_ [C7:2]_ [F:4]_
+[Dm7:2]_ [G7:2]_ [C:2]_ [Am7:2]_
+[Gm7:2]_ [C7:2]_ [F:4]_
+[D7:4]_ [Dm7:2]_ [G7:2]_
+
+{Verse 3}
+[C:2]_ [Am7:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am7:2]_ [Dm7:2]_ [G7:2]_
+[Gm7:2]_ [C7:2]_ [F:2]_ [Fm:2]_
+[C:2]_ [Dm7:2]_ [G7:2]_ [C:2]_
+
+{Outro}
+[Dm7:2]_ [G7:2]_ [C:4]_

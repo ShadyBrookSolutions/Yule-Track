@@ -1,0 +1,52 @@
+title: Mary, Did You Know?
+key: Am
+bpm: 76
+time: 4/4
+category: sacred
+license: placeholder
+rank: 51
+credit: Words: Mark Lowry (1984). Music: Buddy Greene (1991). Lyrics pending licence.
+aka: Mary Did You Know
+---
+{Intro}
+[Am:4] [G:4] [F:4] [E7:4]
+
+{Verse 1}
+[Am:4]_ [G:4]_
+[F:4]_ [E7:4]_
+[Am:4]_ [G:4]_
+[F:4]_ [E7:4]_
+[Dm:4]_ [G:4]_
+[C:4]_ [Am:4]_
+[Dm:4]_ [F:4]_
+[E7:4]_ [Am:4]_
+
+{Verse 2}
+[Am:4]_ [G:4]_
+[F:4]_ [E7:4]_
+[Am:4]_ [G:4]_
+[F:4]_ [E7:4]_
+[Dm:4]_ [G:4]_
+[C:4]_ [Am:4]_
+[Dm:4]_ [F:4]_
+[E7:4]_ [Am:4]_
+
+{Bridge}
+[F:4]_ [G:4]_
+[Em:4]_ [Am:4]_
+[F:4]_ [G:4]_
+[E7:8]_
+
+{Verse 3}
+[Am:4]_ [G:4]_
+[F:4]_ [E7:4]_
+[Am:4]_ [G:4]_
+[F:4]_ [E7:4]_
+[Dm:4]_ [G:4]_
+[C:4]_ [Am:4]_
+[Dm:4]_ [F:4]_
+[E7:4]_ [Am:4]_
+
+{Outro}
+[Dm:4]_ [E7:4]_
+[Am:8]_

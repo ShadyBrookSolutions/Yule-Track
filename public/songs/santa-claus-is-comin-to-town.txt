@@ -1,0 +1,48 @@
+title: Santa Claus Is Comin' to Town
+key: C
+bpm: 132
+time: 4/4
+category: secular
+license: placeholder
+rank: 16
+credit: Words: Haven Gillespie. Music: J. Fred Coots (1934). Lyrics pending licence.
+aka: Santa Claus Is Coming to Town
+---
+{Intro}
+[C:4] [G7:3]
+
+{Verse 1}
+[N.C.:1]_
+[C:4]_ [F:4]_
+[C:4]_ [F:4]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:7]_
+
+{Verse 2}
+[N.C.:1]_
+[C:4]_ [F:4]_
+[C:4]_ [F:4]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:7]_
+
+{Bridge}
+[N.C.:1]_
+[C7:4]_ [F:4]_
+[C7:4]_ [F:4]_
+[D7:4]_ [G:4]_
+[D7:4]_ [G7:3]_
+
+{Verse 3}
+[N.C.:1]_
+[C:4]_ [F:4]_
+[C:4]_ [F:4]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:7]_
+
+{repeat Bridge}
+{repeat Verse 3}
+
+{Outro}
+[N.C.:1]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:8]_

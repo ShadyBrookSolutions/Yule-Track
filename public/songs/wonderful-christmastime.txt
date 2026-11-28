@@ -1,0 +1,46 @@
+title: Wonderful Christmastime
+key: C
+bpm: 96
+time: 4/4
+category: secular
+license: placeholder
+rank: 62
+credit: Words and music: Paul McCartney (1979). Lyrics pending licence.
+---
+{Intro}
+[C:8] [G7:8]
+
+{Chorus}
+[C:8]_
+[F:4]_ [G7:4]_
+[C:8]_
+[F:4]_ [G7:4]_
+
+{Verse 1}
+[C:8]_
+[G:8]_
+[C:8]_
+[G7:8]_
+
+{repeat Chorus}
+
+{Bridge}
+[F:8]_
+[C:8]_
+[F:8]_
+[G7:8]_
+
+{Verse 2}
+[C:8]_
+[G:8]_
+[C:8]_
+[G7:8]_
+
+{repeat Chorus}
+{repeat Bridge}
+{repeat Chorus}
+
+{Outro}
+[C:8]_
+[F:4]_ [G7:4]_
+[C:8]

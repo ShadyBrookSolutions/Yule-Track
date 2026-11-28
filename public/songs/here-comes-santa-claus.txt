@@ -1,0 +1,52 @@
+title: Here Comes Santa Claus
+key: C
+bpm: 120
+time: 4/4
+category: secular
+license: placeholder
+rank: 45
+credit: Words and music: Gene Autry and Oakley Haldeman (1947). Lyrics pending licence.
+aka: Right Down Santa Claus Lane
+---
+{Intro}
+[C:4] [G7:4]
+
+{Verse 1}
+[C:8]_
+[G7:4]_ [C:4]_
+[C7:4]_ [F:4]_
+[G7:4]_ [C:4]_
+[F:4]_ [C:4]_
+[D7:4]_ [G7:4]_
+[C:4]_ [F:4]_
+[G7:4]_ [C:4]_
+
+{Verse 2}
+[C:8]_
+[G7:4]_ [C:4]_
+[C7:4]_ [F:4]_
+[G7:4]_ [C:4]_
+[F:4]_ [C:4]_
+[D7:4]_ [G7:4]_
+[C:4]_ [F:4]_
+[G7:4]_ [C:4]_
+
+{Verse 3}
+[C:8]_
+[G7:4]_ [C:4]_
+[C7:4]_ [F:4]_
+[G7:4]_ [C:4]_
+[F:4]_ [C:4]_
+[D7:4]_ [G7:4]_
+[C:4]_ [F:4]_
+[G7:4]_ [C:4]_
+
+{Verse 4}
+[C:8]_
+[G7:4]_ [C:4]_
+[C7:4]_ [F:4]_
+[G7:4]_ [C:4]_
+[F:4]_ [C:4]_
+[D7:4]_ [G7:4]_
+[C:4]_ [F:4]_
+[G7:4]_ [C:4]_

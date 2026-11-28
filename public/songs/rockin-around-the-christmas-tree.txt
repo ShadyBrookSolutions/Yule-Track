@@ -1,0 +1,47 @@
+title: Rockin' Around the Christmas Tree
+key: C
+bpm: 136
+time: 4/4
+category: secular
+license: placeholder
+rank: 21
+credit: Words and music: Johnny Marks (1958). Lyrics pending licence.
+aka: Rocking Around the Christmas Tree
+---
+{Intro}
+[C:4] [Am:4] [Dm7:4] [G7:4]
+
+{Verse 1}
+[C:4]_ [Am:4]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[G7:4]_ [C:4]_
+
+{Verse 2}
+[C:4]_ [Am:4]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[G7:4]_ [C:2]_ [C7:2]
+
+{Bridge}
+[F:8]_
+[Em:8]_
+[Am:4]_ [D7:4]_
+[Dm7:4]_ [G7:4]_
+
+{Verse 3}
+[C:4]_ [Am:4]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[G7:4]_ [C:4]_
+
+{Instrumental}
+[C:4] [Am:4] [Dm7:4] [G7:4]
+[Dm7:4] [G7:4] [G7:4] [C:2] [C7:2]
+
+{repeat Bridge}
+{repeat Verse 3}
+
+{Outro}
+[Dm7:4]_ [G7:4]_
+[C:8]_

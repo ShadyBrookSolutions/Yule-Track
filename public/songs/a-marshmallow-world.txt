@@ -1,0 +1,52 @@
+title: A Marshmallow World
+key: C
+bpm: 132
+time: 4/4
+category: secular
+license: placeholder
+rank: 99
+credit: Words: Carl Sigman. Music: Peter DeRose (1949). Lyrics pending licence.
+aka: Marshmallow World
+---
+{Intro}
+[Dm7:4] [G7:4]
+
+{Verse 1}
+[C:8]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_
+[C7:4]_ [F:4]_
+[D7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_
+
+{Verse 2}
+[C:8]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_
+[C7:4]_ [F:4]_
+[D7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_
+
+{Bridge}
+[E7:8]_
+[Am:8]_
+[D7:8]_
+[G7:8]_
+[E7:8]_
+[Am:8]_
+[D7:8]_
+[G7:8]_
+
+{Verse 3}
+[C:8]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_
+[C7:4]_ [F:4]_
+[D7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_

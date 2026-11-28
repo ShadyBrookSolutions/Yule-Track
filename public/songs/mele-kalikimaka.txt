@@ -1,0 +1,47 @@
+title: Mele Kalikimaka
+key: C
+bpm: 112
+time: 4/4
+category: secular
+license: placeholder
+rank: 65
+credit: Words and music: R. Alex Anderson (1949). Lyrics pending licence.
+aka: Hawaiian Christmas Song
+---
+{Intro}
+[C:4] [G7:4]
+
+{Verse 1}
+[C:8]_
+[C:4]_ [G7:4]_
+[G7:8]_
+[G7:4]_ [C:4]_
+
+{Verse 2}
+[C:8]_
+[C:4]_ [G7:4]_
+[G7:8]_
+[G7:4]_ [C:2]_ [C7:2]
+
+{Bridge}
+[F:8]_
+[C:8]_
+[D7:8]_
+[G7:8]_
+
+{Verse 3}
+[C:8]_
+[C:4]_ [G7:4]_
+[G7:8]_
+[C:8]_
+
+{Instrumental}
+[C:8] [C:4] [G7:4]
+[G7:8] [G7:4] [C:2] [C7:2]
+
+{repeat Bridge}
+{repeat Verse 3}
+
+{Outro}
+[G7:8]_
+[C:8]_

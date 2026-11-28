@@ -1,0 +1,55 @@
+title: Do You Hear What I Hear?
+key: C
+bpm: 92
+time: 4/4
+category: sacred
+license: placeholder
+rank: 36
+credit: Words: Noël Regney. Music: Gloria Shayne (1962). Lyrics pending licence.
+---
+{Intro}
+[C:4] [Bb:4]
+
+{Verse 1}
+[C:8]_
+[Bb:4]_ [C:4]_
+[C:8]_
+[Bb:4]_ [C:4]_
+[F:4]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm:4]_ [G7:4]_
+[Dm:4]_ [G7:4]_
+[C:8]_
+
+{Verse 2}
+[C:8]_
+[Bb:4]_ [C:4]_
+[C:8]_
+[Bb:4]_ [C:4]_
+[F:4]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm:4]_ [G7:4]_
+[Dm:4]_ [G7:4]_
+[C:8]_
+
+{Verse 3}
+[C:8]_
+[Bb:4]_ [C:4]_
+[C:8]_
+[Bb:4]_ [C:4]_
+[F:4]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm:4]_ [G7:4]_
+[Dm:4]_ [G7:4]_
+[C:8]_
+
+{Verse 4}
+[C:8]_
+[Bb:4]_ [C:4]_
+[C:8]_
+[Bb:4]_ [C:4]_
+[F:4]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm:4]_ [G7:4]_
+[Dm:4]_ [G7:4]_
+[C:8]_

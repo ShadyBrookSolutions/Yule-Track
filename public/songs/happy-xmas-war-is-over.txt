@@ -1,0 +1,63 @@
+title: Happy Xmas (War Is Over)
+key: A
+bpm: 150
+time: 6/8
+category: secular
+license: placeholder
+rank: 63
+credit: Words and music: John Lennon and Yoko Ono (1971). Lyrics pending licence.
+aka: War Is Over
+---
+{Intro}
+[A:12] [D:12]
+
+{Verse 1}
+[A:12]_
+[Bm:12]_
+[E:12]_
+[A:12]_
+[D:12]_
+[Em:12]_
+[A:12]_
+[D:12]_
+
+{Chorus}
+[G:12]_
+[A:12]_
+[D:12]_
+[D:12]_
+
+{Verse 2}
+[A:12]_
+[Bm:12]_
+[E:12]_
+[A:12]_
+[D:12]_
+[Em:12]_
+[A:12]_
+[D:12]_
+
+{repeat Chorus}
+
+{Verse 3}
+[A:12]_
+[Bm:12]_
+[E:12]_
+[A:12]_
+[D:12]_
+[Em:12]_
+[A:12]_
+[D:12]_
+
+{repeat Chorus}
+
+{Outro}
+[A:12]_
+[Bm:12]_
+[E:12]_
+[A:12]_
+[D:12]_
+[Em:12]_
+[A:12]_
+[D:12]_
+[D:12]

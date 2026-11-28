@@ -1,0 +1,39 @@
+title: Christmas Time Is Here
+key: F
+bpm: 120
+time: 3/4
+category: secular
+license: placeholder
+rank: 64
+credit: Words: Lee Mendelson. Music: Vince Guaraldi (1965). Lyrics pending licence.
+---
+{Intro}
+[Fmaj7:6] [Gbmaj7:6] [Fmaj7:6] [Gbmaj7:6]
+
+{Verse 1}
+[Fmaj7:6]_ [Gbmaj7:6]_
+[Fmaj7:6]_ [Gbmaj7:6]_
+[Gm7:6]_ [C7:6]_
+[Fmaj7:6]_ [C7:6]_
+
+{Verse 2}
+[Fmaj7:6]_ [Gbmaj7:6]_
+[Fmaj7:6]_ [Gbmaj7:6]_
+[Gm7:6]_ [C7:6]_
+[Fmaj7:6]_ [C7:6]_
+
+{Instrumental}
+[Fmaj7:6] [Gbmaj7:6] [Fmaj7:6] [Gbmaj7:6]
+[Gm7:6] [C7:6] [Fmaj7:6] [C7:6]
+
+{Verse 3}
+[Fmaj7:6]_ [Gbmaj7:6]_
+[Fmaj7:6]_ [Gbmaj7:6]_
+[Gm7:6]_ [C7:6]_
+[Fmaj7:6]_ [C7:6]_
+
+{Verse 4}
+[Fmaj7:6]_ [Gbmaj7:6]_
+[Fmaj7:6]_ [Gbmaj7:6]_
+[Gm7:6]_ [C7:6]_
+[Fmaj7:6]_ [Fmaj7:6]_

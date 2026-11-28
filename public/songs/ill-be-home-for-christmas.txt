@@ -1,0 +1,27 @@
+title: I'll Be Home for Christmas
+key: C
+bpm: 72
+time: 4/4
+category: secular
+license: placeholder
+rank: 47
+credit: Words: Kim Gannon. Music: Walter Kent (1943), with Buck Ram. Lyrics pending licence.
+aka: I Will Be Home for Christmas
+---
+{Intro}
+[Dm7:4] [G7:4]
+
+{Chorus}
+[C:4]_ [Am:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+[C7:4]_ [F:4]_
+[D7:4]_ [G7:4]_
+[C:4]_ [Am:4]_
+[D7:4]_ [G7:4]_
+[C:4]_ [A7:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{repeat Chorus}
+
+{Outro}
+[Dm7:2]_ [G7:2]_ [C:4]_

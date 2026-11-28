@@ -1,0 +1,46 @@
+title: A Holly Jolly Christmas
+key: C
+bpm: 132
+time: 4/4
+category: secular
+license: placeholder
+rank: 30
+credit: Words and music: Johnny Marks (1962). Lyrics pending licence.
+aka: Holly Jolly Christmas
+---
+{Intro}
+[Dm7:4] [G7:3]
+
+{Verse 1}
+[N.C.:1]_
+[C:8]_
+[G7:8]_
+[Dm7:4]_ [G7:4]_
+[G7:4]_ [C:3]_
+
+{Verse 2}
+[N.C.:1]_
+[C:8]_
+[G7:8]_
+[Dm7:4]_ [G7:4]_
+[G7:4]_ [C:2]_ [C7:2]
+
+{Bridge}
+[F:8]_
+[C:8]_
+[D7:8]_
+[G7:7]_
+
+{Verse 3}
+[N.C.:1]_
+[C:8]_
+[G7:8]_
+[Dm7:4]_ [G7:4]_
+[G7:4]_ [C:2]_ [C7:2]
+
+{repeat Bridge}
+{repeat Verse 3}
+
+{Outro}
+[Dm7:4]_ [G7:4]_
+[C:8]_

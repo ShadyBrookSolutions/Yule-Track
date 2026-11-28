@@ -1,0 +1,43 @@
+title: Feliz Navidad
+key: D
+bpm: 148
+time: 4/4
+category: secular
+license: placeholder
+rank: 39
+credit: Words and music: José Feliciano (1970). Lyrics pending licence.
+---
+{Intro}
+[G:4] [A7:4] [D:4] [Bm:4]
+[G:4] [A7:4] [D:4] [D:3]
+
+{Chorus}
+[N.C.:1]_
+[G:4]_ [A7:4]_
+[D:4]_ [Bm:4]_
+[G:4]_ [A7:4]_
+[D:7]_
+
+{repeat Chorus}
+
+{Verse}
+[N.C.:1]_
+[G:4]_ [A7:4]_
+[D:4]_ [Bm:3]_
+[N.C.:1]_
+[G:4]_ [A7:4]_
+[D:4]_ [Bm:3]_
+[N.C.:1]_
+[G:4]_ [A7:4]_
+[D:4]_ [Bm:4]_
+[G:4]_ [A7:4]_
+[D:7]_
+
+{repeat Chorus}
+{repeat Chorus}
+{repeat Verse}
+
+{Outro}
+[N.C.:1]_
+[G:4]_ [A7:4]_
+[D:8]_

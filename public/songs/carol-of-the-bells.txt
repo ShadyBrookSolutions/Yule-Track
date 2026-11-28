@@ -1,0 +1,43 @@
+title: Carol of the Bells
+key: Gm
+bpm: 160
+time: 3/4
+category: secular
+license: placeholder
+rank: 48
+credit: Music: Mykola Leontovych ("Shchedryk", 1914). English words: Peter J. Wilhousky (1936). Lyrics pending licence.
+aka: Shchedryk
+---
+{Intro}
+[Gm:3] [Gm:3] [Gm:3] [Gm:3]
+
+{Verse 1}
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+
+{Verse 2}
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+
+{Verse 3}
+[Gm:3]_ [F:3]_ [Eb:3]_ [D:3]_
+[Gm:3]_ [F:3]_ [Eb:3]_ [D:3]_
+
+{Verse 4}
+[Gm:3]_ [F:3]_ [Eb:3]_ [D:3]_
+[Gm:3]_ [F:3]_ [Eb:3]_ [D:3]_
+
+{Verse 5}
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+
+{Verse 6}
+[Gm:3]_ [F:3]_ [Eb:3]_ [D:3]_
+
+{Verse 7}
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+
+{Outro}
+[Gm:3]_ [Gm:3]_ [Gm:3]_ [Gm:3]_
+[Gm:6]

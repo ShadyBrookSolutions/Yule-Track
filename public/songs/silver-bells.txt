@@ -1,0 +1,44 @@
+title: Silver Bells
+key: C
+bpm: 132
+time: 3/4
+category: secular
+license: placeholder
+rank: 28
+credit: Words and music: Jay Livingston and Ray Evans (1950). Lyrics pending licence.
+---
+{Intro}
+[C:6] [G7:6]
+
+{Verse 1}
+[C:6]_ [C7:6]_
+[F:6]_ [F:6]_
+[G7:6]_ [G7:6]_
+[C:6]_ [C:6]_
+[C:6]_ [C7:6]_
+[F:6]_ [F:6]_
+[G7:6]_ [G7:6]_
+[C:6]_ [G7:6]_
+
+{Chorus}
+[C:6]_ [C:6]_
+[C7:6]_ [C7:6]_
+[F:6]_ [F:6]_
+[G7:6]_ [G7:6]_
+[G7:6]_ [G7:6]_
+[C:6]_ [C:6]_
+[G7:6]_ [G7:6]_
+[C:6]_ [C:6]_
+
+{Verse 2}
+[C:6]_ [C7:6]_
+[F:6]_ [F:6]_
+[G7:6]_ [G7:6]_
+[C:6]_ [C:6]_
+[C:6]_ [C7:6]_
+[F:6]_ [F:6]_
+[G7:6]_ [G7:6]_
+[C:6]_ [G7:6]_
+
+{repeat Chorus}
+{repeat Chorus}

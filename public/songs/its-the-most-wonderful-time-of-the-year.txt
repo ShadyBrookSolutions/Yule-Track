@@ -1,0 +1,64 @@
+title: It's the Most Wonderful Time of the Year
+key: C
+bpm: 200
+time: 3/4
+category: secular
+license: placeholder
+rank: 38
+credit: Words and music: Edward Pola and George Wyle (1963). Lyrics pending licence.
+aka: Most Wonderful Time of the Year
+---
+{Intro}
+[Dm7:6] [G7:4]
+
+{Verse 1}
+[N.C.:2]_
+[C:6]_ [Am:6]_
+[Dm7:6]_ [G7:6]_
+[C:6]_ [C7:6]_
+[F:6]_ [Fm:6]_
+[C:6]_ [A7:6]_
+[D7:6]_ [G7:4]_
+[N.C.:2]_
+[C:6]_ [Am:6]_
+[Dm7:3]_ [G7:3]_ [C:4]_
+
+{Verse 2}
+[N.C.:2]_
+[C:6]_ [Am:6]_
+[Dm7:6]_ [G7:6]_
+[C:6]_ [C7:6]_
+[F:6]_ [Fm:6]_
+[C:6]_ [A7:6]_
+[D7:6]_ [G7:4]_
+[N.C.:2]_
+[C:6]_ [Am:6]_
+[Dm7:3]_ [G7:3]_ [C:4]_
+
+{Bridge}
+[N.C.:2]_
+[Gm7:6]_ [C7:6]_
+[F:6]_ [F:6]_
+[D7:6]_ [D7:6]_
+[Dm7:6]_ [G7:4]_
+[N.C.:2]_
+[Gm7:6]_ [C7:6]_
+[F:6]_ [F:6]_
+[D7:6]_ [D7:6]_
+[Dm7:6]_ [G7:4]_
+
+{Verse 3}
+[N.C.:2]_
+[C:6]_ [Am:6]_
+[Dm7:6]_ [G7:6]_
+[C:6]_ [C7:6]_
+[F:6]_ [Fm:6]_
+[C:6]_ [A7:6]_
+[D7:6]_ [G7:4]_
+[N.C.:2]_
+[C:6]_ [Am:6]_
+[Dm7:3]_ [G7:3]_ [C:6]_
+
+{Outro}
+[Dm7:6]_ [G7:6]_
+[C:6]

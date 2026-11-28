@@ -1,0 +1,52 @@
+title: The Little Drummer Boy
+key: C
+bpm: 92
+time: 4/4
+category: sacred
+license: placeholder
+rank: 35
+credit: Words and music: Katherine K. Davis (1941), later credited with Henry Onorati and Harry Simeone (1958). Lyrics pending licence.
+aka: Carol of the Drum
+---
+{Intro}
+[C:4] [C:4]
+
+{Verse 1}
+[C:8]_
+[C:8]_
+[F:4]_ [C:4]_
+[F:4]_ [C:4]_
+[G7:4]_ [C:4]_
+[C:4]_ [Am:4]_
+[Dm:4]_ [G7:4]_
+[C:8]_
+
+{Verse 2}
+[C:8]_
+[C:8]_
+[F:4]_ [C:4]_
+[F:4]_ [C:4]_
+[G7:4]_ [C:4]_
+[C:4]_ [Am:4]_
+[Dm:4]_ [G7:4]_
+[C:8]_
+
+{Verse 3}
+[C:8]_
+[C:8]_
+[F:4]_ [C:4]_
+[F:4]_ [C:4]_
+[G7:4]_ [C:4]_
+[C:4]_ [Am:4]_
+[Dm:4]_ [G7:4]_
+[C:8]_
+
+{Verse 4}
+[C:8]_
+[C:8]_
+[F:4]_ [C:4]_
+[F:4]_ [C:4]_
+[G7:4]_ [C:4]_
+[C:4]_ [Am:4]_
+[Dm:4]_ [G7:4]_
+[C:8]_

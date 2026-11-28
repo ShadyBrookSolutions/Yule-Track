@@ -1,0 +1,65 @@
+title: Last Christmas
+key: D
+bpm: 108
+time: 4/4
+category: secular
+license: placeholder
+rank: 40
+credit: Words and music: George Michael (1984). Lyrics pending licence.
+---
+{Intro}
+[D:8] [Bm:8] [Em:8] [A:8]
+
+{Chorus}
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+
+{repeat Chorus}
+
+{Verse 1}
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+
+{repeat Chorus}
+{repeat Chorus}
+
+{Verse 2}
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+[D:8]_
+[Bm:8]_
+[Em:8]_
+[A:8]_
+
+{repeat Chorus}
+{repeat Chorus}
+
+{Outro}
+[D:8] [Bm:8] [Em:8] [A:8]
+[D:8]

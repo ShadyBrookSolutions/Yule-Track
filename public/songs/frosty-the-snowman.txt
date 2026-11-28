@@ -1,0 +1,65 @@
+title: Frosty the Snowman
+key: C
+bpm: 140
+time: 4/4
+category: secular
+license: placeholder
+rank: 15
+credit: Words and music: Steve Nelson and Jack Rollins (1950). Lyrics pending licence.
+---
+{Intro}
+[C:4] [G7:4]
+
+{Verse 1}
+[C:8]_
+[F:2]_ [G7:2]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Verse 2}
+[C:8]_
+[F:2]_ [G7:2]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:2]_ [C7:2]
+
+{Bridge 1}
+[F:4]_ [Em:4]_
+[Dm7:4]_ [C:4]_
+[F:4]_ [C:4]_
+[D7:4]_ [G7:4]_
+
+{Verse 3}
+[C:8]_
+[F:2]_ [G7:2]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Verse 4}
+[C:8]_
+[F:2]_ [G7:2]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Verse 5}
+[C:8]_
+[F:2]_ [G7:2]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:2]_ [C7:2]
+
+{Bridge 2}
+[F:4]_ [Em:4]_
+[Dm7:4]_ [C:4]_
+[F:4]_ [C:4]_
+[D7:4]_ [G7:4]_
+
+{Verse 6}
+[C:8]_
+[F:2]_ [G7:2]_ [C:4]_
+[F:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Outro}
+[C:8]_
+[G7:4]_ [C:4]_
+[C:8]_
+[G7:4]_ [C:4]_

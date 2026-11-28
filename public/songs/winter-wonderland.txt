@@ -1,0 +1,47 @@
+title: Winter Wonderland
+key: C
+bpm: 132
+time: 4/4
+category: secular
+license: placeholder
+rank: 14
+credit: Words: Richard B. Smith. Music: Felix Bernard (1934). Lyrics pending licence.
+---
+{Intro}
+[Dm7:4] [G7:4]
+
+{Verse 1}
+[C:4]_ [C:4]_
+[G7:4]_ [G7:4]_
+[G7:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Verse 2}
+[C:4]_ [C:4]_
+[G7:4]_ [G7:4]_
+[G7:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Bridge}
+[E:4]_ [E:4]_
+[B7:4]_ [E:4]_
+[G:4]_ [G:4]_
+[D7:4]_ [G7:4]_
+
+{Verse 3}
+[C:4]_ [C:4]_
+[G7:4]_ [G7:4]_
+[G7:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Bridge 2}
+[E:4]_ [E:4]_
+[B7:4]_ [E:4]_
+[G:4]_ [G:4]_
+[D7:4]_ [G7:4]_
+
+{Verse 4}
+[C:4]_ [C:4]_
+[G7:4]_ [G7:4]_
+[G7:4]_ [C:4]_
+[Dm7:2]_ [G7:2]_ [C:4]_

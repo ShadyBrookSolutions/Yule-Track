@@ -1,0 +1,31 @@
+title: White Christmas
+key: C
+bpm: 92
+time: 4/4
+category: secular
+license: placeholder
+rank: 3
+credit: Words and music: Irving Berlin (1942). Lyrics pending licence.
+---
+{Intro}
+[Dm7:4] [G7:4]
+
+{Chorus}
+[C:8]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+[C:4]_ [Am:4]_
+[Dm7:4]_ [G7:4]_
+[C:4]_ [C7:4]_
+[F:4]_ [Fm:4]_
+[C:4]_ [Am:4]_
+[D7:4]_ [G7:4]_
+[C:8]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+[C:4]_ [Am:4]_
+[Dm7:4]_ [G7:4]_
+[C:4]_ [C7:4]_
+[F:4]_ [Fm:4]_
+[C:4]_ [Dm7:2]_ [G7:2]_
+[C:8]_
+
+{repeat Chorus}

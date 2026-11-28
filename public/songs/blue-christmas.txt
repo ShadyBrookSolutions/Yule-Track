@@ -1,0 +1,48 @@
+title: Blue Christmas
+key: C
+bpm: 96
+time: 4/4
+category: secular
+license: placeholder
+rank: 46
+credit: Words and music: Billy Hayes and Jay W. Johnson (1948). Lyrics pending licence.
+---
+{Intro}
+[G7:7]
+
+{Verse 1}
+[N.C.:1]_
+[C:8]_
+[G7:8]_
+[G7:8]_
+[C:7]_
+[N.C.:1]_
+[C7:4]_ [F:4]_
+[F:8]_
+[D7:8]_
+[G7:7]_
+
+{Verse 2}
+[N.C.:1]_
+[C:8]_
+[G7:8]_
+[G7:8]_
+[C:4]_ [C7:3]_
+[N.C.:1]_
+[F:8]_
+[D7:8]_
+[G7:8]_
+[C:7]
+
+{Instrumental}
+[N.C.:1]
+[C:8] [G7:8]
+[G7:8] [C:4] [C7:4]
+[F:8] [D7:8]
+[G7:8] [G7:7]
+
+{repeat Verse 2}
+
+{Outro}
+[N.C.:1]_
+[G7:4]_ [C:8]_

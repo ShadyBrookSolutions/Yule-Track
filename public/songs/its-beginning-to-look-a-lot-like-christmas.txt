@@ -1,0 +1,57 @@
+title: It's Beginning to Look a Lot Like Christmas
+key: G
+bpm: 112
+time: 4/4
+category: secular
+license: placeholder
+rank: 29
+credit: Words and music: Meredith Willson (1951). Lyrics pending licence.
+---
+{Intro}
+[Am7:4] [D7:3]
+
+{Verse 1}
+[N.C.:1]_
+[G:8]_
+[Am7:4]_ [D7:4]_
+[Am7:4]_ [D7:4]_
+[G:4]_ [G7:4]_
+[C:8]_
+[G:4]_ [E7:4]_
+[A7:8]_
+[D7:7]_
+
+{Verse 2}
+[N.C.:1]_
+[G:8]_
+[Am7:4]_ [D7:4]_
+[Am7:4]_ [D7:4]_
+[G:4]_ [G7:4]_
+[C:8]_
+[G:4]_ [E7:4]_
+[A7:4]_ [D7:4]_
+[G:7]_
+
+{Bridge}
+[N.C.:1]_
+[B7:8]_
+[Em:7]_
+[N.C.:1]_
+[A7:8]_
+[D7:7]_
+[N.C.:1]_
+[B7:8]_
+[Em:8]_
+[A7:8]_
+[D7:7]_
+
+{Verse 3}
+[N.C.:1]_
+[G:8]_
+[Am7:4]_ [D7:4]_
+[Am7:4]_ [D7:4]_
+[G:4]_ [G7:4]_
+[C:8]_
+[G:4]_ [E7:4]_
+[A7:4]_ [D7:4]_
+[G:8]_

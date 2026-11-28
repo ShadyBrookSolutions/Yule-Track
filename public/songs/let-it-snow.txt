@@ -1,0 +1,46 @@
+title: Let It Snow! Let It Snow! Let It Snow!
+key: C
+bpm: 132
+time: 4/4
+category: secular
+license: placeholder
+rank: 13
+credit: Words: Sammy Cahn. Music: Jule Styne (1945). Lyrics pending licence.
+aka: Let It Snow
+---
+{Intro}
+[Dm7:4] [G7:3]
+
+{Verse 1}
+[N.C.:1]_
+[C:4]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+[Gm7:2]_ [C7:2]_ [F:4]_
+[Dm7:2]_ [G7:2]_ [C:3]_
+
+{Verse 2}
+[N.C.:1]_
+[C:4]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+[Gm7:2]_ [C7:2]_ [F:4]_
+[Dm7:2]_ [G7:2]_ [C:3]_
+
+{Bridge}
+[N.C.:1]_
+[G:4]_ [Am7:2]_ [D7:2]_
+[G:8]_
+[Am7:2]_ [D7:2]_ [G:4]_
+[D7:4]_ [G7:3]_
+
+{Verse 3}
+[N.C.:1]_
+[C:4]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+[Gm7:2]_ [C7:2]_ [F:4]_
+[Dm7:2]_ [G7:2]_ [C:3]_
+
+{repeat Bridge}
+{repeat Verse 3}
+
+{Outro}
+[C:1] [Dm7:2]_ [G7:2]_ [C:3]_

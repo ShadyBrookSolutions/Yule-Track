@@ -1,0 +1,50 @@
+title: You're a Mean One, Mr. Grinch
+key: Am
+bpm: 96
+time: 4/4
+category: secular
+license: placeholder
+rank: 97
+credit: Words: Dr. Seuss (Theodor Geisel). Music: Albert Hague (1966). Lyrics pending licence.
+aka: Mr. Grinch
+---
+{Intro}
+[Am:4] [E7:4]
+
+{Verse 1}
+[Am:4]_ [Dm:4]_
+[Am:4]_ [E7:4]_
+[Am:4]_ [F:4]_
+[Dm:4]_ [E7:4]_
+[Am:4]_ [E7:4]
+[Am:4]_ [Dm:4]_
+[E7:4]_ [Am:4]_
+[Am:4] [E7:4]
+
+{Verse 2}
+[Am:4]_ [Dm:4]_
+[Am:4]_ [E7:4]_
+[Am:4]_ [F:4]_
+[Dm:4]_ [E7:4]_
+[Am:4]_ [E7:4]
+[Am:4]_ [Dm:4]_
+[E7:4]_ [Am:4]_
+[Am:4] [E7:4]
+
+{Instrumental}
+[Am:4] [Dm:4] [Am:4] [E7:4]
+[Am:4] [F:4] [Dm:4] [E7:4]
+
+{Verse 3}
+[Am:4]_ [Dm:4]_
+[Am:4]_ [E7:4]_
+[Am:4]_ [F:4]_
+[Dm:4]_ [E7:4]_
+[Am:4]_ [E7:4]
+[Am:4]_ [Dm:4]_
+[E7:4]_ [Am:4]_
+[Am:4] [E7:4]
+
+{Outro}
+[Dm:4]_ [E7:4]_
+[Am:8]

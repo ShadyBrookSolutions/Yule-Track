@@ -1,0 +1,73 @@
+title: All I Want for Christmas Is You
+key: G
+bpm: 150
+time: 4/4
+category: secular
+license: placeholder
+rank: 22
+credit: Words and music: Mariah Carey and Walter Afanasieff (1994). Lyrics pending licence.
+---
+{Intro}
+[G:8] [C:4] [D7:3]
+
+{Verse 1}
+[N.C.:1]_
+[G:8]_
+[G:8]_
+[C:8]_
+[Cm:7]_
+[N.C.:1]_
+[G:8]_
+[G:8]_
+[C:8]_
+[Cm:8]_
+
+{Chorus}
+[G:4]_ [B7:4]_
+[Em:4]_ [Cm:4]_
+[G:4]_ [E7:4]_
+[Am7:4]_ [D7:4]_
+[G:4]_ [Em:4]_
+[Am7:4]_ [D7:3]_
+
+{Verse 2}
+[N.C.:1]_
+[G:8]_
+[G:8]_
+[C:8]_
+[Cm:7]_
+[N.C.:1]_
+[G:8]_
+[G:8]_
+[C:8]_
+[Cm:8]_
+
+{repeat Chorus}
+
+{Bridge}
+[N.C.:1]_
+[Bm:4]_ [Em:4]_
+[Bm:4]_ [Em:4]_
+[Am7:4]_ [D7:4]_
+[Bm7:4]_ [E7:4]_
+[Am7:4]_ [D7:4]_
+[Bm7:4]_ [E7:4]_
+[Am7:8]_
+[D7:7]_
+
+{Verse 3}
+[N.C.:1]_
+[G:8]_
+[G:8]_
+[C:8]_
+[Cm:8]_
+
+{repeat Chorus}
+
+{Outro}
+[N.C.:1]_
+[G:4]_ [Em:4]_
+[Am7:4]_ [D7:4]_
+[G:4]_ [Em:4]_
+[Am7:4]_ [D7:4]_
+[G:8]

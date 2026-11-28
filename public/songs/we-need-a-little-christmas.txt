@@ -1,0 +1,57 @@
+title: We Need a Little Christmas
+key: C
+bpm: 138
+time: 4/4
+category: secular
+license: placeholder
+rank: 100
+credit: Words and music: Jerry Herman (1966, from the musical "Mame"). Lyrics pending licence.
+---
+{Intro}
+[Dm7:4] [G7:4]
+
+{Verse 1}
+[C:8]_
+[G7:8]_
+[G7:8]_
+[C:8]_
+[C:8]_
+[F:8]_
+[D7:8]_
+[G7:8]_
+
+{Chorus 1}
+[C:4]_ [Am:4]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:4]_ [Am:4]_
+[C:4]_ [Am:4]_
+[Dm7:4]_ [G7:4]_
+[C7:4]_ [F:4]_
+[D7:4]_ [G7:4]_
+
+{Verse 2}
+[C:8]_
+[G7:8]_
+[G7:8]_
+[C:8]_
+[C:8]_
+[F:8]_
+[D7:8]_
+[G7:8]_
+
+{Chorus 2}
+[C:4]_ [Am:4]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:4]_ [Am:4]_
+[C7:4]_ [F:4]_
+[D7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_
+
+{repeat Chorus 1}
+
+{Outro}
+[Dm7:4]_ [G7:4]_
+[C:8]_

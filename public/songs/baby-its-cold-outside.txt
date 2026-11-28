@@ -1,0 +1,63 @@
+title: Baby, It's Cold Outside
+key: C
+bpm: 116
+time: 4/4
+category: secular
+license: placeholder
+rank: 61
+credit: Words and music: Frank Loesser (1944). Lyrics pending licence.
+aka: Baby Its Cold Outside
+---
+{Intro}
+[Dm7:4] [G7:4]
+
+{Verse 1}
+[C:4]_ [Am7:4]_
+[Dm7:4]_ [G7:4]_
+[Em7:4]_ [A7:4]_
+[Dm7:4]_ [G7:4]_
+
+{Verse 2}
+[C7:4]_ [F:4]_
+[Fm:4]_ [C:4]_
+[A7:4]_ [D7:4]_
+[Dm7:4]_ [G7:4]_
+
+{Verse 3}
+[C:4]_ [Am7:4]_
+[Dm7:4]_ [G7:4]_
+[Em7:4]_ [A7:4]_
+[Dm7:4]_ [G7:4]_
+
+{Verse 4}
+[C7:4]_ [F:4]_
+[Fm:4]_ [C:4]_
+[A7:4]_ [D7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_
+
+{Verse 5}
+[C:4]_ [Am7:4]_
+[Dm7:4]_ [G7:4]_
+[Em7:4]_ [A7:4]_
+[Dm7:4]_ [G7:4]_
+
+{Verse 6}
+[C7:4]_ [F:4]_
+[Fm:4]_ [C:4]_
+[A7:4]_ [D7:4]_
+[Dm7:4]_ [G7:4]_
+
+{Verse 7}
+[C:4]_ [Am7:4]_
+[Dm7:4]_ [G7:4]_
+[Em7:4]_ [A7:4]_
+[Dm7:4]_ [G7:4]_
+
+{Verse 8}
+[C7:4]_ [F:4]_
+[Fm:4]_ [C:4]_
+[A7:4]_ [D7:4]_
+[Dm7:4]_ [G7:4]_
+[Dm7:4]_ [G7:4]_
+[C:8]_

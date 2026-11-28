@@ -1,0 +1,35 @@
+title: Rudolph the Red-Nosed Reindeer
+key: C
+bpm: 126
+time: 4/4
+category: secular
+license: placeholder
+rank: 5
+credit: Words and music: Johnny Marks (1949), after the story by Robert L. May (1939). Lyrics pending licence.
+---
+{Intro}
+[C:4] [G7:4]
+
+{Verse 1}
+[C:8]_
+[C:4]_ [G7:4]_
+[G7:8]_
+[G7:4]_ [C:4]_
+
+{Verse 2}
+[C:8]_
+[C:4]_ [G7:4]_
+[G7:8]_
+[G7:4]_ [C:2]_ [C7:2]
+
+{Bridge}
+[F:4]_ [C:4]_
+[G7:4]_ [C:4]_
+[F:4]_ [C:4]_
+[D7:4]_ [G7:4]_
+
+{Verse 3}
+[C:8]_
+[C:4]_ [G7:4]_
+[G7:8]_
+[G7:4]_ [C:4]_

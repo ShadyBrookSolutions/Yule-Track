@@ -1,0 +1,62 @@
+title: Santa Baby
+key: C
+bpm: 92
+time: 4/4
+category: secular
+license: placeholder
+rank: 98
+credit: Words and music: Joan Javits and Philip Springer (1953). Lyrics pending licence.
+---
+{Intro}
+[C:2] [Am:2] [Dm7:2] [G7:2]
+
+{Verse 1}
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Verse 2}
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Bridge 1}
+[E7:8]_
+[A7:8]_
+[D7:8]_
+[G7:8]_
+
+{Verse 3}
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Verse 4}
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Verse 5}
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Bridge 2}
+[E7:8]_
+[A7:8]_
+[D7:8]_
+[G7:8]_
+
+{Verse 6}
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[C:2]_ [Am:2]_ [Dm7:2]_ [G7:2]_
+[Dm7:2]_ [G7:2]_ [C:4]_
+
+{Outro}
+[Dm7:2]_ [G7:2]_ [C:4]_
