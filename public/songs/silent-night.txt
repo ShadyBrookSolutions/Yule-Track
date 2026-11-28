@@ -1,0 +1,32 @@
+title: Silent Night
+key: C
+bpm: 84
+time: 3/4
+category: sacred
+license: pd
+rank: 1
+credit: Words: Joseph Mohr (1818), English trans. John F. Young (1859). Music: Franz X. Gruber (1818).
+---
+{Verse 1}
+[C:6]Silent night, [C:6]holy night,
+[G7:6]All is calm, [C:6]all is bright.
+[F:6]Round yon Virgin [C:6]Mother and Child,
+[F:6]Holy Infant so [C:6]tender and mild,
+[G7:6]Sleep in heavenly [C:6]peace,
+[C:3]Sleep in [G7:3]heavenly [C:6]peace.
+
+{Verse 2}
+[C:6]Silent night, [C:6]holy night!
+[G7:6]Shepherds quake [C:6]at the sight;
+[F:6]Glories stream from [C:6]heaven afar,
+[F:6]Heav'nly hosts sing [C:6]Alleluia!
+[G7:6]Christ the Saviour [C:6]is born,
+[C:3]Christ the [G7:3]Saviour [C:6]is born!
+
+{Verse 3}
+[C:6]Silent night, [C:6]holy night,
+[G7:6]Son of God, [C:6]love's pure light;
+[F:6]Radiant beams from [C:6]Thy holy face
+[F:6]With the dawn of re-[C:6]deeming grace,
+[G7:6]Jesus, Lord, [C:6]at Thy birth,
+[C:3]Jesus, [G7:3]Lord, at Thy [C:6]birth.

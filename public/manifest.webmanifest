@@ -1,0 +1,10 @@
+{
+  "name": "Yule-Track Christmas Piano",
+  "short_name": "Yule-Track",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d2419",
+  "theme_color": "#0d2419",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
