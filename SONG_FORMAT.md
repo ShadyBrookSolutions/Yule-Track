@@ -49,7 +49,7 @@ aka: Stille Nacht         # optional, extra search terms
 
 Roots `A`–`G` with `#` or `b`. Qualities: *(major)*, `m`, `7`, `maj7`, `m7`, `mmaj7`, `6`,
 `m6`, `dim`, `dim7`, `m7b5`, `aug`, `sus4`, `sus2`, `7sus4`, `add9`, `madd9`, `9`,
-`m9`, `maj9`, `7b9`, `13`. Slash chords such as `C/G` show the left-hand bass note.
+`m9`, `maj9`, `m11`, `69`, `9sus4`, `7b9`, `13`. Slash chords such as `C/G` show the left-hand bass note.
 
 The app works out the right-hand voicing (the smoothest inversion from the previous
 chord) and the finger numbers itself, and transposes everything, so song files only
