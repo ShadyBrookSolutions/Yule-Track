@@ -634,7 +634,7 @@ function settingsSheet() {
     <p class="sheet-note"><strong>About this arrangement.</strong> ${esc(m.credit || '')}<br>
     ${m.license === 'placeholder' ? 'Lyrics for this song are still under copyright, so only the chords and song structure are shown. Each dashed box marks where a lyric line goes once licensed.' : 'Lyrics are in the public domain. Chord arrangement written for Yule-Track.'}
     Tap any keyboard to hear the chord. Finger numbers: 1 = thumb … 5 = little finger, on either hand.</p>
-    <p class="sheet-note">Instrument recordings: tonejs-instruments (MIT licence), loaded from jsDelivr. Drums and some instruments are synthesized.</p>`, (el, close) => {
+    <p class="sheet-note">Instrument recordings: tonejs-instruments and FluidR3 GM via soundfont-for-samplers (both MIT), loaded from jsDelivr. Drums and some instruments are synthesized.</p>`, (el, close) => {
     el.querySelectorAll('[data-pref]').forEach((c) => c.addEventListener('change', () => store.setPref(c.dataset.pref, c.checked)));
     el.querySelector('[data-act=sound]').addEventListener('click', () => { close(); soundSheet(); });
     el.querySelector('[data-act=tutorial]').addEventListener('click', () => { close(); runTutorial(); });

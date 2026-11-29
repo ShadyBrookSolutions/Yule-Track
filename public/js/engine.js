@@ -47,7 +47,9 @@ export const INSTRUMENTS = [
 ];
 
 export const BASS_INSTRUMENTS = [
-  { id: 'upright', name: 'Upright bass', ...S('contrabass', 1.2) },
+  // Plucked jazz upright, darkened and shortened for a muted, thumpy pizzicato.
+  { id: 'upright', name: 'Upright bass (jazz pizz)', ...S('fluid:acoustic_bass', 1.5), lp: 950, decay: 0.38 },
+  { id: 'bowed', name: 'Bowed contrabass', ...S('contrabass', 1.2, true) },
   { id: 'electric', name: 'Electric bass', ...S('bass-electric', 1) },
   { id: 'tuba', name: 'Tuba', ...S('tuba', 0.8, true) },
   { id: 'bassoon', name: 'Bassoon', ...S('bassoon', 0.8, true) },
@@ -334,7 +336,9 @@ export function setMix(m) {
 // Samples
 
 const NOTE_FILE = ['C', 'Cs', 'D', 'Ds', 'E', 'F', 'Fs', 'G', 'Gs', 'A', 'As', 'B'];
+const FLAT_FILE = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
 const fileFor = (midi) => `${NOTE_FILE[midi % 12]}${Math.floor(midi / 12) - 1}`;
+const flatFileFor = (midi) => `${FLAT_FILE[midi % 12]}${Math.floor(midi / 12) - 1}`;
 const buffers = new Map(); // `${pack}:${midi}` → AudioBuffer | Promise | 'error'
 let failures = 0;
 
@@ -354,7 +358,9 @@ function loadSample(pack, sample) {
   const have = buffers.get(key);
   if (have) return have instanceof Promise ? have : Promise.resolve(have);
   const { v } = SAMPLE_PACKS[pack];
-  const url = `${SAMPLE_BASE}tonejs-instrument-${pack}-mp3@${v}/${fileFor(sample)}.mp3`;
+  const url = pack.startsWith('fluid:')
+    ? `${SAMPLE_BASE}soundfont-for-samplers@${v}/FluidR3_GM/${pack.slice(6)}-mp3/${flatFileFor(sample)}.mp3`
+    : `${SAMPLE_BASE}tonejs-instrument-${pack}-mp3@${v}/${fileFor(sample)}.mp3`;
   const p = fetch(url)
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
     .then((ab) => new Promise((res, rej) => ctx.decodeAudioData(ab, res, rej)))
@@ -437,11 +443,27 @@ function playSample(inst, midi, t, dur, vel, dest) {
   src.playbackRate.value = rate;
   const peak = vel * inst.trim;
   const g = envGain(dest, t, peak, inst.sustain ? 0.03 : 0.004);
-  src.connect(g);
-  const rel = inst.sustain ? 0.25 : 0.35;
+  if (inst.lp) {
+    // Tone control: a lowpass that closes slightly after the attack (muted, felt-y pluck).
+    const f = ctx.createBiquadFilter();
+    f.type = 'lowpass';
+    f.Q.value = 0.6;
+    f.frequency.setValueAtTime(inst.lp * 2.2, t);
+    f.frequency.setTargetAtTime(inst.lp, t + 0.01, 0.06);
+    src.connect(f).connect(g);
+  } else {
+    src.connect(g);
+  }
+  if (inst.decay) g.gain.setTargetAtTime(peak * 0.05, t + 0.03, inst.decay);
+  const rel = inst.decay ? 0.12 : inst.sustain ? 0.25 : 0.35;
   const end = t + dur + rel;
-  g.gain.setValueAtTime(peak, t + dur);
-  g.gain.exponentialRampToValueAtTime(0.0001, end);
+  if (inst.decay) {
+    // Already decaying: just damp the string at the end of the note.
+    g.gain.setTargetAtTime(0.0001, t + dur, rel / 3);
+  } else {
+    g.gain.setValueAtTime(peak, t + dur);
+    g.gain.exponentialRampToValueAtTime(0.0001, end);
+  }
   src.start(t);
   src.stop(end + 0.05);
   return { end, stop: (now) => { try { g.gain.cancelScheduledValues(now); g.gain.setTargetAtTime(0.0001, now, 0.03); src.stop(now + 0.15); } catch { /* already stopped */ } } };

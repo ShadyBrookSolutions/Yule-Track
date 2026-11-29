@@ -30,7 +30,8 @@ A phone-first Christmas piano play-along. Each song scrolls at tempo in three co
 - **Backing band** (speaker button): drums, a bass line and chord comping follow the scroll,
   on the audio clock so they stay in time through loops, seeks and tempo changes.
   - 28 chord instruments (grand piano, organ, harp, strings, brass, guitars, choir, bells,
-    celesta and more) and 6 bass instruments. Real recordings come from the
+    celesta and more) and 7 bass instruments, including a plucked jazz upright from the
+    FluidR3 GM soundfont ([soundfont-for-samplers](https://www.npmjs.com/package/soundfont-for-samplers), MIT). Other recordings come from the
     [tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments) packs (MIT),
     loaded per note from jsDelivr. The rest are synthesized.
   - 15 beats: ballad, pop, sleigh ride, march/polka, Wall of Sound, jazz swing (walking
