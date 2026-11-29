@@ -87,20 +87,73 @@ let G = null; // graph nodes
 const state = { chords: 'piano', bass: 'upright', production: 'studio' };
 
 export const audioTime = () => (ctx ? ctx.currentTime : 0);
+
+/** Debug: peak output level since the last call (0..1). */
+export function meterPeak() {
+  if (!ctx || !G) return -1;
+  if (!G.analyser) { G.analyser = ctx.createAnalyser(); G.analyser.fftSize = 2048; G.limiter.connect(G.analyser); }
+  const d = new Float32Array(G.analyser.fftSize);
+  G.analyser.getFloatTimeDomainData(d);
+  let m = 0; for (const v of d) m = Math.max(m, Math.abs(v));
+  return m;
+}
+if (typeof window !== 'undefined') window.__yuleMeter = meterPeak;
 export const hasAudio = () => !!ctx;
+
+// iOS mutes Web Audio when the ringer switch is on silent unless the page's audio
+// session is "playback". Safari 17+ exposes navigator.audioSession; older iOS is
+// switched over by playing a silent looping <audio> element from a user gesture.
+let silentEl = null;
+function unmuteIOS() {
+  try {
+    if (navigator.audioSession) { navigator.audioSession.type = 'playback'; return; }
+  } catch { /* not supported */ }
+  if (!/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent) || !('ontouchend' in document)) return;
+  if (!silentEl) {
+    // 0.1 s of silence, 8 kHz mono WAV.
+    const n = 800;
+    const buf = new Uint8Array(44 + n);
+    const dv = new DataView(buf.buffer);
+    const w = (o, str) => [...str].forEach((c, i) => dv.setUint8(o + i, c.charCodeAt(0)));
+    w(0, 'RIFF'); dv.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); dv.setUint32(16, 16, true);
+    dv.setUint16(20, 1, true); dv.setUint16(22, 1, true); dv.setUint32(24, 8000, true); dv.setUint32(28, 8000, true);
+    dv.setUint16(32, 1, true); dv.setUint16(34, 8, true); w(36, 'data'); dv.setUint32(40, n, true);
+    buf.fill(128, 44);
+    silentEl = document.createElement('audio');
+    silentEl.setAttribute('x-webkit-airplay', 'deny');
+    silentEl.preload = 'auto';
+    silentEl.loop = true;
+    silentEl.src = URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
+  }
+  silentEl.play().catch(() => {});
+}
 
 export function ensure() {
   if (!ctx) {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return null;
+    unmuteIOS();
     ctx = new AC({ latencyHint: 'interactive' });
     build();
     applyProduction(state.production);
   }
-  if (ctx.state === 'suspended') ctx.resume();
+  if (ctx.state !== 'running') ctx.resume();
   return ctx;
 }
-export const unlockAudio = ensure;
+
+/** Call from any user gesture: creates/resumes audio and primes iOS output. */
+export function unlockAudio() {
+  const c = ensure();
+  if (!c) return null;
+  unmuteIOS();
+  // A one-sample silent buffer started inside the gesture fully unlocks older WebKit.
+  const b = c.createBuffer(1, 1, c.sampleRate);
+  const src = c.createBufferSource();
+  src.buffer = b;
+  src.connect(c.destination);
+  src.start(0);
+  return c;
+}
 
 function build() {
   const g = {};
@@ -607,12 +660,12 @@ export function drum(type, t, vel = 0.8) {
 // ---------------------------------------------------------------------------
 // Convenience for the UI
 
-/** Tap-to-hear: left hand, then a quick roll up the right hand, on the chords instrument. */
-export function playChord(rh, lh = []) {
-  if (!ensure()) return;
-  const t = ctx.currentTime + 0.03;
-  lh.forEach((n, i) => note('fx', n, t + 0.02 * i, 1.6, 0.6));
-  rh.forEach((n, i) => note('fx', n, t + 0.05 + 0.03 * i, 1.6, 0.55));
+/** Play a chord on the chords instrument: left hand, then a quick roll up the right hand. */
+export function playChord(rh, lh = [], dur = 1.6) {
+  if (!unlockAudio()) return;
+  const t = ctx.currentTime + 0.04;
+  lh.forEach((n, i) => note('fx', n, t + 0.02 * i, dur, 0.6));
+  rh.forEach((n, i) => note('fx', n, t + 0.05 + 0.03 * i, dur, 0.55));
 }
 
 export function click(accent = false) {

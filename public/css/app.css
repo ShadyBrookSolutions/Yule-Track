@@ -370,3 +370,13 @@ button:disabled { cursor: default; }
 .tour-next { min-height: 44px; }
 @media (prefers-reduced-motion: reduce) { .tour-spot, .tour-card { transition: none; } }
 .tchip { flex: 1 1 0; min-width: 0; max-width: none; justify-content: center; }
+
+/* Per-row play button under each chord */
+.row-play {
+  display: inline-grid; place-items: center; margin-top: 6px; width: 34px; height: 34px; border-radius: 50%;
+  border: 1.5px solid rgba(217, 169, 59, 0.6); background: rgba(13, 36, 25, 0.6); color: var(--gold-soft); padding: 0;
+}
+.row-play svg { width: 15px; height: 15px; margin-left: 2px; }
+.row-play:active, .row-play.on { background: var(--gold); color: var(--green-950); border-color: var(--gold); }
+.row.now .row-play { background: var(--gold); color: var(--green-950); border-color: var(--gold); }
+.row.past .row-play { opacity: .7; }

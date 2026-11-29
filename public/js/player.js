@@ -84,7 +84,7 @@ export async function openPlayer(app, id, ctx) {
 // Sound: engine prefs, band, transport clock
 
 function bandPrefs() {
-  return { on: false, chords: 'piano', bass: 'upright', vol: { chords: 0.8, bass: 0.8, drums: 0.7, master: 0.9 }, mute: {}, ...store.prefs.band };
+  return { on: true, chords: 'piano', bass: 'upright', vol: { chords: 0.8, bass: 0.8, drums: 0.7, master: 0.9 }, mute: {}, ...store.prefs.band };
 }
 function saveBandPrefs(patch) {
   const b = { ...bandPrefs(), ...patch };
@@ -285,7 +285,8 @@ function updateChords() {
     const same = i > 0 && names[i - 1] === name && P.rows[i - 1].sectionIndex === P.rows[i].sectionIndex;
     const ch = row.querySelector('.chord');
     ch.className = `chord${same ? ' same' : ''}${P.rows[i].cont ? ' cont' : ''}`;
-    ch.innerHTML = `${esc(isNoChord(name) ? 'N.C.' : name)}<span class="beats">${beatDots(P.rows[i].beats)}</span>`;
+    ch.innerHTML = `${esc(isNoChord(name) ? 'N.C.' : name)}<span class="beats">${beatDots(P.rows[i].beats)}</span>`
+      + (isNoChord(name) ? '' : `<button class="row-play" type="button" data-rowplay="${i}" aria-label="Play ${esc(name)}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>`);
     const kb = row.querySelector('.kbd');
     const v = voicings[i];
     if (!v) { kb.className = 'kbd nc'; kb.innerHTML = '—'; kb.disabled = true; return; }
@@ -562,7 +563,8 @@ function soundSheet() {
       <small class="field-note" data-prodnote>${esc(engine.productionById(effProduction()).blurb)}</small></div>
     <p class="sheet-label">Mixer</p>
     ${slider('chords', 'Chords')}${slider('bass', 'Bass')}${slider('drums', 'Drums')}${slider('master', 'Master')}
-    <button class="btn ghost-dark" data-preview>▶ Preview a chord</button>
+    <button class="btn ghost-dark" data-preview>▶ Test sound</button>
+    <p class="sheet-note">No sound? Turn the volume up. On iPhone, also check the silent switch on the side; Yule-Track asks to play through it, but older iOS versions may still mute.</p>
     <p class="sheet-note">Beat and production are saved for this song; instruments and mixer apply to every song. Mute “Chords” to play the chords yourself over bass and drums.</p>`, (el) => {
     engine.ensure();
     const refresh = () => { updateSoundChip(); if (P.playing && bandPrefs().on) { P.bandPlayer.beat = effBeat(); } };
@@ -600,6 +602,17 @@ function soundSheet() {
     }));
     el.querySelector('[data-preview]').addEventListener('click', previewChord);
   });
+}
+
+/** Play one row's chord, held for as long as it lasts at the current tempo. */
+function playRow(i, btn) {
+  const v = P.voicings[i];
+  if (!v) return;
+  const secs = Math.min(4, Math.max(0.9, (P.rows[i].beats * 60) / bpm()));
+  playChord(v.rh.notes, v.lh ? v.lh.notes : [], secs);
+  btn.classList.add('on');
+  P.rowEls[i].querySelector('.kbd')?.classList.add('playing');
+  setTimeout(() => { btn.classList.remove('on'); P.rowEls[i]?.querySelector('.kbd')?.classList.remove('playing'); }, secs * 1000);
 }
 
 function previewChord() {
@@ -664,6 +677,8 @@ function bindEvents(root) {
   });
 
   P.scroller.addEventListener('click', (e) => {
+    const rp = e.target.closest('[data-rowplay]');
+    if (rp) { playRow(+rp.dataset.rowplay, rp); return; }
     const kb = e.target.closest('.kbd');
     if (kb && !kb.disabled) {
       const i = +kb.closest('.row').dataset.i;

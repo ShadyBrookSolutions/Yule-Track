@@ -1,6 +1,13 @@
 // Router, song library and setlists.
 import { store } from './store.js';
 import { openPlayer, closePlayer } from './player.js';
+import { unlockAudio } from './engine.js';
+
+// Unlock audio on the first touch/click anywhere (iOS and Chrome autoplay rules).
+const unlockOnce = () => {
+  if (unlockAudio()) ['pointerdown', 'touchend', 'click', 'keydown'].forEach((t) => document.removeEventListener(t, unlockOnce, true));
+};
+['pointerdown', 'touchend', 'click', 'keydown'].forEach((t) => document.addEventListener(t, unlockOnce, true));
 
 const app = document.getElementById('app');
 let catalog = [];
